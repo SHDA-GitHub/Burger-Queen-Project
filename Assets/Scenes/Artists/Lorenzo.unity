@@ -451,7 +451,7 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1001 &2842351426928571114
+--- !u!1001 &1084990017
 PrefabInstance:
   m_ObjectHideFlags: 0
   serializedVersion: 2
@@ -463,6 +463,71 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: c917257f3ece6124e8523d7bda9c6c20, type: 2}
+    - target: {fileID: 8083242601469841497, guid: 71ea588f59769df4e9e10f38e0c4a20d, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.653
+      objectReference: {fileID: 0}
+    - target: {fileID: 8083242601469841497, guid: 71ea588f59769df4e9e10f38e0c4a20d, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.70971334
+      objectReference: {fileID: 0}
+    - target: {fileID: 8083242601469841497, guid: 71ea588f59769df4e9e10f38e0c4a20d, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 2.15
+      objectReference: {fileID: 0}
+    - target: {fileID: 8083242601469841497, guid: 71ea588f59769df4e9e10f38e0c4a20d, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8083242601469841497, guid: 71ea588f59769df4e9e10f38e0c4a20d, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8083242601469841497, guid: 71ea588f59769df4e9e10f38e0c4a20d, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8083242601469841497, guid: 71ea588f59769df4e9e10f38e0c4a20d, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8083242601469841497, guid: 71ea588f59769df4e9e10f38e0c4a20d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8083242601469841497, guid: 71ea588f59769df4e9e10f38e0c4a20d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8083242601469841497, guid: 71ea588f59769df4e9e10f38e0c4a20d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8891973722594495203, guid: 71ea588f59769df4e9e10f38e0c4a20d, type: 3}
+      propertyPath: m_Name
+      value: PF_Sauce Pot
+      objectReference: {fileID: 0}
+    - target: {fileID: 8992238390732289993, guid: 71ea588f59769df4e9e10f38e0c4a20d, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: c917257f3ece6124e8523d7bda9c6c20, type: 2}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 71ea588f59769df4e9e10f38e0c4a20d, type: 3}
+--- !u!1001 &2842351426928571114
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 4262350367205124093, guid: 71ea588f59769df4e9e10f38e0c4a20d, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: a94124955320ecc4b8565f682280cefa, type: 2}
     - target: {fileID: 8083242601469841497, guid: 71ea588f59769df4e9e10f38e0c4a20d, type: 3}
       propertyPath: m_LocalPosition.x
       value: 1.2286848
@@ -510,7 +575,7 @@ PrefabInstance:
     - target: {fileID: 8992238390732289993, guid: 71ea588f59769df4e9e10f38e0c4a20d, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: c917257f3ece6124e8523d7bda9c6c20, type: 2}
+      objectReference: {fileID: 2100000, guid: a94124955320ecc4b8565f682280cefa, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -524,3 +589,4 @@ SceneRoots:
   - {fileID: 271943681}
   - {fileID: 73875352}
   - {fileID: 2842351426928571114}
+  - {fileID: 1084990017}
