@@ -813,7 +813,7 @@
     "m_Hidden": false,
     "m_PerRendererData": false,
     "m_customAttributes": [],
-    "m_Value": 0.30000001192092896,
+    "m_Value": 0.28999999165534973,
     "m_FloatType": 0,
     "m_LiteralFloatMode": false,
     "m_RangeValues": {
@@ -890,10 +890,10 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": 78.6568832397461,
-            "y": 490.7743835449219,
-            "width": 0.0,
-            "height": 0.0
+            "x": 22.39999008178711,
+            "y": 476.8000183105469,
+            "width": 114.4000244140625,
+            "height": 33.60003662109375
         }
     },
     "m_Slots": [
@@ -1139,7 +1139,7 @@
     "m_CustomBinding": "",
     "m_Value": {
         "x": -1.0,
-        "y": 1.0
+        "y": 0.5
     },
     "m_DefaultValue": {
         "x": -1.0,
@@ -1320,9 +1320,9 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": 182.39996337890625,
-            "y": 711.9999389648438,
-            "width": 94.39999389648438,
+            "x": 183.2000274658203,
+            "y": 712.0,
+            "width": 94.40003967285156,
             "height": 33.60009765625
         }
     },
@@ -1658,7 +1658,7 @@
     "m_Hidden": false,
     "m_PerRendererData": false,
     "m_customAttributes": [],
-    "m_Value": -0.25,
+    "m_Value": -0.3700000047683716,
     "m_FloatType": 0,
     "m_LiteralFloatMode": false,
     "m_RangeValues": {
@@ -2414,7 +2414,7 @@
         "surface direction"
     ],
     "m_Precision": 0,
-    "m_PreviewExpanded": false,
+    "m_PreviewExpanded": true,
     "m_DismissedVersion": 0,
     "m_PreviewMode": 2,
     "m_CustomColors": {
