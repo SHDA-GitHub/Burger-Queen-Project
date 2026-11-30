@@ -1,3 +1,4 @@
+
 using UnityEngine;
 using System.Collections.Generic;
 
@@ -5,7 +6,7 @@ public enum Bread
 {
     Wit,
     Bruin,
-    GlutenVrij,
+    GlutenVrij
 }
 
 public enum Fish
@@ -20,14 +21,15 @@ public enum Fish
     Garnalen,
     Witvis,
     Kabbeljauw,
-    Schol,
+    Schol
 }
 
 public enum Sauce
 {
     Ravigotte,
     Remoulade,
-    KnoflookSaus
+    KnoflookSaus,
+    CocktailSaus
 }
 
 public enum Drinks
@@ -40,6 +42,14 @@ public enum Drinks
     SpaRood
 }
 
+public enum Extra
+{
+    uitjes,
+    augurk,
+    gekruid,
+    gepeperd
+}
+
 [CreateAssetMenu(fileName = "New Ingredient Data", menuName = "Game/Ingredient Data")]
 public class IngredientData : ScriptableObject
 {
@@ -47,4 +57,31 @@ public class IngredientData : ScriptableObject
     public List<Fish> fish = new List<Fish>();
     public List<Sauce> sauces = new List<Sauce>();
     public List<Drinks> drinks = new List<Drinks>();
+    public List<Extra> extras = new List<Extra>();
+
+    public void AddIngredients(IngredientData newIngredients)
+    {
+        if (newIngredients == null)
+            return;
+
+        foreach (Bread ingredient in newIngredients.breads)
+            if (!breads.Contains(ingredient))
+                breads.Add(ingredient);
+
+        foreach (Fish ingredient in newIngredients.fish)
+            if (!fish.Contains(ingredient))
+                fish.Add(ingredient);
+
+        foreach (Sauce ingredient in newIngredients.sauces)
+            if (!sauces.Contains(ingredient))
+                sauces.Add(ingredient);
+
+        foreach (Drinks ingredient in newIngredients.drinks)
+            if (!drinks.Contains(ingredient))
+                drinks.Add(ingredient);
+
+        foreach (Extra ingredient in newIngredients.extras)
+            if (!extras.Contains(ingredient))
+                extras.Add(ingredient);
+    }
 }

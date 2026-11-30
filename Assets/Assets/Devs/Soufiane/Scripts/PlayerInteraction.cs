@@ -1,16 +1,17 @@
+
 using UnityEngine;
 using UnityEngine.InputSystem;
-using System.Collections.Generic;
 
 public class PlayerInteraction : MonoBehaviour
 {
     private ThirdPersonMovement PlayerActions;
 
-    [Header("Received Ingredient Data")]
-    public List<IngredientData> receivedIngredientData = new List<IngredientData>();
+    [Header("Player Ingredients")]
+    public PlayerIngredients playerIngredients;
 
     private BakeStation currentBakeStation;
     private TrashCan currentTrashCan;
+    private IngredientCheckStation currentIngredientChecker;
 
     private void Start()
     {
@@ -39,6 +40,10 @@ public class PlayerInteraction : MonoBehaviour
         {
             InteractWithTrashCan();
         }
+        else if (currentIngredientChecker != null)
+        {
+            InteractWithIngredientChecker();
+        }
     }
 
     private void OnTriggerEnter(Collider other)
@@ -51,6 +56,11 @@ public class PlayerInteraction : MonoBehaviour
         if (other.CompareTag("TrashCan"))
         {
             currentTrashCan = other.GetComponent<TrashCan>();
+        }
+
+        if (other.CompareTag("IngredientChecker"))
+        {
+            currentIngredientChecker = other.GetComponent<IngredientCheckStation>();
         }
     }
 
@@ -65,11 +75,16 @@ public class PlayerInteraction : MonoBehaviour
         {
             currentTrashCan = null;
         }
+
+        if (other.CompareTag("IngredientChecker"))
+        {
+            currentIngredientChecker = null;
+        }
     }
 
     private void InteractWithBakeStation()
     {
-        if (currentBakeStation == null)
+        if (currentBakeStation == null || playerIngredients == null)
             return;
 
         IngredientData receivedIngredient = currentBakeStation.GetNextIngredient();
@@ -80,22 +95,30 @@ public class PlayerInteraction : MonoBehaviour
             return;
         }
 
-        receivedIngredientData.Clear();
-        receivedIngredientData.Add(receivedIngredient);
+        playerIngredients.CollectIngredients(receivedIngredient);
 
         Debug.Log("Received ingredient: " + receivedIngredient.name);
     }
 
     private void InteractWithTrashCan()
     {
-        if (receivedIngredientData.Count == 0)
+        if (playerIngredients == null ||
+            playerIngredients.CurrentIngredients == null)
         {
             Debug.Log("You have no ingredients to throw away!");
             return;
         }
 
-        receivedIngredientData.Clear();
+        playerIngredients.ClearIngredients();
 
         Debug.Log("All ingredients thrown away!");
+    }
+
+    private void InteractWithIngredientChecker()
+    {
+        if (currentIngredientChecker == null)
+            return;
+
+        currentIngredientChecker.CheckIngredients();
     }
 }
