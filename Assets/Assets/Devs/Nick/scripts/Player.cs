@@ -44,7 +44,7 @@ public class Player : MonoBehaviour
     }
     public void GetReceipt(InputAction.CallbackContext context)
     {
-        if (CustomerInRange == true)
+        if (CustomerInRange == true && CurrentCustomer.GaveReceipt == false)
         {
             
             if (CurrentCustomer != null)
@@ -54,7 +54,7 @@ public class Player : MonoBehaviour
                 ReceiptUI.MakeReceipt();
                 ChosenFood = null;
                 ChosenDrink = null;
-
+                CurrentCustomer.GaveReceipt = true;
                
             }
         }

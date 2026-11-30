@@ -1,6 +1,4 @@
-using JetBrains.Annotations;
 using UnityEngine;
-using UnityEngine.UIElements;
 
 [CreateAssetMenu(fileName = "Receipt", menuName = "Scriptable Objects/Receipt")]
 public class Receipt : ScriptableObject
