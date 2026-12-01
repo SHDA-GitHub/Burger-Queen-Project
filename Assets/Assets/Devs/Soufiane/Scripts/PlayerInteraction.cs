@@ -13,6 +13,9 @@ public class PlayerInteraction : MonoBehaviour
     private TrashCan currentTrashCan;
     private IngredientCheckStation currentIngredientChecker;
 
+    [Header("Player Reference")]
+    [SerializeField] private Player player;
+
     private void Start()
     {
         PlayerActions = new ThirdPersonMovement();
@@ -100,6 +103,12 @@ public class PlayerInteraction : MonoBehaviour
         }
 
         playerIngredients.ClearIngredients();
+
+        player.SetCookingState(false, false);
+
+        player.CurrentItem = null;
+
+        player.UpdateChosenFood();
 
         Debug.Log("ingredients trashed");
     }

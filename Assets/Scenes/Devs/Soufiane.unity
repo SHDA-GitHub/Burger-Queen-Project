@@ -138,7 +138,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!114 &66122466
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -293,6 +293,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerInteraction
   playerIngredients: {fileID: 71518171}
+  player: {fileID: 1655400104}
 --- !u!65 &71518170
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -367,6 +368,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: b0b62da445fc2704bbcf6048af115f01, type: 2}
   - {fileID: 11400000, guid: b4accdbd29c00354d94042f85ecd6e2d, type: 2}
   - {fileID: 11400000, guid: 8cde13f3b7b760242af54724b642f5c7, type: 2}
+  player: {fileID: 0}
   playerIngredients: {fileID: 71518171}
   ingredientPanel: {fileID: 66122465}
   ingredientContainer: {fileID: 66122469}
@@ -520,6 +522,14 @@ PrefabInstance:
       propertyPath: RotateSpeed
       value: 0.37
       objectReference: {fileID: 0}
+    - target: {fileID: 7095771390634109103, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
+      propertyPath: playerIngredients
+      value: 
+      objectReference: {fileID: 71518171}
+    - target: {fileID: 7095771390634109103, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
+      propertyPath: ingredientComboList
+      value: 
+      objectReference: {fileID: 1655400110}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects:
@@ -787,6 +797,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 214d51f3b4c4c904db48dc13b1a84baf, type: 2}
   - {fileID: 11400000, guid: 337237fad738ee841b14793e6e2cdc49, type: 2}
   - {fileID: 11400000, guid: b171c7ebd10b15e4592a3fce991cd66f, type: 2}
+  player: {fileID: 0}
   playerIngredients: {fileID: 71518171}
   ingredientPanel: {fileID: 66122465}
   ingredientContainer: {fileID: 66122469}
@@ -933,7 +944,7 @@ MonoBehaviour:
   m_OverrideTileSize: 0
   m_TileSize: 256
   m_OverrideVoxelSize: 0
-  m_VoxelSize: 0.06666667
+  m_VoxelSize: 0.16666667
   m_MinRegionArea: 2
   m_NavMeshData: {fileID: 0}
   m_BuildHeightMesh: 0
@@ -974,6 +985,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 54351880ceffc0d4d963f882d491b062, type: 2}
   - {fileID: 11400000, guid: 872462de7f71d374fafd863b3a482ff3, type: 2}
   - {fileID: 11400000, guid: 21d38c5c8499e15419468e49c7f343f6, type: 2}
+  player: {fileID: 0}
   playerIngredients: {fileID: 71518171}
   ingredientPanel: {fileID: 66122465}
   ingredientContainer: {fileID: 66122469}
@@ -1550,6 +1562,17 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 1038946574985497473, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
   m_PrefabInstance: {fileID: 97446846}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1655400104 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7095771390634109103, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
+  m_PrefabInstance: {fileID: 97446846}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1374998889}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7c6c43279a7b4834993580ac8a3d6ecc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Player
 --- !u!114 &1655400110
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1563,115 +1586,195 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::IngredientComboList
   Combinations:
-  - Ingredients:
-    - {fileID: 11400000, guid: 214d51f3b4c4c904db48dc13b1a84baf, type: 2}
-    - {fileID: 11400000, guid: c9020f952a432534f8da3f8f4d20f85e, type: 2}
-    dishName: Wit Broodje Haring
+  - dishName: Wit Broodje Haring
+    breads: 
+    fish: 
+    sauces: 
+    drinks: 
+    extras: 
+    checkBaked: 0
     baked: 0
+    checkFried: 0
     fried: 0
-  - Ingredients:
-    - {fileID: 11400000, guid: 337237fad738ee841b14793e6e2cdc49, type: 2}
-    - {fileID: 11400000, guid: c9020f952a432534f8da3f8f4d20f85e, type: 2}
-    dishName: Bruin Broodje Haring
+  - dishName: Bruin Broodje Haring
+    breads: 
+    fish: 
+    sauces: 
+    drinks: 
+    extras: 
+    checkBaked: 0
     baked: 0
+    checkFried: 0
     fried: 0
-  - Ingredients:
-    - {fileID: 11400000, guid: b171c7ebd10b15e4592a3fce991cd66f, type: 2}
-    - {fileID: 11400000, guid: c9020f952a432534f8da3f8f4d20f85e, type: 2}
-    dishName: Gluten-Vrij Broodje Haring
+  - dishName: Gluten-Vrij Broodje Haring
+    breads: 
+    fish: 
+    sauces: 
+    drinks: 
+    extras: 
+    checkBaked: 0
     baked: 0
+    checkFried: 0
     fried: 0
-  - Ingredients:
-    - {fileID: 11400000, guid: 214d51f3b4c4c904db48dc13b1a84baf, type: 2}
-    - {fileID: 11400000, guid: 7c83085afb315b74f80fb4b6175653cd, type: 2}
-    dishName: Wit Broodje Zalm
+  - dishName: Wit Broodje Zalm
+    breads: 
+    fish: 
+    sauces: 
+    drinks: 
+    extras: 
+    checkBaked: 0
     baked: 0
+    checkFried: 0
     fried: 0
-  - Ingredients:
-    - {fileID: 11400000, guid: 337237fad738ee841b14793e6e2cdc49, type: 2}
-    - {fileID: 11400000, guid: 7c83085afb315b74f80fb4b6175653cd, type: 2}
-    dishName: Bruin Broodje Zalm
+  - dishName: Bruin Broodje Zalm
+    breads: 
+    fish: 
+    sauces: 
+    drinks: 
+    extras: 
+    checkBaked: 0
     baked: 0
+    checkFried: 0
     fried: 0
-  - Ingredients:
-    - {fileID: 11400000, guid: b171c7ebd10b15e4592a3fce991cd66f, type: 2}
-    - {fileID: 11400000, guid: 7c83085afb315b74f80fb4b6175653cd, type: 2}
-    dishName: Gluten-Vrij Broodje Zalm
+  - dishName: Gluten-Vrij Broodje Zalm
+    breads: 
+    fish: 
+    sauces: 
+    drinks: 
+    extras: 
+    checkBaked: 0
     baked: 0
+    checkFried: 0
     fried: 0
-  - Ingredients:
-    - {fileID: 11400000, guid: 214d51f3b4c4c904db48dc13b1a84baf, type: 2}
-    - {fileID: 11400000, guid: 6432aa86890230f408756eea5a413b53, type: 2}
-    dishName: Wit Broodje Paling
+  - dishName: Wit Broodje Paling
+    breads: 
+    fish: 
+    sauces: 
+    drinks: 
+    extras: 
+    checkBaked: 0
     baked: 0
+    checkFried: 0
     fried: 0
-  - Ingredients:
-    - {fileID: 11400000, guid: 337237fad738ee841b14793e6e2cdc49, type: 2}
-    - {fileID: 11400000, guid: 6432aa86890230f408756eea5a413b53, type: 2}
-    dishName: Bruin Broodje Paling
+  - dishName: Bruin Broodje Paling
+    breads: 
+    fish: 
+    sauces: 
+    drinks: 
+    extras: 
+    checkBaked: 0
     baked: 0
+    checkFried: 0
     fried: 0
-  - Ingredients:
-    - {fileID: 11400000, guid: b171c7ebd10b15e4592a3fce991cd66f, type: 2}
-    - {fileID: 11400000, guid: 6432aa86890230f408756eea5a413b53, type: 2}
-    dishName: Gluten-Vrij Broodje Paling
+  - dishName: Gluten-Vrij Broodje Paling
+    breads: 
+    fish: 
+    sauces: 
+    drinks: 
+    extras: 
+    checkBaked: 0
     baked: 0
+    checkFried: 0
     fried: 0
-  - Ingredients:
-    - {fileID: 11400000, guid: 214d51f3b4c4c904db48dc13b1a84baf, type: 2}
-    - {fileID: 11400000, guid: a304d4034c60e9b48bf52551d81ab19a, type: 2}
-    dishName: Wit Broodje Makreel
+  - dishName: Wit Broodje Makreel
+    breads: 
+    fish: 
+    sauces: 
+    drinks: 
+    extras: 
+    checkBaked: 0
     baked: 0
+    checkFried: 0
     fried: 0
-  - Ingredients:
-    - {fileID: 11400000, guid: 337237fad738ee841b14793e6e2cdc49, type: 2}
-    - {fileID: 11400000, guid: a304d4034c60e9b48bf52551d81ab19a, type: 2}
-    dishName: Bruin Broodje Makreel
+  - dishName: Bruin Broodje Makreel
+    breads: 
+    fish: 
+    sauces: 
+    drinks: 
+    extras: 
+    checkBaked: 0
     baked: 0
+    checkFried: 0
     fried: 0
-  - Ingredients:
-    - {fileID: 11400000, guid: b171c7ebd10b15e4592a3fce991cd66f, type: 2}
-    - {fileID: 11400000, guid: a304d4034c60e9b48bf52551d81ab19a, type: 2}
-    dishName: Gluten-Vrij Broodje Makreel
+  - dishName: Gluten-Vrij Broodje Makreel
+    breads: 
+    fish: 
+    sauces: 
+    drinks: 
+    extras: 
+    checkBaked: 0
     baked: 0
+    checkFried: 0
     fried: 0
-  - Ingredients:
-    - {fileID: 11400000, guid: 214d51f3b4c4c904db48dc13b1a84baf, type: 2}
-    - {fileID: 11400000, guid: 4d172e0e618cb084fa618decb3af4540, type: 2}
-    dishName: Wit Broodje Kibbeling
+  - dishName: Wit Broodje Kibbeling
+    breads: 
+    fish: 
+    sauces: 
+    drinks: 
+    extras: 
+    checkBaked: 0
     baked: 0
+    checkFried: 0
     fried: 1
-  - Ingredients:
-    - {fileID: 11400000, guid: 337237fad738ee841b14793e6e2cdc49, type: 2}
-    - {fileID: 11400000, guid: 4d172e0e618cb084fa618decb3af4540, type: 2}
-    dishName: Bruin Broodje Kibbeling
+  - dishName: Bruin Broodje Kibbeling
+    breads: 
+    fish: 
+    sauces: 
+    drinks: 
+    extras: 
+    checkBaked: 0
     baked: 0
+    checkFried: 0
     fried: 1
-  - Ingredients:
-    - {fileID: 11400000, guid: b171c7ebd10b15e4592a3fce991cd66f, type: 2}
-    - {fileID: 11400000, guid: 4d172e0e618cb084fa618decb3af4540, type: 2}
-    dishName: Gluten-Vrij Broodje Kibbeling
+  - dishName: Gluten-Vrij Broodje Kibbeling
+    breads: 
+    fish: 
+    sauces: 
+    drinks: 
+    extras: 
+    checkBaked: 0
     baked: 0
+    checkFried: 0
     fried: 1
-  - Ingredients:
-    - {fileID: 11400000, guid: 6698950b476da99409cea0724dfaf271, type: 2}
-    dishName: Kibbeling
+  - dishName: Kibbeling
+    breads: 
+    fish: 
+    sauces: 
+    drinks: 
+    extras: 
+    checkBaked: 0
     baked: 0
+    checkFried: 0
     fried: 1
-  - Ingredients:
-    - {fileID: 11400000, guid: f3cdf58c0457d4a448f583e08a00c3d0, type: 2}
-    dishName: Inktvisringen
+  - dishName: Inktvisringen
+    breads: 
+    fish: 
+    sauces: 
+    drinks: 
+    extras: 
+    checkBaked: 0
     baked: 0
+    checkFried: 0
     fried: 1
-  - Ingredients:
-    - {fileID: 11400000, guid: b0b62da445fc2704bbcf6048af115f01, type: 2}
-    dishName: Garnalen
+  - dishName: Garnalen
+    breads: 
+    fish: 
+    sauces: 
+    drinks: 
+    extras: 
+    checkBaked: 0
     baked: 1
+    checkFried: 0
     fried: 0
-  - Ingredients:
-    - {fileID: 11400000, guid: 54b400b8ca13bd14c96cf8848688a902, type: 2}
-    dishName: Visfrietjes
+  - dishName: Visfrietjes
+    breads: 
+    fish: 
+    sauces: 
+    drinks: 
+    extras: 
+    checkBaked: 0
     baked: 0
+    checkFried: 0
     fried: 1
 --- !u!1 &1977573710
 GameObject:
@@ -1711,6 +1814,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 8cde13f3b7b760242af54724b642f5c7, type: 2}
   - {fileID: 11400000, guid: 8eb27a1aa77d8d54ab718f6add1f7b5f, type: 2}
   - {fileID: 11400000, guid: 849c52a7084695b41b7e9b5caf321f76, type: 2}
+  player: {fileID: 0}
   playerIngredients: {fileID: 71518171}
   ingredientPanel: {fileID: 66122465}
   ingredientContainer: {fileID: 66122469}
@@ -1845,6 +1949,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 44bf68d6682951e4d801aaa523b8f4b2, type: 2}
   - {fileID: 11400000, guid: 9636b5c4033432d4e80b0a116739f4ed, type: 2}
   - {fileID: 11400000, guid: 65327b6b94d24aa41b980e996fdd9c51, type: 2}
+  player: {fileID: 0}
   playerIngredients: {fileID: 71518171}
   ingredientPanel: {fileID: 66122465}
   ingredientContainer: {fileID: 66122469}
