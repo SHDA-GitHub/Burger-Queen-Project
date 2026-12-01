@@ -55,6 +55,7 @@ public class Player : MonoBehaviour
                 ChosenFood = null;
                 ChosenDrink = null;
                 CurrentCustomer.GaveReceipt = true;
+                CurrentCustomer.DestroyCustomer();
                
             }
         }
