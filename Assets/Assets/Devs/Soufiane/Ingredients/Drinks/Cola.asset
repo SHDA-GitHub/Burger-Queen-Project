@@ -12,7 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8c94136c75795474aacf087599792373, type: 3}
   m_Name: Cola
   m_EditorClassIdentifier: Assembly-CSharp::IngredientData
+  ingredientName: Cola
+  ingredientIcon: {fileID: 21300000, guid: 6a673af26e701014abe7ce6816bbfc39, type: 3}
   breads: 
   fish: 
   sauces: 
   drinks: 00000000i
+  extras: 

@@ -10,7 +10,7 @@ public class IngredientCheckStation : MonoBehaviour
     {
         if (playerIngredients == null)
         {
-            Debug.LogWarning("PlayerIngredients reference is missing!");
+            Debug.LogWarning("no playeringredients reference");
             return;
         }
 
@@ -18,29 +18,29 @@ public class IngredientCheckStation : MonoBehaviour
 
         if (data == null)
         {
-            Debug.Log("The player has not collected any ingredients yet.");
+            Debug.Log("no ingredients yet");
             return;
         }
 
-        Debug.Log("========== PLAYER INGREDIENTS ==========");
+        Debug.Log("========== INGREDIENTEN ==========");
 
-        Debug.Log("--- BREAD ---");
+        Debug.Log("--- BROOD ---");
         foreach (Bread ingredient in data.breads)
             Debug.Log(ingredient);
 
-        Debug.Log("--- FISH ---");
+        Debug.Log("--- VIS ---");
         foreach (Fish ingredient in data.fish)
             Debug.Log(ingredient);
 
-        Debug.Log("--- SAUCES ---");
+        Debug.Log("--- SAUS ---");
         foreach (Sauce ingredient in data.sauces)
             Debug.Log(ingredient);
 
-        Debug.Log("--- DRINKS ---");
+        Debug.Log("--- DRINKEN ---");
         foreach (Drinks ingredient in data.drinks)
             Debug.Log(ingredient);
 
-        Debug.Log("--- EXTRAS ---");
+        Debug.Log("--- EXTRA ---");
         foreach (Extra ingredient in data.extras)
             Debug.Log(ingredient);
     }

@@ -12,7 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8c94136c75795474aacf087599792373, type: 3}
   m_Name: Kabeljauw
   m_EditorClassIdentifier: Assembly-CSharp::IngredientData
+  ingredientName: Kabeljauw
+  ingredientIcon: {fileID: 21300000, guid: c6edfaa9e073c4041a6414d3ef52b1be, type: 3}
   breads: 
   fish: 09000000i
   sauces: 
   drinks: 
+  extras: 

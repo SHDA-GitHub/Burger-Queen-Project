@@ -12,6 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8c94136c75795474aacf087599792373, type: 3}
   m_Name: Augurk
   m_EditorClassIdentifier: Assembly-CSharp::IngredientData
+  ingredientName: Augurk
+  ingredientIcon: {fileID: 21300000, guid: 33cd8f6d027e52d489bb4c41c80145fd, type: 3}
   breads: 
   fish: 
   sauces: 

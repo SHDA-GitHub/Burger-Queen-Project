@@ -12,7 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8c94136c75795474aacf087599792373, type: 3}
   m_Name: Sprite
   m_EditorClassIdentifier: Assembly-CSharp::IngredientData
+  ingredientName: Sprite
+  ingredientIcon: {fileID: 21300000, guid: 339ee2d2c6a91eb469a91c36cc60f294, type: 3}
   breads: 
   fish: 
   sauces: 
   drinks: 02000000i
+  extras: 

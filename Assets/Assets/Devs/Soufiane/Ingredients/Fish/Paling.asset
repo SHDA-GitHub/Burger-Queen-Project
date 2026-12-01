@@ -12,7 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8c94136c75795474aacf087599792373, type: 3}
   m_Name: Paling
   m_EditorClassIdentifier: Assembly-CSharp::IngredientData
+  ingredientName: Paling
+  ingredientIcon: {fileID: 21300000, guid: af8a7bfa84e4de3438ab284bed9880cb, type: 3}
   breads: 
   fish: 03000000i
   sauces: 
   drinks: 
+  extras: 

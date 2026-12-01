@@ -12,7 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8c94136c75795474aacf087599792373, type: 3}
   m_Name: Cassis
   m_EditorClassIdentifier: Assembly-CSharp::IngredientData
+  ingredientName: Cassis
+  ingredientIcon: {fileID: 21300000, guid: fb687baa28986ef4d91f8b60162e751c, type: 3}
   breads: 
   fish: 
   sauces: 
   drinks: 03000000i
+  extras: 

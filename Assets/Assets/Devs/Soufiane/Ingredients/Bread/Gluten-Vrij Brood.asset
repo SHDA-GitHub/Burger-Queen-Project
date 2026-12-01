@@ -12,7 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8c94136c75795474aacf087599792373, type: 3}
   m_Name: Gluten-Vrij Brood
   m_EditorClassIdentifier: Assembly-CSharp::IngredientData
+  ingredientName: Gluten-Vrij Brood
+  ingredientIcon: {fileID: 21300000, guid: 30547cc618a9ef146b72dc276c059d8f, type: 3}
   breads: 02000000i
   fish: 
   sauces: 
   drinks: 
+  extras: 

@@ -1,6 +1,7 @@
 
 using UnityEngine;
 using System.Collections.Generic;
+using TMPro;
 
 public enum Bread
 {
@@ -53,6 +54,10 @@ public enum Extra
 [CreateAssetMenu(fileName = "New Ingredient Data", menuName = "Game/Ingredient Data")]
 public class IngredientData : ScriptableObject
 {
+    [Header("UI")]
+    public string ingredientName;
+    public Sprite ingredientIcon;
+
     public List<Bread> breads = new List<Bread>();
     public List<Fish> fish = new List<Fish>();
     public List<Sauce> sauces = new List<Sauce>();

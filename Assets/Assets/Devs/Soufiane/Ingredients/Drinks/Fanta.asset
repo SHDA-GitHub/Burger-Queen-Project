@@ -12,7 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8c94136c75795474aacf087599792373, type: 3}
   m_Name: Fanta
   m_EditorClassIdentifier: Assembly-CSharp::IngredientData
+  ingredientName: Fanta
+  ingredientIcon: {fileID: 21300000, guid: 95ebd46b20ed77a45b0b6ce02fd535d5, type: 3}
   breads: 
   fish: 
   sauces: 
   drinks: 01000000i
+  extras: 

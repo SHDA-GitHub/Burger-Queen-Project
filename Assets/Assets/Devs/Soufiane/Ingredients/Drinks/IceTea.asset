@@ -12,7 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8c94136c75795474aacf087599792373, type: 3}
   m_Name: IceTea
   m_EditorClassIdentifier: Assembly-CSharp::IngredientData
+  ingredientName: Ice Tea
+  ingredientIcon: {fileID: 21300000, guid: e01a68b44f58b864487e81453020ccea, type: 3}
   breads: 
   fish: 
   sauces: 
   drinks: 02000000i
+  extras: 

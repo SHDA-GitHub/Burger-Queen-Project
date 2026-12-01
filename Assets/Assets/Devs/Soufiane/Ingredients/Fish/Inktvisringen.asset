@@ -12,7 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8c94136c75795474aacf087599792373, type: 3}
   m_Name: Inktvisringen
   m_EditorClassIdentifier: Assembly-CSharp::IngredientData
+  ingredientName: Inktvisringen
+  ingredientIcon: {fileID: 21300000, guid: caaeb58fdc8526142b0b7e935da5c5ce, type: 3}
   breads: 
   fish: 05000000i
   sauces: 
   drinks: 
+  extras: 

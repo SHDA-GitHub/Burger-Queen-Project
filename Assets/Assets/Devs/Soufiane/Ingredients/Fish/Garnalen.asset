@@ -12,7 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8c94136c75795474aacf087599792373, type: 3}
   m_Name: Garnalen
   m_EditorClassIdentifier: Assembly-CSharp::IngredientData
+  ingredientName: Garnalen
+  ingredientIcon: {fileID: 21300000, guid: a5d2c7d9382558042a56dec01a97b87c, type: 3}
   breads: 
   fish: 07000000i
   sauces: 
   drinks: 
+  extras: 

@@ -12,6 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8c94136c75795474aacf087599792373, type: 3}
   m_Name: Uitjes
   m_EditorClassIdentifier: Assembly-CSharp::IngredientData
+  ingredientName: Uitjes
+  ingredientIcon: {fileID: 21300000, guid: 9e6612ff3370d0a419a3c9e3d51ca6fd, type: 3}
   breads: 
   fish: 
   sauces: 

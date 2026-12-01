@@ -12,7 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8c94136c75795474aacf087599792373, type: 3}
   m_Name: Kibbeling
   m_EditorClassIdentifier: Assembly-CSharp::IngredientData
+  ingredientName: Kibbeling
+  ingredientIcon: {fileID: 21300000, guid: ca6ccdf2a9678fe4396d0c572b770ca7, type: 3}
   breads: 
   fish: 01000000i
   sauces: 
   drinks: 
+  extras: 

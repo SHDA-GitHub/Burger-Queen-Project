@@ -84,20 +84,10 @@ public class PlayerInteraction : MonoBehaviour
 
     private void InteractWithBakeStation()
     {
-        if (currentBakeStation == null || playerIngredients == null)
+        if (currentBakeStation == null)
             return;
 
-        IngredientData receivedIngredient = currentBakeStation.GetNextIngredient();
-
-        if (receivedIngredient == null)
-        {
-            Debug.Log("Bake Station has no ingredients!");
-            return;
-        }
-
-        playerIngredients.CollectIngredients(receivedIngredient);
-
-        Debug.Log("Received ingredient: " + receivedIngredient.name);
+        currentBakeStation.OpenIngredientUI();
     }
 
     private void InteractWithTrashCan()

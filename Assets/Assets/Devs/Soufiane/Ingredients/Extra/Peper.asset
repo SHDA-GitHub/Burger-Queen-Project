@@ -12,8 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8c94136c75795474aacf087599792373, type: 3}
   m_Name: Peper
   m_EditorClassIdentifier: Assembly-CSharp::IngredientData
+  ingredientName: Peper
+  ingredientIcon: {fileID: 21300000, guid: dd3099735a1403949bb9313c74476038, type: 3}
   breads: 
   fish: 
   sauces: 
   drinks: 
-  extras: 02000000i
+  extras: 03000000i

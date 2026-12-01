@@ -12,7 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8c94136c75795474aacf087599792373, type: 3}
   m_Name: Witvis
   m_EditorClassIdentifier: Assembly-CSharp::IngredientData
+  ingredientName: Witvis
+  ingredientIcon: {fileID: 21300000, guid: 9fc192e215738144d91dc35cf40d0e40, type: 3}
   breads: 
   fish: 08000000i
   sauces: 
   drinks: 
+  extras: 

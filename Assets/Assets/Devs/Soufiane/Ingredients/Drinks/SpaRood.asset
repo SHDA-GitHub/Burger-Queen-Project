@@ -12,7 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8c94136c75795474aacf087599792373, type: 3}
   m_Name: SpaRood
   m_EditorClassIdentifier: Assembly-CSharp::IngredientData
+  ingredientName: Spa Rood
+  ingredientIcon: {fileID: 21300000, guid: 15158d2d5a082c74eb1cb12782247b52, type: 3}
   breads: 
   fish: 
   sauces: 
   drinks: 04000000i
+  extras: 

@@ -12,6 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8c94136c75795474aacf087599792373, type: 3}
   m_Name: Remoulade
   m_EditorClassIdentifier: Assembly-CSharp::IngredientData
+  ingredientName: Remouladesaus
+  ingredientIcon: {fileID: 21300000, guid: bf07706328970534096ce9d32eb7e7c2, type: 3}
   breads: 
   fish: 
   sauces: 01000000i

@@ -12,7 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8c94136c75795474aacf087599792373, type: 3}
   m_Name: Ravigotte
   m_EditorClassIdentifier: Assembly-CSharp::IngredientData
+  ingredientName: Ravigottesaus
+  ingredientIcon: {fileID: 21300000, guid: 1a8f404a405d8ff48b7d9985c84e41d0, type: 3}
   breads: 
   fish: 
   sauces: 00000000i
   drinks: 
+  extras: 
