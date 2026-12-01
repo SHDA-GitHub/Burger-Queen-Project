@@ -32,6 +32,7 @@ public class ReceiptUI : MonoBehaviour
         Spawned.transform.SetParent(Spawn);
         Spawned.transform.localScale = new Vector3(0.7f,0.7f,1);
         SpawnedReceiptsAmount++;
+        
         if(Spawned.TryGetComponent<ReceiptData>(out var Display))
         {
             

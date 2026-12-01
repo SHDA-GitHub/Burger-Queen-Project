@@ -14,5 +14,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Receipt
   Background: {fileID: 21300000, guid: 127279d577f25ac4ea17dae3782e5074, type: 3}
   OrderNumber: 6
-  Food: dog
-  Drink: 7up
+  Food: Burger
+  Drink: water

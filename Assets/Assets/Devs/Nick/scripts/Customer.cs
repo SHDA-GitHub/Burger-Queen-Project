@@ -4,6 +4,7 @@ using UnityEngine.AI;
 
 public class Customer : MonoBehaviour
 {
+    Player Player;
    NavMeshAgent agent;
     [SerializeField] Transform AgentDestination;
     private bool CustomerHasSpot;
@@ -13,8 +14,10 @@ public class Customer : MonoBehaviour
     public string Chosenfood;
     public string ChosenDrink;
     CustomerSpot CustomerSpot;
+    [SerializeField] float RotationSpeed;
     void Start()
     {
+        Player = FindAnyObjectByType<Player>();
         agent = GetComponent<NavMeshAgent>();
         CustomerHasSpot = false;
         ChooseItems();
@@ -25,14 +28,22 @@ public class Customer : MonoBehaviour
     
     void Update()
     {
-        if( Vector3.Distance(AgentDestination.position, agent.transform.position) <= 0.1f)
+        if (AgentDestination == null)
         {
-            agent.destination = agent.transform.position;
+           Vector3 Direction = Player.transform.position - gameObject.transform.position;
+            Quaternion Rotation = Quaternion.LookRotation(Direction);
+            transform.rotation = Quaternion.Lerp(transform.rotation, Rotation, RotationSpeed * Time.deltaTime);
+            return;
         }
-        else if(Vector3.Distance(AgentDestination.position, agent.transform.position) >= 0.2f)
+        if( Vector3.Distance(AgentDestination.position, agent.transform.position) <= 0.4f)
+        {
+            AgentDestination = null;
+        }
+        else if(Vector3.Distance(AgentDestination.position, agent.transform.position) >= 0.5f)
         { 
             agent.SetDestination(AgentDestination.position);
         }
+        
            
     }
     private void OnTriggerStay(Collider other)
@@ -62,9 +73,11 @@ public class Customer : MonoBehaviour
         
     public void DestroyCustomer()
     {
+        /*
         CustomerSpot.IsFree = true;
         
         Destroy(gameObject);
+        */
 
         
     }
