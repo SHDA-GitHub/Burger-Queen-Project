@@ -4,17 +4,20 @@ using UnityEngine.AI;
 
 public class Customer : MonoBehaviour
 {
+    [Header("components")]
     Player Player;
-   NavMeshAgent agent;
+    NavMeshAgent agent;
+    CustomerSpot CustomerSpot;
+    [Header("stats and navmesh")]
     [SerializeField] Transform AgentDestination;
+    [SerializeField] float RotationSpeed;
     private bool CustomerHasSpot;
     public bool GaveReceipt;
+    [Header("receipt stuff")]
     [SerializeField]List<string> Foods;
     [SerializeField] List<string> Drinks;
     public string Chosenfood;
     public string ChosenDrink;
-    CustomerSpot CustomerSpot;
-    [SerializeField] float RotationSpeed;
     void Start()
     {
         Player = FindAnyObjectByType<Player>();
@@ -38,8 +41,9 @@ public class Customer : MonoBehaviour
         if( Vector3.Distance(AgentDestination.position, agent.transform.position) <= 0.4f)
         {
             AgentDestination = null;
+            
         }
-        else if(Vector3.Distance(AgentDestination.position, agent.transform.position) >= 0.5f)
+        else if(Vector3.Distance(AgentDestination.position, agent.transform.position) >= 0.4f)
         { 
             agent.SetDestination(AgentDestination.position);
         }
