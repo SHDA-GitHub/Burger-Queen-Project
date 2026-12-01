@@ -14,4 +14,9 @@ public class ReceiptData : MonoBehaviour
                              $"Food: {CurrentOrder.Food}\n" +
                              $"Drink: {CurrentOrder.Drink}";
     }
+
+    public void DeleteReceipt()
+    {
+
+    }
 }

@@ -12,6 +12,7 @@ public class Customer : MonoBehaviour
     [SerializeField] List<string> Drinks;
     public string Chosenfood;
     public string ChosenDrink;
+    CustomerSpot CustomerSpot;
     void Start()
     {
         agent = GetComponent<NavMeshAgent>();
@@ -34,17 +35,17 @@ public class Customer : MonoBehaviour
         }
            
     }
-    private void OnTriggerEnter(Collider other)
+    private void OnTriggerStay(Collider other)
     {
         if (other.gameObject.CompareTag("CustomerSpot") && CustomerHasSpot == false)
         {
-            var CustomerSpotScript = other.gameObject.GetComponent<CustomerSpot>();
-            if(CustomerSpotScript == null)return;
-            else if(CustomerSpotScript.IsFree == true)
+            CustomerSpot = other.gameObject.GetComponent<CustomerSpot>();
+            if(CustomerSpot == null)return;
+            else if(CustomerSpot.IsFree == true)
             {
                 agent.SetDestination(other.gameObject.transform.position);
                 AgentDestination = other.gameObject.transform;
-                CustomerSpotScript.IsFree = false;
+                CustomerSpot.IsFree = false;
                 CustomerHasSpot = true;
             }
             else return;
@@ -59,7 +60,14 @@ public class Customer : MonoBehaviour
         
     }
         
-            
+    public void DestroyCustomer()
+    {
+        CustomerSpot.IsFree = true;
+        
+        Destroy(gameObject);
+
+        
+    }
                 
             
 }
