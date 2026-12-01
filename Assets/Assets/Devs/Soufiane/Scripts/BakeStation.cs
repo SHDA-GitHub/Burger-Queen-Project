@@ -51,13 +51,12 @@ public class BakeStation : MonoBehaviour
     {
         if (playerIngredients == null)
         {
-            Debug.LogWarning("PlayerIngredients reference is missing!");
             return;
         }
 
         playerIngredients.CollectIngredients(ingredient);
 
-        Debug.Log("Collected: " + ingredient.name);
+        Debug.Log("collected " + ingredient.name);
 
         CloseIngredientUI();
     }

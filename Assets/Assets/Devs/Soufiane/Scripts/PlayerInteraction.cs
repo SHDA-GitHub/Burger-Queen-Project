@@ -95,13 +95,13 @@ public class PlayerInteraction : MonoBehaviour
         if (playerIngredients == null ||
             playerIngredients.CurrentIngredients == null)
         {
-            Debug.Log("You have no ingredients to throw away!");
+            Debug.Log("no ingredients to trash");
             return;
         }
 
         playerIngredients.ClearIngredients();
 
-        Debug.Log("All ingredients thrown away!");
+        Debug.Log("ingredients trashed");
     }
 
     private void InteractWithIngredientChecker()
