@@ -151,6 +151,8 @@ MonoBehaviour:
   CurrentReceipt: {fileID: 11400000, guid: bb0222ae84f4b334a95f7afe8ef6311b, type: 2}
   receiptobject: {fileID: 8860022523539124099, guid: 9332df71d1a86f044877484c6b9949c2, type: 3}
   Canvas: {fileID: 364189757}
+  Spawn: {fileID: 1650226736}
+  ReceiptSpawnPoint: {x: 0, y: 0, z: 0}
 --- !u!4 &92596434
 Transform:
   m_ObjectHideFlags: 0
@@ -582,7 +584,8 @@ RectTransform:
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 0, y: 0, z: 0}
   m_ConstrainProportionsScale: 0
-  m_Children: []
+  m_Children:
+  - {fileID: 1650226736}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -676,6 +679,81 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 52572e2fae53aa444b2c5f9be00903c8, type: 3}
+--- !u!1 &524333356
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 524333357}
+  - component: {fileID: 524333359}
+  - component: {fileID: 524333358}
+  m_Layer: 5
+  m_Name: Panel
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &524333357
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 524333356}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 2.5743, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1650226736}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 397, y: 40}
+  m_SizeDelta: {x: 255.9721, y: -93.1121}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &524333358
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 524333356}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 0.3584906, g: 0.17863064, b: 0.015557099, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 10907, guid: 0000000000000000f000000000000000, type: 0}
+  m_Type: 1
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &524333359
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 524333356}
+  m_CullTransparentMesh: 1
 --- !u!1001 &837679781
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -684,6 +762,30 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 210662406}
     m_Modifications:
+    - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
+      propertyPath: Foods.Array.size
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
+      propertyPath: Drinks.Array.size
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
+      propertyPath: 'Foods.Array.data[4]'
+      value: Kibbeling
+      objectReference: {fileID: 0}
+    - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
+      propertyPath: 'Foods.Array.data[5]'
+      value: kebab
+      objectReference: {fileID: 0}
+    - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
+      propertyPath: 'Drinks.Array.data[4]'
+      value: water
+      objectReference: {fileID: 0}
+    - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
+      propertyPath: 'Drinks.Array.data[5]'
+      value: ice-tea
+      objectReference: {fileID: 0}
     - target: {fileID: 4300074947316583631, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
       propertyPath: m_Name
       value: Customer (1)
@@ -946,6 +1048,32 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1008934881 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 770989070228998024, guid: 8761da884bacaf04dad4c09584556590, type: 3}
+  m_PrefabInstance: {fileID: 1564195064}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &1008934885
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1008934881}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 2.0000005, y: 3.1021366, z: 5.8000016}
+  m_Center: {x: 0, y: 1.5510683, z: 0.006568791}
 --- !u!1 &1041050260
 GameObject:
   m_ObjectHideFlags: 0
@@ -1058,6 +1186,32 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1041050260}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!1 &1125164824 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 770989070228998024, guid: 8761da884bacaf04dad4c09584556590, type: 3}
+  m_PrefabInstance: {fileID: 1533953912}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &1125164828
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1125164824}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 2, y: 3.1021366, z: 5.8}
+  m_Center: {x: 0, y: 1.5510683, z: 0.0065687895}
 --- !u!4 &1258327088 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 6873518981588190406, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
@@ -1085,7 +1239,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 142086408231001394, guid: 8761da884bacaf04dad4c09584556590, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -2.55
+      value: -2.62
       objectReference: {fileID: 0}
     - target: {fileID: 142086408231001394, guid: 8761da884bacaf04dad4c09584556590, type: 3}
       propertyPath: m_LocalPosition.y
@@ -1134,7 +1288,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 770989070228998024, guid: 8761da884bacaf04dad4c09584556590, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1125164828}
   m_SourcePrefab: {fileID: 100100000, guid: 8761da884bacaf04dad4c09584556590, type: 3}
 --- !u!1 &1558066303
 GameObject:
@@ -1319,7 +1476,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 770989070228998024, guid: 8761da884bacaf04dad4c09584556590, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1008934885}
   m_SourcePrefab: {fileID: 100100000, guid: 8761da884bacaf04dad4c09584556590, type: 3}
 --- !u!1 &1576183005
 GameObject:
@@ -1598,6 +1758,42 @@ Transform:
   - {fileID: 919617158}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1650226735
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1650226736}
+  m_Layer: 5
+  m_Name: Spawn
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1650226736
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1650226735}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 524333357}
+  m_Father: {fileID: 364189757}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: -896, y: 467}
+  m_SizeDelta: {x: 100, y: 100}
+  m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &1742672069
 GameObject:
   m_ObjectHideFlags: 0
@@ -1718,6 +1914,30 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 210662406}
     m_Modifications:
+    - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
+      propertyPath: Foods.Array.size
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
+      propertyPath: Drinks.Array.size
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
+      propertyPath: 'Foods.Array.data[4]'
+      value: Kibbeling
+      objectReference: {fileID: 0}
+    - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
+      propertyPath: 'Foods.Array.data[5]'
+      value: kebab
+      objectReference: {fileID: 0}
+    - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
+      propertyPath: 'Drinks.Array.data[4]'
+      value: water
+      objectReference: {fileID: 0}
+    - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
+      propertyPath: 'Drinks.Array.data[5]'
+      value: ice-tea
+      objectReference: {fileID: 0}
     - target: {fileID: 4300074947316583631, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
       propertyPath: m_Name
       value: Customer
@@ -1954,6 +2174,30 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 210662406}
     m_Modifications:
+    - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
+      propertyPath: Foods.Array.size
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
+      propertyPath: Drinks.Array.size
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
+      propertyPath: 'Foods.Array.data[4]'
+      value: Kibbeling
+      objectReference: {fileID: 0}
+    - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
+      propertyPath: 'Foods.Array.data[5]'
+      value: kebab
+      objectReference: {fileID: 0}
+    - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
+      propertyPath: 'Drinks.Array.data[4]'
+      value: water
+      objectReference: {fileID: 0}
+    - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
+      propertyPath: 'Drinks.Array.data[5]'
+      value: ice-tea
+      objectReference: {fileID: 0}
     - target: {fileID: 4300074947316583631, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
       propertyPath: m_Name
       value: Customer

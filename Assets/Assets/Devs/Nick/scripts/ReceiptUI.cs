@@ -8,6 +8,10 @@ public class ReceiptUI : MonoBehaviour
     public Receipt CurrentReceipt;
     public GameObject receiptobject;
     public Transform Canvas;
+    public Transform Spawn;
+    public Vector3 ReceiptSpawnPoint;
+    int SpawnedReceiptsAmount;
+
     private void Start()
     {
         PlayerScript = FindAnyObjectByType<Player>();
@@ -22,8 +26,12 @@ public class ReceiptUI : MonoBehaviour
         CurrentReceipt.OrderNumber++;
         Receipt copy = CurrentReceipt.CreateCopy();
 
-        GameObject Spawned = Instantiate(receiptobject, Canvas);
-
+        float Xamount = 80 * SpawnedReceiptsAmount;
+        ReceiptSpawnPoint  = new Vector3(Spawn.position.x + Xamount,Spawn.position.y,Spawn.position.z);
+        GameObject Spawned = Instantiate(receiptobject,ReceiptSpawnPoint,Quaternion.identity);
+        Spawned.transform.SetParent(Spawn);
+        Spawned.transform.localScale = new Vector3(0.7f,0.7f,1);
+        SpawnedReceiptsAmount++;
         if(Spawned.TryGetComponent<ReceiptData>(out var Display))
         {
             

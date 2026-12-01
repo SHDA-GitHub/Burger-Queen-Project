@@ -154,16 +154,21 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Customer
   AgentDestination: {fileID: 0}
+  GaveReceipt: 0
   Foods:
   - Burger
   - Fish
   - corn
   - dog
+  - kibbeling
+  - kebab
   Drinks:
   - cola
   - fanta
   - 7up
   - cola-zero
+  - water
+  - ice-tea
   Chosenfood: 
   ChosenDrink: 
 --- !u!54 &1147106892400935388

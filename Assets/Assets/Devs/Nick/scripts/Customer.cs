@@ -7,7 +7,7 @@ public class Customer : MonoBehaviour
    NavMeshAgent agent;
     [SerializeField] Transform AgentDestination;
     private bool CustomerHasSpot;
-
+    public bool GaveReceipt;
     [SerializeField]List<string> Foods;
     [SerializeField] List<string> Drinks;
     public string Chosenfood;
@@ -17,6 +17,7 @@ public class Customer : MonoBehaviour
         agent = GetComponent<NavMeshAgent>();
         CustomerHasSpot = false;
         ChooseItems();
+        GaveReceipt = false;
         
     }
 
