@@ -15,7 +15,7 @@ MonoBehaviour:
   ingredientName: Paling
   ingredientIcon: {fileID: 21300000, guid: af8a7bfa84e4de3438ab284bed9880cb, type: 3}
   breads: 
-  fish: 03000000i
+  fish: 02000000i
   sauces: 
   drinks: 
   extras: 

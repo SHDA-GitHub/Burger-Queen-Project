@@ -22,7 +22,10 @@ public enum Fish
     Witvis,
     Kabbeljauw,
     Schol,
-    Dorade
+    Dorade,
+    Zeebaars,
+    Visfriet,
+    Kibbeling
 }
 
 public enum Sauce

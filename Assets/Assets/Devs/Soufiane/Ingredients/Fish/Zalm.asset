@@ -15,7 +15,7 @@ MonoBehaviour:
   ingredientName: Zalm
   ingredientIcon: {fileID: 21300000, guid: b688911093be0cb4c9e89a349dd79b85, type: 3}
   breads: 
-  fish: 02000000i
+  fish: 01000000i
   sauces: 
   drinks: 
   extras: 
