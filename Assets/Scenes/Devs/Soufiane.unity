@@ -360,11 +360,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BakeStation
   ingredientData:
+  - {fileID: 11400000, guid: 849c52a7084695b41b7e9b5caf321f76, type: 2}
   - {fileID: 11400000, guid: b0b62da445fc2704bbcf6048af115f01, type: 2}
   - {fileID: 11400000, guid: c9020f952a432534f8da3f8f4d20f85e, type: 2}
   - {fileID: 11400000, guid: f3cdf58c0457d4a448f583e08a00c3d0, type: 2}
   - {fileID: 11400000, guid: b4accdbd29c00354d94042f85ecd6e2d, type: 2}
-  - {fileID: 11400000, guid: b2f17c58b05326045800d7a8832d843e, type: 2}
   - {fileID: 11400000, guid: a304d4034c60e9b48bf52551d81ab19a, type: 2}
   - {fileID: 11400000, guid: 45a5d6a8f3b0d98428e48d72562dc9a0, type: 2}
   - {fileID: 11400000, guid: 6432aa86890230f408756eea5a413b53, type: 2}

@@ -10,12 +10,12 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 8c94136c75795474aacf087599792373, type: 3}
-  m_Name: Kibbeling
+  m_Name: Dorade
   m_EditorClassIdentifier: Assembly-CSharp::IngredientData
-  ingredientName: Kibbeling
-  ingredientIcon: {fileID: 21300000, guid: ca6ccdf2a9678fe4396d0c572b770ca7, type: 3}
+  ingredientName: Dorade
+  ingredientIcon: {fileID: 21300000, guid: d23024ea936c29e48b1b40df28b098a8, type: 3}
   breads: 
-  fish: 01000000i
+  fish: 0b000000i
   sauces: 
   drinks: 
   extras: 

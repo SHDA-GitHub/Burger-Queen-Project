@@ -13,7 +13,6 @@ public enum Bread
 public enum Fish
 {
     Haring,
-    Kibbeling,
     Zalm,
     Paling,
     Makreel,
@@ -22,7 +21,8 @@ public enum Fish
     Garnalen,
     Witvis,
     Kabbeljauw,
-    Schol
+    Schol,
+    Dorade
 }
 
 public enum Sauce
