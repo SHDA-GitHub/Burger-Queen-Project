@@ -24,23 +24,23 @@ public class IngredientCheckStation : MonoBehaviour
 
         Debug.Log("========== INGREDIENTEN ==========");
 
-        Debug.Log("--- BROOD ---");
+        Debug.Log("--- Brood ---");
         foreach (Bread ingredient in data.breads)
             Debug.Log(ingredient);
 
-        Debug.Log("--- VIS ---");
+        Debug.Log("--- Vis ---");
         foreach (Fish ingredient in data.fish)
             Debug.Log(ingredient);
 
-        Debug.Log("--- SAUS ---");
+        Debug.Log("--- Saus ---");
         foreach (Sauce ingredient in data.sauces)
             Debug.Log(ingredient);
 
-        Debug.Log("--- DRINKEN ---");
+        Debug.Log("--- Drinken ---");
         foreach (Drinks ingredient in data.drinks)
             Debug.Log(ingredient);
 
-        Debug.Log("--- EXTRA ---");
+        Debug.Log("--- Extra ---");
         foreach (Extra ingredient in data.extras)
             Debug.Log(ingredient);
     }

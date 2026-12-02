@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: ca6ccdf2a9678fe4396d0c572b770ca7
+guid: d23024ea936c29e48b1b40df28b098a8
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -9121832044117957626
-    second: kibbeling_0
+      213: 3328964598025617754
+    second: dorade_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -115,13 +115,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: kibbeling_0
+      name: dorade_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 348
-        height: 192
+        width: 584
+        height: 360
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -130,8 +130,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 604e29dd51eb86180800000000000000
-      internalID: -9121832044117957626
+      spriteID: a510b2f0aabd23e20800000000000000
+      internalID: 3328964598025617754
       vertices: []
       indices: 
       edges: []

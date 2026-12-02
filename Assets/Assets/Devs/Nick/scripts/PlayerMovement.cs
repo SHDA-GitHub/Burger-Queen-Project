@@ -7,10 +7,11 @@ using UnityEngine.UIElements;
 
 public class PlayerMovement : MonoBehaviour
 {
+    [Header("components")]
     private ThirdPersonMovement PlayerActions;
     private InputAction move;
-
     [SerializeField] private Rigidbody rb;
+    [Header("Movements stats")]
     [SerializeField] private float MovementSpeed;
     private Vector3 Movement;
     [SerializeField] float RotateSpeed;

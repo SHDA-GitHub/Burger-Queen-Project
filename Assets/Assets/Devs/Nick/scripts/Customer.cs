@@ -4,16 +4,23 @@ using UnityEngine.AI;
 
 public class Customer : MonoBehaviour
 {
-   NavMeshAgent agent;
+    [Header("components")]
+    Player Player;
+    NavMeshAgent agent;
+    CustomerSpot CustomerSpot;
+    [Header("stats and navmesh")]
     [SerializeField] Transform AgentDestination;
+    [SerializeField] float RotationSpeed;
     private bool CustomerHasSpot;
     public bool GaveReceipt;
+    [Header("receipt stuff")]
     [SerializeField]List<string> Foods;
     [SerializeField] List<string> Drinks;
     public string Chosenfood;
     public string ChosenDrink;
     void Start()
     {
+        Player = FindAnyObjectByType<Player>();
         agent = GetComponent<NavMeshAgent>();
         CustomerHasSpot = false;
         ChooseItems();
@@ -24,27 +31,36 @@ public class Customer : MonoBehaviour
     
     void Update()
     {
-        if( Vector3.Distance(AgentDestination.position, agent.transform.position) <= 0.1f)
+        if (AgentDestination == null)
         {
-            agent.destination = agent.transform.position;
+           Vector3 Direction = Player.transform.position - gameObject.transform.position;
+            Quaternion Rotation = Quaternion.LookRotation(Direction);
+            transform.rotation = Quaternion.Lerp(transform.rotation, Rotation, RotationSpeed * Time.deltaTime);
+            return;
         }
-        else if(Vector3.Distance(AgentDestination.position, agent.transform.position) >= 0.2f)
+        if( Vector3.Distance(AgentDestination.position, agent.transform.position) <= 0.4f)
+        {
+            AgentDestination = null;
+            
+        }
+        else if(Vector3.Distance(AgentDestination.position, agent.transform.position) >= 0.4f)
         { 
             agent.SetDestination(AgentDestination.position);
         }
+        
            
     }
-    private void OnTriggerEnter(Collider other)
+    private void OnTriggerStay(Collider other)
     {
         if (other.gameObject.CompareTag("CustomerSpot") && CustomerHasSpot == false)
         {
-            var CustomerSpotScript = other.gameObject.GetComponent<CustomerSpot>();
-            if(CustomerSpotScript == null)return;
-            else if(CustomerSpotScript.IsFree == true)
+            CustomerSpot = other.gameObject.GetComponent<CustomerSpot>();
+            if(CustomerSpot == null)return;
+            else if(CustomerSpot.IsFree == true)
             {
                 agent.SetDestination(other.gameObject.transform.position);
                 AgentDestination = other.gameObject.transform;
-                CustomerSpotScript.IsFree = false;
+                CustomerSpot.IsFree = false;
                 CustomerHasSpot = true;
             }
             else return;
@@ -59,7 +75,16 @@ public class Customer : MonoBehaviour
         
     }
         
-            
+    public void DestroyCustomer()
+    {
+        /*
+        CustomerSpot.IsFree = true;
+        
+        Destroy(gameObject);
+        */
+
+        
+    }
                 
             
 }

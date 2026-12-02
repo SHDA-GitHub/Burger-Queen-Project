@@ -138,7 +138,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!114 &66122466
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -243,9 +243,9 @@ MonoBehaviour:
   m_StartCorner: 0
   m_StartAxis: 0
   m_CellSize: {x: 100, y: 100}
-  m_Spacing: {x: 250, y: 450}
+  m_Spacing: {x: 200, y: 450}
   m_Constraint: 1
-  m_ConstraintCount: 5
+  m_ConstraintCount: 6
 --- !u!1 &71518167
 GameObject:
   m_ObjectHideFlags: 0
@@ -293,6 +293,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerInteraction
   playerIngredients: {fileID: 71518171}
+  player: {fileID: 1655400104}
 --- !u!65 &71518170
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -341,7 +342,7 @@ GameObject:
   - component: {fileID: 85657408}
   - component: {fileID: 85657407}
   m_Layer: 0
-  m_Name: FishStation
+  m_Name: BakeStation
   m_TagString: BakeStation
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -360,17 +361,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BakeStation
   ingredientData:
-  - {fileID: 11400000, guid: b0b62da445fc2704bbcf6048af115f01, type: 2}
-  - {fileID: 11400000, guid: c9020f952a432534f8da3f8f4d20f85e, type: 2}
+  - {fileID: 11400000, guid: 6698950b476da99409cea0724dfaf271, type: 2}
+  - {fileID: 11400000, guid: 54b400b8ca13bd14c96cf8848688a902, type: 2}
   - {fileID: 11400000, guid: f3cdf58c0457d4a448f583e08a00c3d0, type: 2}
-  - {fileID: 11400000, guid: b4accdbd29c00354d94042f85ecd6e2d, type: 2}
-  - {fileID: 11400000, guid: b2f17c58b05326045800d7a8832d843e, type: 2}
-  - {fileID: 11400000, guid: a304d4034c60e9b48bf52551d81ab19a, type: 2}
   - {fileID: 11400000, guid: 45a5d6a8f3b0d98428e48d72562dc9a0, type: 2}
-  - {fileID: 11400000, guid: 6432aa86890230f408756eea5a413b53, type: 2}
+  - {fileID: 11400000, guid: b0b62da445fc2704bbcf6048af115f01, type: 2}
+  - {fileID: 11400000, guid: b4accdbd29c00354d94042f85ecd6e2d, type: 2}
   - {fileID: 11400000, guid: 8cde13f3b7b760242af54724b642f5c7, type: 2}
-  - {fileID: 11400000, guid: 4d172e0e618cb084fa618decb3af4540, type: 2}
-  - {fileID: 11400000, guid: 7c83085afb315b74f80fb4b6175653cd, type: 2}
+  player: {fileID: 0}
   playerIngredients: {fileID: 71518171}
   ingredientPanel: {fileID: 66122465}
   ingredientContainer: {fileID: 66122469}
@@ -462,7 +460,7 @@ Transform:
   m_GameObject: {fileID: 85657406}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0.7071068, z: 0, w: 0.7071068}
-  m_LocalPosition: {x: 0.98, y: 1.002, z: -1.93}
+  m_LocalPosition: {x: -0.74, y: 1.002, z: -4.22}
   m_LocalScale: {x: 3, y: 2, z: 1.5}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -524,13 +522,24 @@ PrefabInstance:
       propertyPath: RotateSpeed
       value: 0.37
       objectReference: {fileID: 0}
+    - target: {fileID: 7095771390634109103, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
+      propertyPath: playerIngredients
+      value: 
+      objectReference: {fileID: 71518171}
+    - target: {fileID: 7095771390634109103, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
+      propertyPath: ingredientComboList
+      value: 
+      objectReference: {fileID: 1655400110}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 1038946574985497473, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
       insertIndex: -1
       addedObject: {fileID: 71518168}
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 3185196736045084249, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1655400110}
   m_SourcePrefab: {fileID: 100100000, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
 --- !u!1 &182579823
 GameObject:
@@ -673,7 +682,7 @@ GameObject:
   - component: {fileID: 533701121}
   - component: {fileID: 533701125}
   m_Layer: 0
-  m_Name: BakeStation
+  m_Name: BreadStation
   m_TagString: BakeStation
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -766,7 +775,7 @@ Transform:
   m_GameObject: {fileID: 533701120}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 5.28, y: 1.002, z: -6.65}
+  m_LocalPosition: {x: 2.48, y: 1.002, z: -6.65}
   m_LocalScale: {x: 3, y: 2, z: 1.5}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -788,6 +797,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 214d51f3b4c4c904db48dc13b1a84baf, type: 2}
   - {fileID: 11400000, guid: 337237fad738ee841b14793e6e2cdc49, type: 2}
   - {fileID: 11400000, guid: b171c7ebd10b15e4592a3fce991cd66f, type: 2}
+  player: {fileID: 0}
   playerIngredients: {fileID: 71518171}
   ingredientPanel: {fileID: 66122465}
   ingredientContainer: {fileID: 66122469}
@@ -934,10 +944,145 @@ MonoBehaviour:
   m_OverrideTileSize: 0
   m_TileSize: 256
   m_OverrideVoxelSize: 0
-  m_VoxelSize: 0.06666667
+  m_VoxelSize: 0.16666667
   m_MinRegionArea: 2
   m_NavMeshData: {fileID: 0}
   m_BuildHeightMesh: 0
+--- !u!1 &593570387
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 593570392}
+  - component: {fileID: 593570391}
+  - component: {fileID: 593570390}
+  - component: {fileID: 593570389}
+  - component: {fileID: 593570388}
+  m_Layer: 0
+  m_Name: Extras Station
+  m_TagString: BakeStation
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &593570388
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 593570387}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 91699e6934e73b941b5c1ecde98e1788, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BakeStation
+  ingredientData:
+  - {fileID: 11400000, guid: d76b4328eaf1a1248b97b1b0dffda1b6, type: 2}
+  - {fileID: 11400000, guid: 54351880ceffc0d4d963f882d491b062, type: 2}
+  - {fileID: 11400000, guid: 872462de7f71d374fafd863b3a482ff3, type: 2}
+  - {fileID: 11400000, guid: 21d38c5c8499e15419468e49c7f343f6, type: 2}
+  player: {fileID: 0}
+  playerIngredients: {fileID: 71518171}
+  ingredientPanel: {fileID: 66122465}
+  ingredientContainer: {fileID: 66122469}
+  ingredientUIPrefab: {fileID: 1781108929416001661, guid: 9377f7287f451364cbd8a8318b58a072, type: 3}
+--- !u!65 &593570389
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 593570387}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 1, z: 1}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!23 &593570390
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 593570387}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &593570391
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 593570387}
+  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!4 &593570392
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 593570387}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0.7071068, z: 0, w: 0.7071068}
+  m_LocalPosition: {x: -0.63, y: 1.002, z: 0.68}
+  m_LocalScale: {x: 3, y: 2, z: 1.5}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 90, z: 0}
 --- !u!1 &1107962328
 GameObject:
   m_ObjectHideFlags: 0
@@ -1025,7 +1170,7 @@ Transform:
   m_GameObject: {fileID: 1107962328}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0.8941542, z: -0.44775915, w: 0}
-  m_LocalPosition: {x: 4.9, y: 7.2, z: 1.08}
+  m_LocalPosition: {x: 4.9, y: 7.2, z: 3.1}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1075,6 +1220,11 @@ MonoBehaviour:
     m_VarianceClampScale: 0.9
     m_ContrastAdaptiveSharpening: 0
   m_Version: 2
+--- !u!1 &1374998889 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3185196736045084249, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
+  m_PrefabInstance: {fileID: 97446846}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1496857909
 GameObject:
   m_ObjectHideFlags: 0
@@ -1195,7 +1345,7 @@ Transform:
   m_GameObject: {fileID: 1496857909}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 5.45, y: 1.002, z: 1.11}
+  m_LocalPosition: {x: 3.34, y: 1.002, z: 2.54}
   m_LocalScale: {x: 3, y: 2, z: 1.5}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1310,7 +1460,7 @@ Transform:
   m_GameObject: {fileID: 1550428360}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 10.48, y: 0.5, z: -3.06}
+  m_LocalPosition: {x: 9.61, y: 0.5, z: -9.02}
   m_LocalScale: {x: 0.8, y: 0.5, z: 0.8}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1412,6 +1562,491 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 1038946574985497473, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
   m_PrefabInstance: {fileID: 97446846}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1655400104 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7095771390634109103, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
+  m_PrefabInstance: {fileID: 97446846}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1374998889}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7c6c43279a7b4834993580ac8a3d6ecc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Player
+--- !u!114 &1655400110
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1374998889}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e4105819e85cce448bac58b4cf4f309a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::IngredientComboList
+  Combinations:
+  - dishName: Wit Broodje Haring
+    breads: 
+    fish: 
+    sauces: 
+    drinks: 
+    extras: 
+    checkBaked: 0
+    baked: 0
+    checkFried: 0
+    fried: 0
+  - dishName: Bruin Broodje Haring
+    breads: 
+    fish: 
+    sauces: 
+    drinks: 
+    extras: 
+    checkBaked: 0
+    baked: 0
+    checkFried: 0
+    fried: 0
+  - dishName: Gluten-Vrij Broodje Haring
+    breads: 
+    fish: 
+    sauces: 
+    drinks: 
+    extras: 
+    checkBaked: 0
+    baked: 0
+    checkFried: 0
+    fried: 0
+  - dishName: Wit Broodje Zalm
+    breads: 
+    fish: 
+    sauces: 
+    drinks: 
+    extras: 
+    checkBaked: 0
+    baked: 0
+    checkFried: 0
+    fried: 0
+  - dishName: Bruin Broodje Zalm
+    breads: 
+    fish: 
+    sauces: 
+    drinks: 
+    extras: 
+    checkBaked: 0
+    baked: 0
+    checkFried: 0
+    fried: 0
+  - dishName: Gluten-Vrij Broodje Zalm
+    breads: 
+    fish: 
+    sauces: 
+    drinks: 
+    extras: 
+    checkBaked: 0
+    baked: 0
+    checkFried: 0
+    fried: 0
+  - dishName: Wit Broodje Paling
+    breads: 
+    fish: 
+    sauces: 
+    drinks: 
+    extras: 
+    checkBaked: 0
+    baked: 0
+    checkFried: 0
+    fried: 0
+  - dishName: Bruin Broodje Paling
+    breads: 
+    fish: 
+    sauces: 
+    drinks: 
+    extras: 
+    checkBaked: 0
+    baked: 0
+    checkFried: 0
+    fried: 0
+  - dishName: Gluten-Vrij Broodje Paling
+    breads: 
+    fish: 
+    sauces: 
+    drinks: 
+    extras: 
+    checkBaked: 0
+    baked: 0
+    checkFried: 0
+    fried: 0
+  - dishName: Wit Broodje Makreel
+    breads: 
+    fish: 
+    sauces: 
+    drinks: 
+    extras: 
+    checkBaked: 0
+    baked: 0
+    checkFried: 0
+    fried: 0
+  - dishName: Bruin Broodje Makreel
+    breads: 
+    fish: 
+    sauces: 
+    drinks: 
+    extras: 
+    checkBaked: 0
+    baked: 0
+    checkFried: 0
+    fried: 0
+  - dishName: Gluten-Vrij Broodje Makreel
+    breads: 
+    fish: 
+    sauces: 
+    drinks: 
+    extras: 
+    checkBaked: 0
+    baked: 0
+    checkFried: 0
+    fried: 0
+  - dishName: Wit Broodje Kibbeling
+    breads: 
+    fish: 
+    sauces: 
+    drinks: 
+    extras: 
+    checkBaked: 0
+    baked: 0
+    checkFried: 0
+    fried: 1
+  - dishName: Bruin Broodje Kibbeling
+    breads: 
+    fish: 
+    sauces: 
+    drinks: 
+    extras: 
+    checkBaked: 0
+    baked: 0
+    checkFried: 0
+    fried: 1
+  - dishName: Gluten-Vrij Broodje Kibbeling
+    breads: 
+    fish: 
+    sauces: 
+    drinks: 
+    extras: 
+    checkBaked: 0
+    baked: 0
+    checkFried: 0
+    fried: 1
+  - dishName: Kibbeling
+    breads: 
+    fish: 
+    sauces: 
+    drinks: 
+    extras: 
+    checkBaked: 0
+    baked: 0
+    checkFried: 0
+    fried: 1
+  - dishName: Inktvisringen
+    breads: 
+    fish: 
+    sauces: 
+    drinks: 
+    extras: 
+    checkBaked: 0
+    baked: 0
+    checkFried: 0
+    fried: 1
+  - dishName: Garnalen
+    breads: 
+    fish: 
+    sauces: 
+    drinks: 
+    extras: 
+    checkBaked: 0
+    baked: 1
+    checkFried: 0
+    fried: 0
+  - dishName: Visfrietjes
+    breads: 
+    fish: 
+    sauces: 
+    drinks: 
+    extras: 
+    checkBaked: 0
+    baked: 0
+    checkFried: 0
+    fried: 1
+--- !u!1 &1977573710
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1977573715}
+  - component: {fileID: 1977573714}
+  - component: {fileID: 1977573713}
+  - component: {fileID: 1977573712}
+  - component: {fileID: 1977573711}
+  m_Layer: 0
+  m_Name: FishStation
+  m_TagString: BakeStation
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1977573711
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1977573710}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 91699e6934e73b941b5c1ecde98e1788, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BakeStation
+  ingredientData:
+  - {fileID: 11400000, guid: 7c83085afb315b74f80fb4b6175653cd, type: 2}
+  - {fileID: 11400000, guid: b4accdbd29c00354d94042f85ecd6e2d, type: 2}
+  - {fileID: 11400000, guid: 8cde13f3b7b760242af54724b642f5c7, type: 2}
+  - {fileID: 11400000, guid: 8eb27a1aa77d8d54ab718f6add1f7b5f, type: 2}
+  - {fileID: 11400000, guid: 849c52a7084695b41b7e9b5caf321f76, type: 2}
+  player: {fileID: 0}
+  playerIngredients: {fileID: 71518171}
+  ingredientPanel: {fileID: 66122465}
+  ingredientContainer: {fileID: 66122469}
+  ingredientUIPrefab: {fileID: 1781108929416001661, guid: 9377f7287f451364cbd8a8318b58a072, type: 3}
+--- !u!65 &1977573712
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1977573710}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 1, z: 1}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!23 &1977573713
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1977573710}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &1977573714
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1977573710}
+  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!4 &1977573715
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1977573710}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0.7071068, z: 0, w: 0.7071068}
+  m_LocalPosition: {x: 8.91, y: 1.002, z: -3.68}
+  m_LocalScale: {x: 3, y: 2, z: 1.5}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 90, z: 0}
+--- !u!1 &2010114662
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2010114667}
+  - component: {fileID: 2010114666}
+  - component: {fileID: 2010114665}
+  - component: {fileID: 2010114664}
+  - component: {fileID: 2010114663}
+  m_Layer: 0
+  m_Name: Sauce Station
+  m_TagString: BakeStation
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &2010114663
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2010114662}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 91699e6934e73b941b5c1ecde98e1788, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BakeStation
+  ingredientData:
+  - {fileID: 11400000, guid: 58e630cec4853304f913172893779e58, type: 2}
+  - {fileID: 11400000, guid: 44bf68d6682951e4d801aaa523b8f4b2, type: 2}
+  - {fileID: 11400000, guid: 9636b5c4033432d4e80b0a116739f4ed, type: 2}
+  - {fileID: 11400000, guid: 65327b6b94d24aa41b980e996fdd9c51, type: 2}
+  player: {fileID: 0}
+  playerIngredients: {fileID: 71518171}
+  ingredientPanel: {fileID: 66122465}
+  ingredientContainer: {fileID: 66122469}
+  ingredientUIPrefab: {fileID: 1781108929416001661, guid: 9377f7287f451364cbd8a8318b58a072, type: 3}
+--- !u!65 &2010114664
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2010114662}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 1, z: 1}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!23 &2010114665
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2010114662}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &2010114666
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2010114662}
+  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!4 &2010114667
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2010114662}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0.7071068, z: 0, w: 0.7071068}
+  m_LocalPosition: {x: 8.91, y: 1.002, z: 1.46}
+  m_LocalScale: {x: 3, y: 2, z: 1.5}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 90, z: 0}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -1421,6 +2056,9 @@ SceneRoots:
   - {fileID: 552198041}
   - {fileID: 533701124}
   - {fileID: 85657411}
+  - {fileID: 593570392}
+  - {fileID: 2010114667}
+  - {fileID: 1977573715}
   - {fileID: 1496857914}
   - {fileID: 1550428364}
   - {fileID: 97446846}

@@ -3,7 +3,7 @@ using UnityEngine;
 
 public class ReceiptData : MonoBehaviour
 {
-   public Receipt CurrentOrder {  get; private set; }
+    public Receipt CurrentOrder {  get; private set; }
     [SerializeField] private TMP_Text Order;
    
     public void Setup(Receipt OrderCopy)
@@ -13,5 +13,10 @@ public class ReceiptData : MonoBehaviour
         Order.text = $"Order #{CurrentOrder.OrderNumber}\n" +
                              $"Food: {CurrentOrder.Food}\n" +
                              $"Drink: {CurrentOrder.Drink}";
+    }
+
+    public void DeleteReceipt()
+    {
+        Destroy(gameObject);
     }
 }

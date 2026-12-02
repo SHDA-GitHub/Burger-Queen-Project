@@ -20,7 +20,7 @@ Material:
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_Name: ToonShader
+  m_Name: ToonShader Knoflook 1
   m_Shader: {fileID: -6465566751694194690, guid: 37623aad8189ea44a966a2fef8812ac5, type: 3}
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
@@ -46,7 +46,7 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _Textures:
-        m_Texture: {fileID: 2800000, guid: a86aa09b969eeae44b7e3d0efe2b82cb, type: 3}
+        m_Texture: {fileID: 2800000, guid: 052f9d7b1d6b5fb4fbd697b5e16a609a, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - unity_Lightmaps:

@@ -8,8 +8,8 @@ public class IngredientUI : MonoBehaviour
     private IngredientData ingredientData;
     private BakeStation bakeStation;
 
-    private Image ingredientIcon;
-    private TMP_Text ingredientName;
+    public Image ingredientIcon;
+    public TMP_Text ingredientName;
 
     private Button selectButton;
 
