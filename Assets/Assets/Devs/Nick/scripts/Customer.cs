@@ -14,10 +14,12 @@ public class Customer : MonoBehaviour
     private bool CustomerHasSpot;
     public bool GaveReceipt;
     [Header("receipt stuff")]
-    [SerializeField]List<string> Foods;
-    [SerializeField] List<string> Drinks;
+    [SerializeField] public List<string> Foods;
+    [SerializeField] public List<string> Drinks;
     public string Chosenfood;
     public string ChosenDrink;
+    public ReceiptData CustomerReceipt;
+
     void Start()
     {
         Player = FindAnyObjectByType<Player>();
@@ -74,7 +76,20 @@ public class Customer : MonoBehaviour
         ChosenDrink = Drinks[DrinkChoise];
         
     }
-        
+
+    public bool RemoveFood(string foodName)
+    {
+        if (Chosenfood == foodName)
+        {
+            Chosenfood = null;
+            CustomerReceipt.UpdateFood("Delivered!");
+
+            return true;
+        }
+
+        return false;
+    }
+
     public void DestroyCustomer()
     {
         /*

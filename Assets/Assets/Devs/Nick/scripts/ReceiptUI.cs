@@ -11,12 +11,11 @@ public class ReceiptUI : MonoBehaviour
     public Transform Spawn;
     public Vector3 ReceiptSpawnPoint;
     int SpawnedReceiptsAmount;
+    public ReceiptData LastCreatedReceipt;
 
     private void Start()
     {
         PlayerScript = FindAnyObjectByType<Player>();
-        
-
     }
 
     public void MakeReceipt()
@@ -32,13 +31,13 @@ public class ReceiptUI : MonoBehaviour
         Spawned.transform.SetParent(Spawn);
         Spawned.transform.localScale = new Vector3(0.7f,0.7f,1);
         SpawnedReceiptsAmount++;
-        
-        if(Spawned.TryGetComponent<ReceiptData>(out var Display))
-        {
-            
-            Display.Setup(copy);
-        }
 
+        if (Spawned.TryGetComponent<ReceiptData>(out var Display))
+        {
+            Display.Setup(copy);
+
+            LastCreatedReceipt = Display;
+        }
     }
 
 

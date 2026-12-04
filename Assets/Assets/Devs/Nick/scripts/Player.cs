@@ -50,7 +50,7 @@ public class Player : MonoBehaviour
             IsFried
         );
 
-        Debug.Log("Current food: " + ChosenFood);
+        Debug.Log("Current food: " + CurrentFood);
     }
 
     public void SetCookingState(bool baked, bool fried)
@@ -90,6 +90,7 @@ public class Player : MonoBehaviour
                 ChosenDrink = CurrentCustomer.ChosenDrink;
                 ChosenFood = CurrentCustomer.Chosenfood;
                 ReceiptUI.MakeReceipt();
+                CurrentCustomer.CustomerReceipt = ReceiptUI.LastCreatedReceipt;
                 ChosenFood = null;
                 ChosenDrink = null;
                 CurrentCustomer.GaveReceipt = true;
@@ -97,5 +98,16 @@ public class Player : MonoBehaviour
 
             }
         }
+        else if (CustomerInRange == true && CurrentCustomer.GaveReceipt == true)
+        {
+            if (CurrentCustomer != null && !string.IsNullOrEmpty(CurrentFood))
+            {
+                if (CurrentCustomer.RemoveFood(CurrentFood))
+                {
+                    Debug.Log("Matching food delivered!");
+                }
+            }
+        }
     }
+
 }
