@@ -8,6 +8,8 @@ TagManager:
   - TrashCan
   - CustomerSpot
   - Customer
+  - Scale
+  - Knife
   layers:
   - Default
   - TransparentFX
