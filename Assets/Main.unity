@@ -838,11 +838,27 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
       propertyPath: Foods.Array.size
-      value: 6
+      value: 7
       objectReference: {fileID: 0}
     - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
       propertyPath: Drinks.Array.size
       value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
+      propertyPath: 'Foods.Array.data[0]'
+      value: Kabeljauw
+      objectReference: {fileID: 0}
+    - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
+      propertyPath: 'Foods.Array.data[1]'
+      value: Garnalen
+      objectReference: {fileID: 0}
+    - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
+      propertyPath: 'Foods.Array.data[2]'
+      value: Mosselen
+      objectReference: {fileID: 0}
+    - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
+      propertyPath: 'Foods.Array.data[3]'
+      value: Inktvisringen
       objectReference: {fileID: 0}
     - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
       propertyPath: 'Foods.Array.data[4]'
@@ -850,7 +866,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
       propertyPath: 'Foods.Array.data[5]'
-      value: kebab
+      value: Visfrietjes
+      objectReference: {fileID: 0}
+    - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
+      propertyPath: 'Foods.Array.data[6]'
+      value: Schol
       objectReference: {fileID: 0}
     - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
       propertyPath: 'Drinks.Array.data[4]'
@@ -1069,12 +1089,32 @@ PrefabInstance:
     m_TransformParent: {fileID: 1534960380}
     m_Modifications:
     - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
+      propertyPath: RotationSpeed
+      value: 2.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
       propertyPath: Foods.Array.size
-      value: 6
+      value: 7
       objectReference: {fileID: 0}
     - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
       propertyPath: Drinks.Array.size
       value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
+      propertyPath: 'Foods.Array.data[0]'
+      value: Kabeljauw
+      objectReference: {fileID: 0}
+    - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
+      propertyPath: 'Foods.Array.data[1]'
+      value: Garnalen
+      objectReference: {fileID: 0}
+    - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
+      propertyPath: 'Foods.Array.data[2]'
+      value: Mosselen
+      objectReference: {fileID: 0}
+    - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
+      propertyPath: 'Foods.Array.data[3]'
+      value: Inktvisringen
       objectReference: {fileID: 0}
     - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
       propertyPath: 'Foods.Array.data[4]'
@@ -1082,7 +1122,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
       propertyPath: 'Foods.Array.data[5]'
-      value: kebab
+      value: Visfrietjes
+      objectReference: {fileID: 0}
+    - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
+      propertyPath: 'Foods.Array.data[6]'
+      value: Schol
       objectReference: {fileID: 0}
     - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
       propertyPath: 'Drinks.Array.data[4]'
@@ -1155,12 +1199,32 @@ PrefabInstance:
     m_TransformParent: {fileID: 1534960380}
     m_Modifications:
     - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
+      propertyPath: RotationSpeed
+      value: 2.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
       propertyPath: Foods.Array.size
-      value: 6
+      value: 7
       objectReference: {fileID: 0}
     - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
       propertyPath: Drinks.Array.size
       value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
+      propertyPath: 'Foods.Array.data[0]'
+      value: Kabeljauw
+      objectReference: {fileID: 0}
+    - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
+      propertyPath: 'Foods.Array.data[1]'
+      value: Garnalen
+      objectReference: {fileID: 0}
+    - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
+      propertyPath: 'Foods.Array.data[2]'
+      value: Mosselen
+      objectReference: {fileID: 0}
+    - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
+      propertyPath: 'Foods.Array.data[3]'
+      value: Inktvisringen
       objectReference: {fileID: 0}
     - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
       propertyPath: 'Foods.Array.data[4]'
@@ -1168,7 +1232,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
       propertyPath: 'Foods.Array.data[5]'
-      value: kebab
+      value: Visfrietjes
+      objectReference: {fileID: 0}
+    - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
+      propertyPath: 'Foods.Array.data[6]'
+      value: Schol
       objectReference: {fileID: 0}
     - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
       propertyPath: 'Drinks.Array.data[4]'
@@ -1532,12 +1600,32 @@ PrefabInstance:
     m_TransformParent: {fileID: 1534960380}
     m_Modifications:
     - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
+      propertyPath: RotationSpeed
+      value: 2.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
       propertyPath: Foods.Array.size
-      value: 6
+      value: 7
       objectReference: {fileID: 0}
     - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
       propertyPath: Drinks.Array.size
       value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
+      propertyPath: 'Foods.Array.data[0]'
+      value: Kabeljauw
+      objectReference: {fileID: 0}
+    - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
+      propertyPath: 'Foods.Array.data[1]'
+      value: Garnalen
+      objectReference: {fileID: 0}
+    - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
+      propertyPath: 'Foods.Array.data[2]'
+      value: Mosselen
+      objectReference: {fileID: 0}
+    - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
+      propertyPath: 'Foods.Array.data[3]'
+      value: Inktvisringen
       objectReference: {fileID: 0}
     - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
       propertyPath: 'Foods.Array.data[4]'
@@ -1545,7 +1633,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
       propertyPath: 'Foods.Array.data[5]'
-      value: kebab
+      value: Visfrietjes
+      objectReference: {fileID: 0}
+    - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
+      propertyPath: 'Foods.Array.data[6]'
+      value: Schol
       objectReference: {fileID: 0}
     - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
       propertyPath: 'Drinks.Array.data[4]'
@@ -2165,6 +2257,7 @@ MonoBehaviour:
   Canvas: {fileID: 432806479}
   Spawn: {fileID: 1866580816}
   ReceiptSpawnPoint: {x: 0, y: 0, z: 0}
+  LastCreatedReceipt: {fileID: 0}
 --- !u!4 &1652378547
 Transform:
   m_ObjectHideFlags: 0
