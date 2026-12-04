@@ -60,7 +60,7 @@ public class BakeStation : MonoBehaviour
         {
             player.CurrentItem = ingredient;
 
-            player.UpdateChosenFood();
+            player.UpdateCurrentFood();
         }
 
         Debug.Log("collected " + ingredient.name);

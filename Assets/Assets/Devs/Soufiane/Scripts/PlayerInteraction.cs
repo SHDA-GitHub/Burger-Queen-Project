@@ -108,7 +108,7 @@ public class PlayerInteraction : MonoBehaviour
 
         player.CurrentItem = null;
 
-        player.UpdateChosenFood();
+        player.UpdateCurrentFood();
 
         Debug.Log("ingredients trashed");
     }

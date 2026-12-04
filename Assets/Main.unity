@@ -1698,6 +1698,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 770989070228998024, guid: 8761da884bacaf04dad4c09584556590, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1557646218}
+    - targetCorrespondingSourceObject: {fileID: 770989070228998024, guid: 8761da884bacaf04dad4c09584556590, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1557646219}
   m_SourcePrefab: {fileID: 100100000, guid: 8761da884bacaf04dad4c09584556590, type: 3}
 --- !u!1 &1557646217 stripped
 GameObject:
@@ -1725,6 +1728,31 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 2.0000005, y: 3.1021366, z: 5.8000016}
   m_Center: {x: 0, y: 1.5510683, z: 0.006568791}
+--- !u!114 &1557646219
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1557646217}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 91699e6934e73b941b5c1ecde98e1788, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BakeStation
+  ingredientData:
+  - {fileID: 11400000, guid: 6698950b476da99409cea0724dfaf271, type: 2}
+  - {fileID: 11400000, guid: 54b400b8ca13bd14c96cf8848688a902, type: 2}
+  - {fileID: 11400000, guid: f3cdf58c0457d4a448f583e08a00c3d0, type: 2}
+  - {fileID: 11400000, guid: 45a5d6a8f3b0d98428e48d72562dc9a0, type: 2}
+  - {fileID: 11400000, guid: b0b62da445fc2704bbcf6048af115f01, type: 2}
+  - {fileID: 11400000, guid: b4accdbd29c00354d94042f85ecd6e2d, type: 2}
+  - {fileID: 11400000, guid: 8cde13f3b7b760242af54724b642f5c7, type: 2}
+  player: {fileID: 0}
+  playerIngredients: {fileID: 0}
+  ingredientPanel: {fileID: 0}
+  ingredientContainer: {fileID: 0}
+  ingredientUIPrefab: {fileID: 1781108929416001661, guid: 9377f7287f451364cbd8a8318b58a072, type: 3}
 --- !u!1 &1652378545
 GameObject:
   m_ObjectHideFlags: 0

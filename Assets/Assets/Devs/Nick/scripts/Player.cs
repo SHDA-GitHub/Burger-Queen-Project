@@ -10,6 +10,8 @@ public class Player : MonoBehaviour
     ReceiptUI ReceiptUI;
     public string ChosenFood;
     public string ChosenDrink;
+    public string CurrentFood;
+    public string CurrentDrink;
 
     [Header("Ingredient Recognition")]
     [SerializeField] private PlayerIngredients playerIngredients;
@@ -34,15 +36,15 @@ public class Player : MonoBehaviour
 
     }
 
-    public void UpdateChosenFood()
+    public void UpdateCurrentFood()
     {
         if (playerIngredients == null || ingredientComboList == null)
         {
-            ChosenFood = null;
+            CurrentFood = null;
             return;
         }
 
-        ChosenFood = ingredientComboList.GetMatchingDish(
+        CurrentFood = ingredientComboList.GetMatchingDish(
             playerIngredients.CurrentIngredients,
             IsBaked,
             IsFried
@@ -56,7 +58,7 @@ public class Player : MonoBehaviour
         IsBaked = baked;
         IsFried = fried;
 
-        UpdateChosenFood();
+        UpdateCurrentFood();
     }
 
     private void OnTriggerEnter(Collider other)
