@@ -335,6 +335,7 @@ GameObject:
   - component: {fileID: 202434061}
   - component: {fileID: 202434060}
   - component: {fileID: 202434059}
+  - component: {fileID: 202434063}
   m_Layer: 0
   m_Name: Interaction
   m_TagString: Untagged
@@ -405,6 +406,209 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1547984771}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &202434063
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 202434058}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e4105819e85cce448bac58b4cf4f309a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::IngredientComboList
+  Combinations:
+  - dishName: Wit Broodje Haring
+    breads: 00000000i
+    fish: 00000000i
+    sauces: 
+    drinks: 
+    extras: 
+    checkBaked: 0
+    baked: 0
+    checkFried: 0
+    fried: 0
+  - dishName: Bruin Broodje Haring
+    breads: 01000000i
+    fish: 00000000i
+    sauces: 
+    drinks: 
+    extras: 
+    checkBaked: 0
+    baked: 0
+    checkFried: 0
+    fried: 0
+  - dishName: Gluten-Vrij Broodje Haring
+    breads: 02000000i
+    fish: 00000000i
+    sauces: 
+    drinks: 
+    extras: 
+    checkBaked: 0
+    baked: 0
+    checkFried: 0
+    fried: 0
+  - dishName: Wit Broodje Zalm
+    breads: 00000000i
+    fish: 01000000i
+    sauces: 
+    drinks: 
+    extras: 
+    checkBaked: 0
+    baked: 0
+    checkFried: 0
+    fried: 0
+  - dishName: Bruin Broodje Zalm
+    breads: 01000000i
+    fish: 01000000i
+    sauces: 
+    drinks: 
+    extras: 
+    checkBaked: 0
+    baked: 0
+    checkFried: 0
+    fried: 0
+  - dishName: Gluten-Vrij Broodje Zalm
+    breads: 02000000i
+    fish: 01000000i
+    sauces: 
+    drinks: 
+    extras: 
+    checkBaked: 0
+    baked: 0
+    checkFried: 0
+    fried: 0
+  - dishName: Wit Broodje Paling
+    breads: 00000000i
+    fish: 02000000i
+    sauces: 
+    drinks: 
+    extras: 
+    checkBaked: 0
+    baked: 0
+    checkFried: 0
+    fried: 0
+  - dishName: Bruin Broodje Paling
+    breads: 01000000i
+    fish: 02000000i
+    sauces: 
+    drinks: 
+    extras: 
+    checkBaked: 0
+    baked: 0
+    checkFried: 0
+    fried: 0
+  - dishName: Gluten-Vrij Broodje Paling
+    breads: 02000000i
+    fish: 02000000i
+    sauces: 
+    drinks: 
+    extras: 
+    checkBaked: 0
+    baked: 0
+    checkFried: 0
+    fried: 0
+  - dishName: Wit Broodje Makreel
+    breads: 00000000i
+    fish: 03000000i
+    sauces: 
+    drinks: 
+    extras: 
+    checkBaked: 0
+    baked: 0
+    checkFried: 0
+    fried: 0
+  - dishName: Bruin Broodje Makreel
+    breads: 01000000i
+    fish: 03000000i
+    sauces: 
+    drinks: 
+    extras: 
+    checkBaked: 0
+    baked: 0
+    checkFried: 0
+    fried: 0
+  - dishName: Gluten-Vrij Broodje Makreel
+    breads: 02000000i
+    fish: 03000000i
+    sauces: 
+    drinks: 
+    extras: 
+    checkBaked: 0
+    baked: 0
+    checkFried: 0
+    fried: 0
+  - dishName: Wit Broodje Kibbeling
+    breads: 00000000i
+    fish: 0d000000i
+    sauces: 
+    drinks: 
+    extras: 
+    checkBaked: 0
+    baked: 0
+    checkFried: 0
+    fried: 1
+  - dishName: Bruin Broodje Kibbeling
+    breads: 01000000i
+    fish: 0d000000i
+    sauces: 
+    drinks: 
+    extras: 
+    checkBaked: 0
+    baked: 0
+    checkFried: 0
+    fried: 1
+  - dishName: Gluten-Vrij Broodje Kibbeling
+    breads: 02000000i
+    fish: 0d000000i
+    sauces: 
+    drinks: 
+    extras: 
+    checkBaked: 0
+    baked: 0
+    checkFried: 0
+    fried: 1
+  - dishName: Kibbeling
+    breads: 
+    fish: 0d000000i
+    sauces: 
+    drinks: 
+    extras: 
+    checkBaked: 0
+    baked: 0
+    checkFried: 0
+    fried: 1
+  - dishName: Inktvisringen
+    breads: 
+    fish: 04000000i
+    sauces: 
+    drinks: 
+    extras: 
+    checkBaked: 0
+    baked: 0
+    checkFried: 0
+    fried: 1
+  - dishName: Garnalen
+    breads: 
+    fish: 06000000i
+    sauces: 
+    drinks: 
+    extras: 
+    checkBaked: 0
+    baked: 1
+    checkFried: 0
+    fried: 0
+  - dishName: Visfrietjes
+    breads: 
+    fish: 0c000000i
+    sauces: 
+    drinks: 
+    extras: 
+    checkBaked: 0
+    baked: 0
+    checkFried: 0
+    fried: 1
 --- !u!1 &315271522
 GameObject:
   m_ObjectHideFlags: 0
@@ -1768,29 +1972,21 @@ PrefabInstance:
     - target: {fileID: 7095771390634109103, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
       propertyPath: ingredientComboList
       value: 
-      objectReference: {fileID: 1547984772}
+      objectReference: {fileID: 202434063}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 1038946574985497473, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
       insertIndex: -1
       addedObject: {fileID: 202434062}
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 3185196736045084249, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1547984772}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
---- !u!1 &1547984769 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 3185196736045084249, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
-  m_PrefabInstance: {fileID: 1547984768}
-  m_PrefabAsset: {fileID: 0}
 --- !u!114 &1547984770 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 7095771390634109103, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
   m_PrefabInstance: {fileID: 1547984768}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1547984769}
+  m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 7c6c43279a7b4834993580ac8a3d6ecc, type: 3}
@@ -1801,209 +1997,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 1038946574985497473, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
   m_PrefabInstance: {fileID: 1547984768}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &1547984772
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1547984769}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e4105819e85cce448bac58b4cf4f309a, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::IngredientComboList
-  Combinations:
-  - dishName: Wit Broodje Haring
-    breads: 
-    fish: 
-    sauces: 
-    drinks: 
-    extras: 
-    checkBaked: 0
-    baked: 0
-    checkFried: 0
-    fried: 0
-  - dishName: Bruin Broodje Haring
-    breads: 
-    fish: 
-    sauces: 
-    drinks: 
-    extras: 
-    checkBaked: 0
-    baked: 0
-    checkFried: 0
-    fried: 0
-  - dishName: Gluten-Vrij Broodje Haring
-    breads: 
-    fish: 
-    sauces: 
-    drinks: 
-    extras: 
-    checkBaked: 0
-    baked: 0
-    checkFried: 0
-    fried: 0
-  - dishName: Wit Broodje Zalm
-    breads: 
-    fish: 
-    sauces: 
-    drinks: 
-    extras: 
-    checkBaked: 0
-    baked: 0
-    checkFried: 0
-    fried: 0
-  - dishName: Bruin Broodje Zalm
-    breads: 
-    fish: 
-    sauces: 
-    drinks: 
-    extras: 
-    checkBaked: 0
-    baked: 0
-    checkFried: 0
-    fried: 0
-  - dishName: Gluten-Vrij Broodje Zalm
-    breads: 
-    fish: 
-    sauces: 
-    drinks: 
-    extras: 
-    checkBaked: 0
-    baked: 0
-    checkFried: 0
-    fried: 0
-  - dishName: Wit Broodje Paling
-    breads: 
-    fish: 
-    sauces: 
-    drinks: 
-    extras: 
-    checkBaked: 0
-    baked: 0
-    checkFried: 0
-    fried: 0
-  - dishName: Bruin Broodje Paling
-    breads: 
-    fish: 
-    sauces: 
-    drinks: 
-    extras: 
-    checkBaked: 0
-    baked: 0
-    checkFried: 0
-    fried: 0
-  - dishName: Gluten-Vrij Broodje Paling
-    breads: 
-    fish: 
-    sauces: 
-    drinks: 
-    extras: 
-    checkBaked: 0
-    baked: 0
-    checkFried: 0
-    fried: 0
-  - dishName: Wit Broodje Makreel
-    breads: 
-    fish: 
-    sauces: 
-    drinks: 
-    extras: 
-    checkBaked: 0
-    baked: 0
-    checkFried: 0
-    fried: 0
-  - dishName: Bruin Broodje Makreel
-    breads: 
-    fish: 
-    sauces: 
-    drinks: 
-    extras: 
-    checkBaked: 0
-    baked: 0
-    checkFried: 0
-    fried: 0
-  - dishName: Gluten-Vrij Broodje Makreel
-    breads: 
-    fish: 
-    sauces: 
-    drinks: 
-    extras: 
-    checkBaked: 0
-    baked: 0
-    checkFried: 0
-    fried: 0
-  - dishName: Wit Broodje Kibbeling
-    breads: 
-    fish: 
-    sauces: 
-    drinks: 
-    extras: 
-    checkBaked: 0
-    baked: 0
-    checkFried: 0
-    fried: 1
-  - dishName: Bruin Broodje Kibbeling
-    breads: 
-    fish: 
-    sauces: 
-    drinks: 
-    extras: 
-    checkBaked: 0
-    baked: 0
-    checkFried: 0
-    fried: 1
-  - dishName: Gluten-Vrij Broodje Kibbeling
-    breads: 
-    fish: 
-    sauces: 
-    drinks: 
-    extras: 
-    checkBaked: 0
-    baked: 0
-    checkFried: 0
-    fried: 1
-  - dishName: Kibbeling
-    breads: 
-    fish: 
-    sauces: 
-    drinks: 
-    extras: 
-    checkBaked: 0
-    baked: 0
-    checkFried: 0
-    fried: 1
-  - dishName: Inktvisringen
-    breads: 
-    fish: 
-    sauces: 
-    drinks: 
-    extras: 
-    checkBaked: 0
-    baked: 0
-    checkFried: 0
-    fried: 1
-  - dishName: Garnalen
-    breads: 
-    fish: 
-    sauces: 
-    drinks: 
-    extras: 
-    checkBaked: 0
-    baked: 1
-    checkFried: 0
-    fried: 0
-  - dishName: Visfrietjes
-    breads: 
-    fish: 
-    sauces: 
-    drinks: 
-    extras: 
-    checkBaked: 0
-    baked: 0
-    checkFried: 0
-    fried: 1
 --- !u!1001 &1557646216
 PrefabInstance:
   m_ObjectHideFlags: 0
