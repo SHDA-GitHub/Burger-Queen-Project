@@ -121,6 +121,26 @@ public partial class @ThirdPersonMovement: IInputActionCollection2, IDisposable
                     ""interactions"": """",
                     ""initialStateCheck"": false,
                     ""priority"": 0
+                },
+                {
+                    ""name"": ""Slice"",
+                    ""type"": ""Button"",
+                    ""id"": ""7bfb1a43-340c-47b0-96d2-9e2a442718ac"",
+                    ""expectedControlType"": """",
+                    ""processors"": """",
+                    ""interactions"": """",
+                    ""initialStateCheck"": false,
+                    ""priority"": 0
+                },
+                {
+                    ""name"": ""Scale"",
+                    ""type"": ""Button"",
+                    ""id"": ""4c3a2b8e-8356-4b16-9ca8-c3a3a960c9c2"",
+                    ""expectedControlType"": """",
+                    ""processors"": """",
+                    ""interactions"": """",
+                    ""initialStateCheck"": false,
+                    ""priority"": 0
                 }
             ],
             ""bindings"": [
@@ -211,6 +231,28 @@ public partial class @ThirdPersonMovement: IInputActionCollection2, IDisposable
                     ""action"": ""r"",
                     ""isComposite"": false,
                     ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""6ebec29d-fc92-4fa5-8e47-e26d87f6e5ee"",
+                    ""path"": ""<Keyboard>/1"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""Slice"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""9a040477-a25e-4a8c-8106-4110a40820cf"",
+                    ""path"": ""<Keyboard>/2"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""Scale"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
                 }
             ]
         }
@@ -222,6 +264,8 @@ public partial class @ThirdPersonMovement: IInputActionCollection2, IDisposable
         m_Player_Move = m_Player.FindAction("Move", throwIfNotFound: true);
         m_Player_Interact = m_Player.FindAction("Interact", throwIfNotFound: true);
         m_Player_r = m_Player.FindAction("r", throwIfNotFound: true);
+        m_Player_Slice = m_Player.FindAction("Slice", throwIfNotFound: true);
+        m_Player_Scale = m_Player.FindAction("Scale", throwIfNotFound: true);
     }
 
     ~@ThirdPersonMovement()
@@ -305,6 +349,8 @@ public partial class @ThirdPersonMovement: IInputActionCollection2, IDisposable
     private readonly InputAction m_Player_Move;
     private readonly InputAction m_Player_Interact;
     private readonly InputAction m_Player_r;
+    private readonly InputAction m_Player_Slice;
+    private readonly InputAction m_Player_Scale;
     /// <summary>
     /// Provides access to input actions defined in input action map "Player".
     /// </summary>
@@ -328,6 +374,14 @@ public partial class @ThirdPersonMovement: IInputActionCollection2, IDisposable
         /// Provides access to the underlying input action "Player/r".
         /// </summary>
         public InputAction @r => m_Wrapper.m_Player_r;
+        /// <summary>
+        /// Provides access to the underlying input action "Player/Slice".
+        /// </summary>
+        public InputAction @Slice => m_Wrapper.m_Player_Slice;
+        /// <summary>
+        /// Provides access to the underlying input action "Player/Scale".
+        /// </summary>
+        public InputAction @Scale => m_Wrapper.m_Player_Scale;
         /// <summary>
         /// Provides access to the underlying input action map instance.
         /// </summary>
@@ -363,6 +417,12 @@ public partial class @ThirdPersonMovement: IInputActionCollection2, IDisposable
             @r.started += instance.OnR;
             @r.performed += instance.OnR;
             @r.canceled += instance.OnR;
+            @Slice.started += instance.OnSlice;
+            @Slice.performed += instance.OnSlice;
+            @Slice.canceled += instance.OnSlice;
+            @Scale.started += instance.OnScale;
+            @Scale.performed += instance.OnScale;
+            @Scale.canceled += instance.OnScale;
         }
 
         /// <summary>
@@ -383,6 +443,12 @@ public partial class @ThirdPersonMovement: IInputActionCollection2, IDisposable
             @r.started -= instance.OnR;
             @r.performed -= instance.OnR;
             @r.canceled -= instance.OnR;
+            @Slice.started -= instance.OnSlice;
+            @Slice.performed -= instance.OnSlice;
+            @Slice.canceled -= instance.OnSlice;
+            @Scale.started -= instance.OnScale;
+            @Scale.performed -= instance.OnScale;
+            @Scale.canceled -= instance.OnScale;
         }
 
         /// <summary>
@@ -444,5 +510,19 @@ public partial class @ThirdPersonMovement: IInputActionCollection2, IDisposable
         /// <seealso cref="UnityEngine.InputSystem.InputAction.performed" />
         /// <seealso cref="UnityEngine.InputSystem.InputAction.canceled" />
         void OnR(InputAction.CallbackContext context);
+        /// <summary>
+        /// Method invoked when associated input action "Slice" is either <see cref="UnityEngine.InputSystem.InputAction.started" />, <see cref="UnityEngine.InputSystem.InputAction.performed" /> or <see cref="UnityEngine.InputSystem.InputAction.canceled" />.
+        /// </summary>
+        /// <seealso cref="UnityEngine.InputSystem.InputAction.started" />
+        /// <seealso cref="UnityEngine.InputSystem.InputAction.performed" />
+        /// <seealso cref="UnityEngine.InputSystem.InputAction.canceled" />
+        void OnSlice(InputAction.CallbackContext context);
+        /// <summary>
+        /// Method invoked when associated input action "Scale" is either <see cref="UnityEngine.InputSystem.InputAction.started" />, <see cref="UnityEngine.InputSystem.InputAction.performed" /> or <see cref="UnityEngine.InputSystem.InputAction.canceled" />.
+        /// </summary>
+        /// <seealso cref="UnityEngine.InputSystem.InputAction.started" />
+        /// <seealso cref="UnityEngine.InputSystem.InputAction.performed" />
+        /// <seealso cref="UnityEngine.InputSystem.InputAction.canceled" />
+        void OnScale(InputAction.CallbackContext context);
     }
 }
