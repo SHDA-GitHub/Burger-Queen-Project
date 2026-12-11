@@ -104,6 +104,7 @@ public class Player : MonoBehaviour
             {
                 if (CurrentCustomer.RemoveFood(CurrentFood))
                 {
+                    playerIngredients.ClearIngredients();
                     Debug.Log("Matching food delivered!");
                 }
             }

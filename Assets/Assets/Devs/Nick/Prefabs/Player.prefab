@@ -126,6 +126,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 3778125820554468372}
+  - {fileID: 7577342289090169498}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!33 &5375746251695788567
@@ -222,7 +223,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
   rb: {fileID: 1555828484220243266}
   MovementSpeed: 4.2
-  RotateSpeed: 0
+  RotateSpeed: 0.37
 --- !u!54 &1555828484220243266
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -262,3 +263,299 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7c6c43279a7b4834993580ac8a3d6ecc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Player
+  CustomerInRange: 0
+  ChosenFood: 
+  ChosenDrink: 
+  CurrentFood: 
+  CurrentDrink: 
+  playerIngredients: {fileID: 8250969334110115608}
+  ingredientComboList: {fileID: 8094530713282705077}
+  CurrentItem: {fileID: 0}
+  IsBaked: 0
+  IsFried: 0
+--- !u!1 &3295279992336169202
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7577342289090169498}
+  - component: {fileID: 3382661628549102672}
+  - component: {fileID: 1550969087018252570}
+  - component: {fileID: 8250969334110115608}
+  - component: {fileID: 8094530713282705077}
+  m_Layer: 0
+  m_Name: Interaction
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7577342289090169498
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3295279992336169202}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0.85}
+  m_LocalScale: {x: 0.5, y: 0.5, z: 0.75}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1038946574985497473}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!65 &3382661628549102672
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3295279992336169202}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 1, z: 1}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &1550969087018252570
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3295279992336169202}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93cd7acdbee0add46bc4386978155f11, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerInteraction
+  playerIngredients: {fileID: 8250969334110115608}
+  player: {fileID: 7095771390634109103}
+--- !u!114 &8250969334110115608
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3295279992336169202}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d3922f2646c1ac848ae7a08ca215a4a8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerIngredients
+  startingIngredients: {fileID: 0}
+--- !u!114 &8094530713282705077
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3295279992336169202}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e4105819e85cce448bac58b4cf4f309a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::IngredientComboList
+  Combinations:
+  - dishName: Wit Broodje Haring
+    breads: 00000000i
+    fish: 00000000i
+    sauces: 
+    drinks: 
+    extras: 
+    checkBaked: 0
+    baked: 0
+    checkFried: 0
+    fried: 0
+  - dishName: Bruin Broodje Haring
+    breads: 01000000i
+    fish: 00000000i
+    sauces: 
+    drinks: 
+    extras: 
+    checkBaked: 0
+    baked: 0
+    checkFried: 0
+    fried: 0
+  - dishName: Gluten-Vrij Broodje Haring
+    breads: 02000000i
+    fish: 00000000i
+    sauces: 
+    drinks: 
+    extras: 
+    checkBaked: 0
+    baked: 0
+    checkFried: 0
+    fried: 0
+  - dishName: Wit Broodje Zalm
+    breads: 00000000i
+    fish: 01000000i
+    sauces: 
+    drinks: 
+    extras: 
+    checkBaked: 0
+    baked: 0
+    checkFried: 0
+    fried: 0
+  - dishName: Bruin Broodje Zalm
+    breads: 01000000i
+    fish: 01000000i
+    sauces: 
+    drinks: 
+    extras: 
+    checkBaked: 0
+    baked: 0
+    checkFried: 0
+    fried: 0
+  - dishName: Gluten-Vrij Broodje Zalm
+    breads: 02000000i
+    fish: 01000000i
+    sauces: 
+    drinks: 
+    extras: 
+    checkBaked: 0
+    baked: 0
+    checkFried: 0
+    fried: 0
+  - dishName: Wit Broodje Paling
+    breads: 00000000i
+    fish: 02000000i
+    sauces: 
+    drinks: 
+    extras: 
+    checkBaked: 0
+    baked: 0
+    checkFried: 0
+    fried: 0
+  - dishName: Bruin Broodje Paling
+    breads: 01000000i
+    fish: 02000000i
+    sauces: 
+    drinks: 
+    extras: 
+    checkBaked: 0
+    baked: 0
+    checkFried: 0
+    fried: 0
+  - dishName: Gluten-Vrij Broodje Paling
+    breads: 02000000i
+    fish: 02000000i
+    sauces: 
+    drinks: 
+    extras: 
+    checkBaked: 0
+    baked: 0
+    checkFried: 0
+    fried: 0
+  - dishName: Wit Broodje Makreel
+    breads: 00000000i
+    fish: 03000000i
+    sauces: 
+    drinks: 
+    extras: 
+    checkBaked: 0
+    baked: 0
+    checkFried: 0
+    fried: 0
+  - dishName: Bruin Broodje Makreel
+    breads: 01000000i
+    fish: 03000000i
+    sauces: 
+    drinks: 
+    extras: 
+    checkBaked: 0
+    baked: 0
+    checkFried: 0
+    fried: 0
+  - dishName: Gluten-Vrij Broodje Makreel
+    breads: 02000000i
+    fish: 03000000i
+    sauces: 
+    drinks: 
+    extras: 
+    checkBaked: 0
+    baked: 0
+    checkFried: 0
+    fried: 0
+  - dishName: Wit Broodje Kibbeling
+    breads: 00000000i
+    fish: 0d000000i
+    sauces: 
+    drinks: 
+    extras: 
+    checkBaked: 0
+    baked: 0
+    checkFried: 0
+    fried: 1
+  - dishName: Bruin Broodje Kibbeling
+    breads: 01000000i
+    fish: 0d000000i
+    sauces: 
+    drinks: 
+    extras: 
+    checkBaked: 0
+    baked: 0
+    checkFried: 0
+    fried: 1
+  - dishName: Gluten-Vrij Broodje Kibbeling
+    breads: 02000000i
+    fish: 0d000000i
+    sauces: 
+    drinks: 
+    extras: 
+    checkBaked: 0
+    baked: 0
+    checkFried: 0
+    fried: 1
+  - dishName: Kibbeling
+    breads: 
+    fish: 0d000000i
+    sauces: 
+    drinks: 
+    extras: 
+    checkBaked: 0
+    baked: 0
+    checkFried: 0
+    fried: 1
+  - dishName: Inktvisringen
+    breads: 
+    fish: 04000000i
+    sauces: 
+    drinks: 
+    extras: 
+    checkBaked: 0
+    baked: 0
+    checkFried: 0
+    fried: 1
+  - dishName: Garnalen
+    breads: 
+    fish: 06000000i
+    sauces: 
+    drinks: 
+    extras: 
+    checkBaked: 0
+    baked: 1
+    checkFried: 0
+    fried: 0
+  - dishName: Visfrietjes
+    breads: 
+    fish: 0c000000i
+    sauces: 
+    drinks: 
+    extras: 
+    checkBaked: 0
+    baked: 0
+    checkFried: 0
+    fried: 1
