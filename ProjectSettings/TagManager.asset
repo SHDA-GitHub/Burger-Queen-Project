@@ -10,6 +10,8 @@ TagManager:
   - Customer
   - Scale
   - Knife
+  - CutKnife
+  - FishPart
   layers:
   - Default
   - TransparentFX

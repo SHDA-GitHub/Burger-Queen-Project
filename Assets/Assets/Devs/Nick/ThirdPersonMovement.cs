@@ -121,6 +121,46 @@ public partial class @ThirdPersonMovement: IInputActionCollection2, IDisposable
                     ""interactions"": """",
                     ""initialStateCheck"": false,
                     ""priority"": 0
+                },
+                {
+                    ""name"": ""Slice"",
+                    ""type"": ""Button"",
+                    ""id"": ""7bfb1a43-340c-47b0-96d2-9e2a442718ac"",
+                    ""expectedControlType"": """",
+                    ""processors"": """",
+                    ""interactions"": """",
+                    ""initialStateCheck"": false,
+                    ""priority"": 0
+                },
+                {
+                    ""name"": ""Scale"",
+                    ""type"": ""Button"",
+                    ""id"": ""4c3a2b8e-8356-4b16-9ca8-c3a3a960c9c2"",
+                    ""expectedControlType"": """",
+                    ""processors"": """",
+                    ""interactions"": """",
+                    ""initialStateCheck"": false,
+                    ""priority"": 0
+                },
+                {
+                    ""name"": ""click"",
+                    ""type"": ""Button"",
+                    ""id"": ""0572abbb-139b-42b5-a3aa-d226f0ab3e07"",
+                    ""expectedControlType"": """",
+                    ""processors"": """",
+                    ""interactions"": """",
+                    ""initialStateCheck"": false,
+                    ""priority"": 0
+                },
+                {
+                    ""name"": ""nothing"",
+                    ""type"": ""Button"",
+                    ""id"": ""ccf6cc6c-9668-4bf2-94db-f978239ead48"",
+                    ""expectedControlType"": """",
+                    ""processors"": """",
+                    ""interactions"": """",
+                    ""initialStateCheck"": false,
+                    ""priority"": 0
                 }
             ],
             ""bindings"": [
@@ -211,6 +251,50 @@ public partial class @ThirdPersonMovement: IInputActionCollection2, IDisposable
                     ""action"": ""r"",
                     ""isComposite"": false,
                     ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""6ebec29d-fc92-4fa5-8e47-e26d87f6e5ee"",
+                    ""path"": ""<Keyboard>/1"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""Slice"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""9a040477-a25e-4a8c-8106-4110a40820cf"",
+                    ""path"": ""<Keyboard>/2"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""Scale"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""5ab0f173-b6da-47b8-8299-882a5d8e0ddf"",
+                    ""path"": ""<Mouse>/leftButton"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""click"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""03c00797-50ed-47f0-918a-2aea53f40346"",
+                    ""path"": ""<Keyboard>/3"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""nothing"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
                 }
             ]
         }
@@ -222,6 +306,10 @@ public partial class @ThirdPersonMovement: IInputActionCollection2, IDisposable
         m_Player_Move = m_Player.FindAction("Move", throwIfNotFound: true);
         m_Player_Interact = m_Player.FindAction("Interact", throwIfNotFound: true);
         m_Player_r = m_Player.FindAction("r", throwIfNotFound: true);
+        m_Player_Slice = m_Player.FindAction("Slice", throwIfNotFound: true);
+        m_Player_Scale = m_Player.FindAction("Scale", throwIfNotFound: true);
+        m_Player_click = m_Player.FindAction("click", throwIfNotFound: true);
+        m_Player_nothing = m_Player.FindAction("nothing", throwIfNotFound: true);
     }
 
     ~@ThirdPersonMovement()
@@ -305,6 +393,10 @@ public partial class @ThirdPersonMovement: IInputActionCollection2, IDisposable
     private readonly InputAction m_Player_Move;
     private readonly InputAction m_Player_Interact;
     private readonly InputAction m_Player_r;
+    private readonly InputAction m_Player_Slice;
+    private readonly InputAction m_Player_Scale;
+    private readonly InputAction m_Player_click;
+    private readonly InputAction m_Player_nothing;
     /// <summary>
     /// Provides access to input actions defined in input action map "Player".
     /// </summary>
@@ -328,6 +420,22 @@ public partial class @ThirdPersonMovement: IInputActionCollection2, IDisposable
         /// Provides access to the underlying input action "Player/r".
         /// </summary>
         public InputAction @r => m_Wrapper.m_Player_r;
+        /// <summary>
+        /// Provides access to the underlying input action "Player/Slice".
+        /// </summary>
+        public InputAction @Slice => m_Wrapper.m_Player_Slice;
+        /// <summary>
+        /// Provides access to the underlying input action "Player/Scale".
+        /// </summary>
+        public InputAction @Scale => m_Wrapper.m_Player_Scale;
+        /// <summary>
+        /// Provides access to the underlying input action "Player/click".
+        /// </summary>
+        public InputAction @click => m_Wrapper.m_Player_click;
+        /// <summary>
+        /// Provides access to the underlying input action "Player/nothing".
+        /// </summary>
+        public InputAction @nothing => m_Wrapper.m_Player_nothing;
         /// <summary>
         /// Provides access to the underlying input action map instance.
         /// </summary>
@@ -363,6 +471,18 @@ public partial class @ThirdPersonMovement: IInputActionCollection2, IDisposable
             @r.started += instance.OnR;
             @r.performed += instance.OnR;
             @r.canceled += instance.OnR;
+            @Slice.started += instance.OnSlice;
+            @Slice.performed += instance.OnSlice;
+            @Slice.canceled += instance.OnSlice;
+            @Scale.started += instance.OnScale;
+            @Scale.performed += instance.OnScale;
+            @Scale.canceled += instance.OnScale;
+            @click.started += instance.OnClick;
+            @click.performed += instance.OnClick;
+            @click.canceled += instance.OnClick;
+            @nothing.started += instance.OnNothing;
+            @nothing.performed += instance.OnNothing;
+            @nothing.canceled += instance.OnNothing;
         }
 
         /// <summary>
@@ -383,6 +503,18 @@ public partial class @ThirdPersonMovement: IInputActionCollection2, IDisposable
             @r.started -= instance.OnR;
             @r.performed -= instance.OnR;
             @r.canceled -= instance.OnR;
+            @Slice.started -= instance.OnSlice;
+            @Slice.performed -= instance.OnSlice;
+            @Slice.canceled -= instance.OnSlice;
+            @Scale.started -= instance.OnScale;
+            @Scale.performed -= instance.OnScale;
+            @Scale.canceled -= instance.OnScale;
+            @click.started -= instance.OnClick;
+            @click.performed -= instance.OnClick;
+            @click.canceled -= instance.OnClick;
+            @nothing.started -= instance.OnNothing;
+            @nothing.performed -= instance.OnNothing;
+            @nothing.canceled -= instance.OnNothing;
         }
 
         /// <summary>
@@ -444,5 +576,33 @@ public partial class @ThirdPersonMovement: IInputActionCollection2, IDisposable
         /// <seealso cref="UnityEngine.InputSystem.InputAction.performed" />
         /// <seealso cref="UnityEngine.InputSystem.InputAction.canceled" />
         void OnR(InputAction.CallbackContext context);
+        /// <summary>
+        /// Method invoked when associated input action "Slice" is either <see cref="UnityEngine.InputSystem.InputAction.started" />, <see cref="UnityEngine.InputSystem.InputAction.performed" /> or <see cref="UnityEngine.InputSystem.InputAction.canceled" />.
+        /// </summary>
+        /// <seealso cref="UnityEngine.InputSystem.InputAction.started" />
+        /// <seealso cref="UnityEngine.InputSystem.InputAction.performed" />
+        /// <seealso cref="UnityEngine.InputSystem.InputAction.canceled" />
+        void OnSlice(InputAction.CallbackContext context);
+        /// <summary>
+        /// Method invoked when associated input action "Scale" is either <see cref="UnityEngine.InputSystem.InputAction.started" />, <see cref="UnityEngine.InputSystem.InputAction.performed" /> or <see cref="UnityEngine.InputSystem.InputAction.canceled" />.
+        /// </summary>
+        /// <seealso cref="UnityEngine.InputSystem.InputAction.started" />
+        /// <seealso cref="UnityEngine.InputSystem.InputAction.performed" />
+        /// <seealso cref="UnityEngine.InputSystem.InputAction.canceled" />
+        void OnScale(InputAction.CallbackContext context);
+        /// <summary>
+        /// Method invoked when associated input action "click" is either <see cref="UnityEngine.InputSystem.InputAction.started" />, <see cref="UnityEngine.InputSystem.InputAction.performed" /> or <see cref="UnityEngine.InputSystem.InputAction.canceled" />.
+        /// </summary>
+        /// <seealso cref="UnityEngine.InputSystem.InputAction.started" />
+        /// <seealso cref="UnityEngine.InputSystem.InputAction.performed" />
+        /// <seealso cref="UnityEngine.InputSystem.InputAction.canceled" />
+        void OnClick(InputAction.CallbackContext context);
+        /// <summary>
+        /// Method invoked when associated input action "nothing" is either <see cref="UnityEngine.InputSystem.InputAction.started" />, <see cref="UnityEngine.InputSystem.InputAction.performed" /> or <see cref="UnityEngine.InputSystem.InputAction.canceled" />.
+        /// </summary>
+        /// <seealso cref="UnityEngine.InputSystem.InputAction.started" />
+        /// <seealso cref="UnityEngine.InputSystem.InputAction.performed" />
+        /// <seealso cref="UnityEngine.InputSystem.InputAction.canceled" />
+        void OnNothing(InputAction.CallbackContext context);
     }
 }

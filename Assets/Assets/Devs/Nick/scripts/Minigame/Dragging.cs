@@ -1,0 +1,55 @@
+using UnityEngine;
+using UnityEngine.InputSystem;
+
+public class Dragging : MonoBehaviour
+{
+    ThirdPersonMovement Input;
+    Vector3 MousePos;
+    Vector3 RaycastHit;
+    GameObject CurrentPart;
+
+    void Start()
+    {
+        Input = new ThirdPersonMovement();
+        Input.Player.Enable();
+        Input.Player.click.performed += GetFishPart;
+    }
+
+    
+    void Update()
+    {
+        if (Mouse.current != null)
+        {
+            MousePos = Mouse.current.position.ReadValue();
+            Ray ray = Camera.main.ScreenPointToRay(MousePos);
+            if (Physics.Raycast(ray, out RaycastHit Hit))
+            {
+                RaycastHit = Hit.point;
+            }
+            Vector3 FishPos = new Vector3(RaycastHit.x, transform.position.y, RaycastHit.z);
+            CurrentPart.transform.position = FishPos;
+
+        }
+    }
+    public void GetFishPart(InputAction.CallbackContext context)
+    {
+        if (Mouse.current != null)
+        {
+            MousePos = Mouse.current.position.ReadValue();
+            Ray ray = Camera.main.ScreenPointToRay(MousePos);
+            if (Physics.Raycast(ray, out RaycastHit Hit))
+            {
+                if (Hit.collider.CompareTag("FishPart"))
+                {
+                    CurrentPart = Hit.collider.gameObject;
+                }
+
+            }
+
+        }
+    }
+    public void LoseFishPart(InputAction.CallbackContext context)
+    {
+        CurrentPart = null; 
+    }
+}
