@@ -6,7 +6,8 @@ public class FishMinigame: MonoBehaviour
     public enum Knifes
     {
         ScaleKnife,
-        CutKnife
+        CutKnife,
+        Nothing
     }
    [SerializeField] Knifes KnifeState;
     Vector3 MousePos;
@@ -22,6 +23,7 @@ public class FishMinigame: MonoBehaviour
         Input.Player.Enable();
         Input.Player.Slice.performed += GetSliceKnife;
         Input.Player.Scale.performed += GetScaleKnife;
+        Input.Player.nothing.performed += GetNothing;
 
     }
 
@@ -83,5 +85,11 @@ public class FishMinigame: MonoBehaviour
     {
         CutKnife.transform.position = KnifeSpawn.position;
         KnifeState = Knifes.ScaleKnife; return;
+    }
+    public void GetNothing(InputAction.CallbackContext context)
+    {
+        Scaleknife.transform.position = KnifeSpawn.position;
+        CutKnife.transform.position = KnifeSpawn.position;
+        KnifeState = Knifes.Nothing; return;
     }
 }

@@ -11,6 +11,7 @@ TagManager:
   - Scale
   - Knife
   - CutKnife
+  - FishPart
   layers:
   - Default
   - TransparentFX
