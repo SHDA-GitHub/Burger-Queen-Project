@@ -109,6 +109,7 @@ public class Player : MonoBehaviour
                 {
                     playerIngredients.ClearIngredients();
                     currencyReference.AddCurrency(1);
+                    currencyReference.AddScore(2);
                     Debug.Log("Matching food delivered!");
                 }
             }

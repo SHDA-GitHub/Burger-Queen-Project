@@ -26,6 +26,13 @@ public class ScoreScript : MonoBehaviour
         currency += gained;
     }
 
+    public void AddScore(int scoreReward)
+    {
+        float gained = scoreReward;
+
+        score += gained;
+    }
+
     void Update()
     {
         currencyText.text = currency.ToString();
