@@ -19,12 +19,15 @@ public class Player : MonoBehaviour
 
     public IngredientData CurrentItem;
 
+    private ScoreScript currencyReference;
+
     public bool IsBaked;
     public bool IsFried;
 
     void Start()
     {
         ReceiptUI = FindAnyObjectByType<ReceiptUI>();
+        currencyReference = FindAnyObjectByType<ScoreScript>();
         PlayerActions = new ThirdPersonMovement();
         CustomerInRange = false;
         PlayerActions.Player.Enable();
@@ -105,6 +108,7 @@ public class Player : MonoBehaviour
                 if (CurrentCustomer.RemoveFood(CurrentFood))
                 {
                     playerIngredients.ClearIngredients();
+                    currencyReference.AddCurrency(1);
                     Debug.Log("Matching food delivered!");
                 }
             }
