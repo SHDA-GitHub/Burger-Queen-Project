@@ -864,16 +864,36 @@ PrefabInstance:
       value: Schol
       objectReference: {fileID: 0}
     - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
+      propertyPath: 'Drinks.Array.data[0]'
+      value: Cola
+      objectReference: {fileID: 0}
+    - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
+      propertyPath: 'Drinks.Array.data[1]'
+      value: Fanta
+      objectReference: {fileID: 0}
+    - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
+      propertyPath: 'Drinks.Array.data[2]'
+      value: Sprite
+      objectReference: {fileID: 0}
+    - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
+      propertyPath: 'Drinks.Array.data[3]'
+      value: Ice Tea
+      objectReference: {fileID: 0}
+    - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
       propertyPath: 'Drinks.Array.data[4]'
-      value: water
+      value: Cassis
       objectReference: {fileID: 0}
     - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
       propertyPath: 'Drinks.Array.data[5]'
-      value: ice-tea
+      value: Spa Rood
       objectReference: {fileID: 0}
     - target: {fileID: 4300074947316583631, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
       propertyPath: m_Name
       value: Customer
+      objectReference: {fileID: 0}
+    - target: {fileID: 4300074947316583631, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6873518981588190406, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
       propertyPath: m_LocalPosition.x
@@ -975,7 +995,7 @@ MonoBehaviour:
   m_OverrideVoxelSize: 0
   m_VoxelSize: 0.16666667
   m_MinRegionArea: 2
-  m_NavMeshData: {fileID: 23800000, guid: 32b249232019b9441953d56af15b1b9f, type: 2}
+  m_NavMeshData: {fileID: 23800000, guid: f25db66d9ff720a46aac9e0e211ea285, type: 2}
   m_BuildHeightMesh: 0
 --- !u!64 &580580767
 MeshCollider:
@@ -1120,16 +1140,36 @@ PrefabInstance:
       value: Schol
       objectReference: {fileID: 0}
     - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
+      propertyPath: 'Drinks.Array.data[0]'
+      value: Cola
+      objectReference: {fileID: 0}
+    - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
+      propertyPath: 'Drinks.Array.data[1]'
+      value: Fanta
+      objectReference: {fileID: 0}
+    - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
+      propertyPath: 'Drinks.Array.data[2]'
+      value: Sprite
+      objectReference: {fileID: 0}
+    - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
+      propertyPath: 'Drinks.Array.data[3]'
+      value: Ice Tea
+      objectReference: {fileID: 0}
+    - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
       propertyPath: 'Drinks.Array.data[4]'
-      value: water
+      value: Cassis
       objectReference: {fileID: 0}
     - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
       propertyPath: 'Drinks.Array.data[5]'
-      value: ice-tea
+      value: Spa Rood
       objectReference: {fileID: 0}
     - target: {fileID: 4300074947316583631, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
       propertyPath: m_Name
       value: Customer (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4300074947316583631, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6873518981588190406, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
       propertyPath: m_LocalPosition.x
@@ -1230,16 +1270,36 @@ PrefabInstance:
       value: Schol
       objectReference: {fileID: 0}
     - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
+      propertyPath: 'Drinks.Array.data[0]'
+      value: Cola
+      objectReference: {fileID: 0}
+    - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
+      propertyPath: 'Drinks.Array.data[1]'
+      value: Fanta
+      objectReference: {fileID: 0}
+    - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
+      propertyPath: 'Drinks.Array.data[2]'
+      value: Sprite
+      objectReference: {fileID: 0}
+    - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
+      propertyPath: 'Drinks.Array.data[3]'
+      value: Ice Tea
+      objectReference: {fileID: 0}
+    - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
       propertyPath: 'Drinks.Array.data[4]'
-      value: water
+      value: Cassis
       objectReference: {fileID: 0}
     - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
       propertyPath: 'Drinks.Array.data[5]'
-      value: ice-tea
+      value: Spa Rood
       objectReference: {fileID: 0}
     - target: {fileID: 4300074947316583631, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
       propertyPath: m_Name
       value: Customer (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4300074947316583631, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6873518981588190406, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
       propertyPath: m_LocalPosition.x
@@ -1706,16 +1766,36 @@ PrefabInstance:
       value: Schol
       objectReference: {fileID: 0}
     - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
+      propertyPath: 'Drinks.Array.data[0]'
+      value: Cola
+      objectReference: {fileID: 0}
+    - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
+      propertyPath: 'Drinks.Array.data[1]'
+      value: Fanta
+      objectReference: {fileID: 0}
+    - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
+      propertyPath: 'Drinks.Array.data[2]'
+      value: Sprite
+      objectReference: {fileID: 0}
+    - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
+      propertyPath: 'Drinks.Array.data[3]'
+      value: Ice Tea
+      objectReference: {fileID: 0}
+    - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
       propertyPath: 'Drinks.Array.data[4]'
-      value: water
+      value: Cassis
       objectReference: {fileID: 0}
     - target: {fileID: 3048732925495458561, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
       propertyPath: 'Drinks.Array.data[5]'
-      value: ice-tea
+      value: Spa Rood
       objectReference: {fileID: 0}
     - target: {fileID: 4300074947316583631, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
       propertyPath: m_Name
       value: Customer
+      objectReference: {fileID: 0}
+    - target: {fileID: 4300074947316583631, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6873518981588190406, guid: 5c64c1f23cb2688478ae69e70de7916e, type: 3}
       propertyPath: m_LocalPosition.x
@@ -1865,6 +1945,139 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1720320507}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &1278186889
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 142086408231001394, guid: 8761da884bacaf04dad4c09584556590, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.57
+      objectReference: {fileID: 0}
+    - target: {fileID: 142086408231001394, guid: 8761da884bacaf04dad4c09584556590, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.57
+      objectReference: {fileID: 0}
+    - target: {fileID: 142086408231001394, guid: 8761da884bacaf04dad4c09584556590, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.57
+      objectReference: {fileID: 0}
+    - target: {fileID: 142086408231001394, guid: 8761da884bacaf04dad4c09584556590, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -2.59
+      objectReference: {fileID: 0}
+    - target: {fileID: 142086408231001394, guid: 8761da884bacaf04dad4c09584556590, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.00000011920929
+      objectReference: {fileID: 0}
+    - target: {fileID: 142086408231001394, guid: 8761da884bacaf04dad4c09584556590, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 1.7
+      objectReference: {fileID: 0}
+    - target: {fileID: 142086408231001394, guid: 8761da884bacaf04dad4c09584556590, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 142086408231001394, guid: 8761da884bacaf04dad4c09584556590, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 142086408231001394, guid: 8761da884bacaf04dad4c09584556590, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 142086408231001394, guid: 8761da884bacaf04dad4c09584556590, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 142086408231001394, guid: 8761da884bacaf04dad4c09584556590, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 142086408231001394, guid: 8761da884bacaf04dad4c09584556590, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 180
+      objectReference: {fileID: 0}
+    - target: {fileID: 142086408231001394, guid: 8761da884bacaf04dad4c09584556590, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 142086408231001394, guid: 8761da884bacaf04dad4c09584556590, type: 3}
+      propertyPath: m_ConstrainProportionsScale
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 770989070228998024, guid: 8761da884bacaf04dad4c09584556590, type: 3}
+      propertyPath: m_Name
+      value: SodaStation_Prefab
+      objectReference: {fileID: 0}
+    - target: {fileID: 770989070228998024, guid: 8761da884bacaf04dad4c09584556590, type: 3}
+      propertyPath: m_TagString
+      value: BakeStation
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 770989070228998024, guid: 8761da884bacaf04dad4c09584556590, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1278186892}
+    - targetCorrespondingSourceObject: {fileID: 770989070228998024, guid: 8761da884bacaf04dad4c09584556590, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1278186891}
+  m_SourcePrefab: {fileID: 100100000, guid: 8761da884bacaf04dad4c09584556590, type: 3}
+--- !u!1 &1278186890 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 770989070228998024, guid: 8761da884bacaf04dad4c09584556590, type: 3}
+  m_PrefabInstance: {fileID: 1278186889}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1278186891
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1278186890}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 91699e6934e73b941b5c1ecde98e1788, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BakeStation
+  ingredientData:
+  - {fileID: 11400000, guid: 605db14bfd892e74ebf2efa4f7f4c99f, type: 2}
+  - {fileID: 11400000, guid: 67276c5717dde9f49960f623ddf8b11e, type: 2}
+  - {fileID: 11400000, guid: ab7b8ce5fab3d094689b274e97a05c82, type: 2}
+  - {fileID: 11400000, guid: 90559432aaa4d5440802704ef1a24d51, type: 2}
+  - {fileID: 11400000, guid: fec54ae3ef96ca744a9570728cd3b956, type: 2}
+  - {fileID: 11400000, guid: 6503b522bab635644900fb8aaecc9d22, type: 2}
+  player: {fileID: 1547984770}
+  playerIngredients: {fileID: 202434059}
+  ingredientPanel: {fileID: 1833893887}
+  ingredientContainer: {fileID: 1833893892}
+  ingredientUIPrefab: {fileID: 1781108929416001661, guid: 9377f7287f451364cbd8a8318b58a072, type: 3}
+--- !u!65 &1278186892
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1278186890}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 2.0000005, y: 3.1021366, z: 5.8000016}
+  m_Center: {x: 0, y: 1.5510683, z: 0.006568791}
 --- !u!1001 &1473960726
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2168,7 +2381,7 @@ PrefabInstance:
       objectReference: {fileID: 1184686266}
     - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
       propertyPath: Combinations.Array.size
-      value: 26
+      value: 32
       objectReference: {fileID: 0}
     - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
       propertyPath: Combinations.Array.data[19].fried
@@ -2199,6 +2412,10 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
+      propertyPath: Combinations.Array.data[26].fried
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
       propertyPath: Combinations.Array.data[19].dishName
       value: Schol
       objectReference: {fileID: 0}
@@ -2225,6 +2442,30 @@ PrefabInstance:
     - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
       propertyPath: Combinations.Array.data[25].dishName
       value: Zeebaars
+      objectReference: {fileID: 0}
+    - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
+      propertyPath: Combinations.Array.data[26].dishName
+      value: Cola
+      objectReference: {fileID: 0}
+    - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
+      propertyPath: Combinations.Array.data[27].dishName
+      value: Fanta
+      objectReference: {fileID: 0}
+    - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
+      propertyPath: Combinations.Array.data[28].dishName
+      value: Sprite
+      objectReference: {fileID: 0}
+    - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
+      propertyPath: Combinations.Array.data[29].dishName
+      value: Ice Tea
+      objectReference: {fileID: 0}
+    - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
+      propertyPath: Combinations.Array.data[30].dishName
+      value: Cassis
+      objectReference: {fileID: 0}
+    - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
+      propertyPath: Combinations.Array.data[31].dishName
+      value: Spa Rood
       objectReference: {fileID: 0}
     - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
       propertyPath: Combinations.Array.data[15].dishPrefab
@@ -2259,6 +2500,34 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
+      propertyPath: Combinations.Array.data[26].fish.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
+      propertyPath: Combinations.Array.data[26].drinks.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
+      propertyPath: Combinations.Array.data[27].drinks.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
+      propertyPath: Combinations.Array.data[28].drinks.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
+      propertyPath: Combinations.Array.data[29].drinks.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
+      propertyPath: Combinations.Array.data[30].drinks.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
+      propertyPath: Combinations.Array.data[31].drinks.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
       propertyPath: 'Combinations.Array.data[19].fish.Array.data[0]'
       value: 9
       objectReference: {fileID: 0}
@@ -2285,6 +2554,30 @@ PrefabInstance:
     - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
       propertyPath: 'Combinations.Array.data[25].fish.Array.data[0]'
       value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
+      propertyPath: 'Combinations.Array.data[26].fish.Array.data[0]'
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
+      propertyPath: 'Combinations.Array.data[27].drinks.Array.data[0]'
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
+      propertyPath: 'Combinations.Array.data[28].drinks.Array.data[0]'
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
+      propertyPath: 'Combinations.Array.data[29].drinks.Array.data[0]'
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
+      propertyPath: 'Combinations.Array.data[30].drinks.Array.data[0]'
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
+      propertyPath: 'Combinations.Array.data[31].drinks.Array.data[0]'
+      value: 5
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -3911,5 +4204,6 @@ SceneRoots:
   - {fileID: 1519815419}
   - {fileID: 1473960726}
   - {fileID: 1557646216}
+  - {fileID: 1278186889}
   - {fileID: 1547984768}
   - {fileID: 1833893892}

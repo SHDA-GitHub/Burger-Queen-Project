@@ -55,6 +55,22 @@ public class Player : MonoBehaviour
         Debug.Log("Current food: " + CurrentFood);
     }
 
+    public void UpdateCurrentDrink()
+    {
+        if (playerIngredients == null || ingredientComboList == null)
+        {
+            CurrentDrink = null;
+            return;
+        }
+
+        CurrentDrink = ingredientComboList.GetMatchingDish(
+            playerIngredients.CurrentIngredients,
+            IsFried
+        );
+
+        Debug.Log("Current food: " + CurrentFood);
+    }
+
     public void SetCookingState(bool baked, bool fried)
     {
         IsBaked = baked;
@@ -110,6 +126,17 @@ public class Player : MonoBehaviour
                     currencyReference.AddCurrency(1);
                     currencyReference.AddScore(2);
                     Debug.Log("Matching food delivered!");
+                    Destroy(ingredientComboList.currentDishModel);
+                }
+            }
+            if (CurrentCustomer != null && !string.IsNullOrEmpty(CurrentDrink))
+            {
+                if (CurrentCustomer.RemoveFood(CurrentDrink))
+                {
+                    playerIngredients.ClearIngredients();
+                    currencyReference.AddCurrency(1);
+                    currencyReference.AddScore(2);
+                    Debug.Log("Matching drink delivered!");
                     Destroy(ingredientComboList.currentDishModel);
                 }
             }
