@@ -12,7 +12,7 @@ TagManager:
   - Knife
   - CutKnife
   - FishPart
-  - IngredientChecker
+  - Graat
   layers:
   - Default
   - TransparentFX

@@ -17,8 +17,13 @@ public class CutHead : MonoBehaviour
     }
     private void OnTriggerEnter(Collider other)
     {
+        if (other.gameObject.CompareTag("TrashCan"))
+        {
+            Destroy(gameObject);
+        }
         if (other.gameObject.CompareTag("CutKnife"))
         {
+            gameObject.transform.parent = null;
             Fish.HasHead = false;
             rb.useGravity = true;
         }

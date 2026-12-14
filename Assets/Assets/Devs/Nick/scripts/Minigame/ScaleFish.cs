@@ -15,8 +15,9 @@ public class FishMinigame: MonoBehaviour
     ThirdPersonMovement Input;
     [SerializeField] private GameObject Scaleknife;
     [SerializeField] private GameObject CutKnife;
-    Vector3 RaycastHit;
+    Vector3 raycastHit;
     [SerializeField] Transform KnifeSpawn;
+
     void Start()
     {
         Input = new ThirdPersonMovement();
@@ -48,17 +49,21 @@ public class FishMinigame: MonoBehaviour
 
     public void ScaleFish()
     {
+       
         if (Mouse.current != null)
         {
             MousePos = Mouse.current.position.ReadValue();
             Ray ray = Camera.main.ScreenPointToRay(MousePos);
             if (Physics.Raycast(ray, out RaycastHit Hit))
             {
-                RaycastHit = Hit.point;
+                raycastHit = Hit.point;
+
             }
-            Vector3 KnifePos = new Vector3(RaycastHit.x, transform.position.y, RaycastHit.z);
+            Vector3 KnifePos = new Vector3(raycastHit.x,raycastHit.y, raycastHit.z);
             Scaleknife.transform.position = KnifePos;
         }
+     
+
     }
     public void CutFish()
     {
@@ -68,9 +73,9 @@ public class FishMinigame: MonoBehaviour
             Ray ray = Camera.main.ScreenPointToRay(MousePos);
             if (Physics.Raycast(ray, out RaycastHit Hit))
             {
-                RaycastHit = Hit.point;
+                raycastHit = Hit.point;
             }
-            Vector3 KnifePos = new Vector3(RaycastHit.x, transform.position.y, RaycastHit.z);
+            Vector3 KnifePos = new Vector3(raycastHit.x, raycastHit.y, raycastHit.z);
             CutKnife.transform.position = KnifePos;
         }
     }

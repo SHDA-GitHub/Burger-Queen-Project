@@ -13,12 +13,13 @@ public class Dragging : MonoBehaviour
         Input = new ThirdPersonMovement();
         Input.Player.Enable();
         Input.Player.click.performed += GetFishPart;
+        Input.Player.click.canceled += LoseFishPart;
     }
 
     
     void Update()
     {
-        if (Mouse.current != null)
+        if (Mouse.current != null && CurrentPart != null)
         {
             MousePos = Mouse.current.position.ReadValue();
             Ray ray = Camera.main.ScreenPointToRay(MousePos);

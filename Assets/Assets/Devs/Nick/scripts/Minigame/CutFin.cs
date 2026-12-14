@@ -17,8 +17,13 @@ public class CutFin : MonoBehaviour
     }
     private void OnTriggerEnter(Collider other)
     {
+        if (other.gameObject.CompareTag("TrashCan"))
+        {
+            Destroy(gameObject);
+        }
         if (other.gameObject.CompareTag("CutKnife"))
         {
+            gameObject.transform.parent = null;
             Fish.HasFins = false;
             rb.useGravity = true;
         }
