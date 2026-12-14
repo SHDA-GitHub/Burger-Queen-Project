@@ -20,7 +20,7 @@ public enum Fish
     Mosselen,
     Garnalen,
     Witvis,
-    Kabbeljauw,
+    Kabeljauw,
     Schol,
     Dorade,
     Zeebaars,

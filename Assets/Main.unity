@@ -484,7 +484,7 @@ RectTransform:
   m_GameObject: {fileID: 383360341}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 1, y: 0.85, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 432806479}
@@ -514,12 +514,12 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
+  m_Sprite: {fileID: 21300000, guid: 3169f96cd665b424a9a12c5c41a5415f, type: 3}
   m_Type: 3
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 0
-  m_FillAmount: 1
+  m_FillAmount: 0
   m_FillClockwise: 1
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
@@ -1318,7 +1318,7 @@ RectTransform:
   m_GameObject: {fileID: 607539462}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 1, y: 0.85, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 432806479}
@@ -1348,8 +1348,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
-  m_Type: 3
+  m_Sprite: {fileID: 21300000, guid: 3169f96cd665b424a9a12c5c41a5415f, type: 3}
+  m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 0
@@ -2131,6 +2131,122 @@ PrefabInstance:
       propertyPath: ingredientComboList
       value: 
       objectReference: {fileID: 202434063}
+    - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
+      propertyPath: Combinations.Array.size
+      value: 26
+      objectReference: {fileID: 0}
+    - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
+      propertyPath: Combinations.Array.data[19].fried
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
+      propertyPath: Combinations.Array.data[20].fried
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
+      propertyPath: Combinations.Array.data[21].fried
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
+      propertyPath: Combinations.Array.data[22].fried
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
+      propertyPath: Combinations.Array.data[23].fried
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
+      propertyPath: Combinations.Array.data[24].fried
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
+      propertyPath: Combinations.Array.data[25].fried
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
+      propertyPath: Combinations.Array.data[19].dishName
+      value: Schol
+      objectReference: {fileID: 0}
+    - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
+      propertyPath: Combinations.Array.data[20].dishName
+      value: Mosselen
+      objectReference: {fileID: 0}
+    - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
+      propertyPath: Combinations.Array.data[21].dishName
+      value: Haring
+      objectReference: {fileID: 0}
+    - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
+      propertyPath: Combinations.Array.data[22].dishName
+      value: Witvis
+      objectReference: {fileID: 0}
+    - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
+      propertyPath: Combinations.Array.data[23].dishName
+      value: Dorade
+      objectReference: {fileID: 0}
+    - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
+      propertyPath: Combinations.Array.data[24].dishName
+      value: Kabeljauw
+      objectReference: {fileID: 0}
+    - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
+      propertyPath: Combinations.Array.data[25].dishName
+      value: Zeebaars
+      objectReference: {fileID: 0}
+    - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
+      propertyPath: Combinations.Array.data[19].fish.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
+      propertyPath: Combinations.Array.data[20].fish.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
+      propertyPath: Combinations.Array.data[21].fish.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
+      propertyPath: Combinations.Array.data[22].fish.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
+      propertyPath: Combinations.Array.data[23].fish.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
+      propertyPath: Combinations.Array.data[24].fish.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
+      propertyPath: Combinations.Array.data[25].fish.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
+      propertyPath: 'Combinations.Array.data[19].fish.Array.data[0]'
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
+      propertyPath: 'Combinations.Array.data[20].fish.Array.data[0]'
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
+      propertyPath: 'Combinations.Array.data[21].fish.Array.data[0]'
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
+      propertyPath: 'Combinations.Array.data[22].fish.Array.data[0]'
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
+      propertyPath: 'Combinations.Array.data[23].fish.Array.data[0]'
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
+      propertyPath: 'Combinations.Array.data[24].fish.Array.data[0]'
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
+      propertyPath: 'Combinations.Array.data[25].fish.Array.data[0]'
+      value: 11
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

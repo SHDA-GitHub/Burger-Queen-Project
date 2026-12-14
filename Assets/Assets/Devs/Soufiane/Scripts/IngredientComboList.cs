@@ -17,9 +17,6 @@ public class IngredientComboList : MonoBehaviour
         public List<Extra> extras;
 
         [Header("Cooking Requirements")]
-        public bool checkBaked;
-        public bool baked;
-
         public bool checkFried;
         public bool fried;
     }
@@ -36,8 +33,6 @@ public class IngredientComboList : MonoBehaviour
 
         foreach (IngredientCombos combo in Combinations)
         {
-            if (combo.checkBaked && combo.baked != isBaked)
-                continue;
 
             if (combo.checkFried && combo.fried != isFried)
                 continue;
