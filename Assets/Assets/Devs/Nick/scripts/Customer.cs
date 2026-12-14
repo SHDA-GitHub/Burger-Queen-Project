@@ -90,6 +90,19 @@ public class Customer : MonoBehaviour
         return false;
     }
 
+    public bool RemoveDrink(string drinkName)
+    {
+        if (ChosenDrink == drinkName)
+        {
+            ChosenDrink = null;
+            CustomerReceipt.UpdateDrink("Delivered!");
+
+            return true;
+        }
+
+        return false;
+    }
+
     public void DestroyCustomer()
     {
         /*

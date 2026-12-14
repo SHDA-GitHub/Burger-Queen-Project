@@ -43,7 +43,7 @@ public class BakeStation : MonoBehaviour
             IngredientUI ui = ingredientUI.GetComponent<IngredientUI>();
 
             if (ui != null)
-                ui.Setup(ingredient, this);
+                ui.FoodSetup(ingredient, this);
         }
     }
 

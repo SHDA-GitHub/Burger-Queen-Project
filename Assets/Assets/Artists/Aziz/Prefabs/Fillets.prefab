@@ -280,7 +280,7 @@ GameObject:
   m_Component:
   - component: {fileID: 5267074602531302533}
   m_Layer: 0
-  m_Name: all filetss (1)
+  m_Name: Fillets
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
