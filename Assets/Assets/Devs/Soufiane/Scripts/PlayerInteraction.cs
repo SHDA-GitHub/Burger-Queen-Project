@@ -84,6 +84,11 @@ public class PlayerInteraction : MonoBehaviour
             currentBakeStation = null;
         }
 
+        if (other.CompareTag("SodaStation"))
+        {
+            currentSodaStation = null;
+        }
+
         if (other.CompareTag("TrashCan"))
         {
             currentTrashCan = null;

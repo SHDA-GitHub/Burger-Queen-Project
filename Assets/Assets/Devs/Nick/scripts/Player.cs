@@ -131,7 +131,7 @@ public class Player : MonoBehaviour
             }
             if (CurrentCustomer != null && !string.IsNullOrEmpty(CurrentDrink))
             {
-                if (CurrentCustomer.RemoveFood(CurrentDrink))
+                if (CurrentCustomer.RemoveDrink(CurrentDrink))
                 {
                     playerIngredients.ClearIngredients();
                     currencyReference.AddCurrency(1);
@@ -142,5 +142,4 @@ public class Player : MonoBehaviour
             }
         }
     }
-
 }
