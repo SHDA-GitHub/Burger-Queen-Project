@@ -49,7 +49,6 @@ public class Player : MonoBehaviour
 
         CurrentFood = ingredientComboList.GetMatchingDish(
             playerIngredients.CurrentIngredients,
-            IsBaked,
             IsFried
         );
 
@@ -111,6 +110,7 @@ public class Player : MonoBehaviour
                     currencyReference.AddCurrency(1);
                     currencyReference.AddScore(2);
                     Debug.Log("Matching food delivered!");
+                    Destroy(ingredientComboList.currentDishModel);
                 }
             }
         }

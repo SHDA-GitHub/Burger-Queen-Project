@@ -1,3 +1,4 @@
+
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -8,6 +9,9 @@ public class IngredientComboList : MonoBehaviour
     {
         [Header("Recipe Name")]
         public string dishName;
+
+        [Header("3D Model")]
+        public GameObject dishPrefab;
 
         [Header("Required Ingredients")]
         public List<Bread> breads;
@@ -21,11 +25,16 @@ public class IngredientComboList : MonoBehaviour
         public bool fried;
     }
 
+    [Header("Combinations")]
     [SerializeField] private List<IngredientCombos> Combinations = new List<IngredientCombos>();
+
+    [Header("3D Model Spawn Position")]
+    [SerializeField] private Transform spawnPosition;
+
+    public GameObject currentDishModel;
 
     public string GetMatchingDish(
         IngredientData currentIngredients,
-        bool isBaked,
         bool isFried)
     {
         if (currentIngredients == null)
@@ -33,7 +42,6 @@ public class IngredientComboList : MonoBehaviour
 
         foreach (IngredientCombos combo in Combinations)
         {
-
             if (combo.checkFried && combo.fried != isFried)
                 continue;
 
@@ -52,10 +60,33 @@ public class IngredientComboList : MonoBehaviour
             if (!ListsMatch(combo.extras, currentIngredients.extras))
                 continue;
 
+            SpawnDishModel(combo.dishPrefab);
+
             return combo.dishName;
         }
 
         return null;
+    }
+
+    private void SpawnDishModel(GameObject prefab)
+    {
+        if (currentDishModel != null)
+        {
+            Destroy(currentDishModel);
+            currentDishModel = null;
+        }
+        if (prefab == null || spawnPosition == null)
+            return;
+
+        currentDishModel = Instantiate(
+            prefab,
+            spawnPosition.position,
+            spawnPosition.rotation
+        );
+
+        currentDishModel.transform.SetParent(spawnPosition);
+        currentDishModel.transform.localPosition = Vector3.zero;
+        currentDishModel.transform.localRotation = Quaternion.identity;
     }
 
     private bool ListsMatch<T>(List<T> required, List<T> current)
