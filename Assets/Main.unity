@@ -1963,7 +1963,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 142086408231001394, guid: 8761da884bacaf04dad4c09584556590, type: 3}
       propertyPath: m_LocalScale.z
-      value: 0.57
+      value: 0.17
       objectReference: {fileID: 0}
     - target: {fileID: 142086408231001394, guid: 8761da884bacaf04dad4c09584556590, type: 3}
       propertyPath: m_LocalPosition.x
@@ -1975,7 +1975,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 142086408231001394, guid: 8761da884bacaf04dad4c09584556590, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 1.7
+      value: 0.85
       objectReference: {fileID: 0}
     - target: {fileID: 142086408231001394, guid: 8761da884bacaf04dad4c09584556590, type: 3}
       propertyPath: m_LocalRotation.w
@@ -2007,7 +2007,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 142086408231001394, guid: 8761da884bacaf04dad4c09584556590, type: 3}
       propertyPath: m_ConstrainProportionsScale
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 770989070228998024, guid: 8761da884bacaf04dad4c09584556590, type: 3}
       propertyPath: m_Name
@@ -2026,37 +2026,13 @@ PrefabInstance:
       addedObject: {fileID: 1278186892}
     - targetCorrespondingSourceObject: {fileID: 770989070228998024, guid: 8761da884bacaf04dad4c09584556590, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 1278186891}
+      addedObject: {fileID: 1278186896}
   m_SourcePrefab: {fileID: 100100000, guid: 8761da884bacaf04dad4c09584556590, type: 3}
 --- !u!1 &1278186890 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 770989070228998024, guid: 8761da884bacaf04dad4c09584556590, type: 3}
   m_PrefabInstance: {fileID: 1278186889}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &1278186891
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1278186890}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 91699e6934e73b941b5c1ecde98e1788, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::BakeStation
-  ingredientData:
-  - {fileID: 11400000, guid: 605db14bfd892e74ebf2efa4f7f4c99f, type: 2}
-  - {fileID: 11400000, guid: 67276c5717dde9f49960f623ddf8b11e, type: 2}
-  - {fileID: 11400000, guid: ab7b8ce5fab3d094689b274e97a05c82, type: 2}
-  - {fileID: 11400000, guid: 90559432aaa4d5440802704ef1a24d51, type: 2}
-  - {fileID: 11400000, guid: fec54ae3ef96ca744a9570728cd3b956, type: 2}
-  - {fileID: 11400000, guid: 6503b522bab635644900fb8aaecc9d22, type: 2}
-  player: {fileID: 1547984770}
-  playerIngredients: {fileID: 202434059}
-  ingredientPanel: {fileID: 1833893887}
-  ingredientContainer: {fileID: 1833893892}
-  ingredientUIPrefab: {fileID: 1781108929416001661, guid: 9377f7287f451364cbd8a8318b58a072, type: 3}
 --- !u!65 &1278186892
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -2078,6 +2054,30 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 2.0000005, y: 3.1021366, z: 5.8000016}
   m_Center: {x: 0, y: 1.5510683, z: 0.006568791}
+--- !u!114 &1278186896
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1278186890}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93d9f7bed1cc4734facd8ad2351a2c09, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SodaStation
+  ingredientData:
+  - {fileID: 11400000, guid: 67276c5717dde9f49960f623ddf8b11e, type: 2}
+  - {fileID: 11400000, guid: ab7b8ce5fab3d094689b274e97a05c82, type: 2}
+  - {fileID: 11400000, guid: 6503b522bab635644900fb8aaecc9d22, type: 2}
+  - {fileID: 11400000, guid: 605db14bfd892e74ebf2efa4f7f4c99f, type: 2}
+  - {fileID: 11400000, guid: 90559432aaa4d5440802704ef1a24d51, type: 2}
+  - {fileID: 11400000, guid: fec54ae3ef96ca744a9570728cd3b956, type: 2}
+  player: {fileID: 1547984770}
+  playerIngredients: {fileID: 202434059}
+  ingredientPanel: {fileID: 1833893887}
+  ingredientContainer: {fileID: 1833893892}
+  ingredientUIPrefab: {fileID: 1781108929416001661, guid: 9377f7287f451364cbd8a8318b58a072, type: 3}
 --- !u!1001 &1473960726
 PrefabInstance:
   m_ObjectHideFlags: 0

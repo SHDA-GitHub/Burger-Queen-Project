@@ -24,6 +24,15 @@ public class ReceiptData : MonoBehaviour
                      $"Drink: {CurrentOrder.Drink}";
     }
 
+    public void UpdateDrink(string drink)
+    {
+        CurrentOrder.Drink = drink;
+
+        Order.text = $"Order #{CurrentOrder.OrderNumber}\n" +
+                     $"Food: {CurrentOrder.Food}\n" +
+                     $"Drink: {CurrentOrder.Drink}";
+    }
+
     public void DeleteReceipt()
     {
         Destroy(gameObject);

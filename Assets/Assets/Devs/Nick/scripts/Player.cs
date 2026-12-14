@@ -125,22 +125,23 @@ public class Player : MonoBehaviour
                     playerIngredients.ClearIngredients();
                     currencyReference.AddCurrency(1);
                     currencyReference.AddScore(2);
+                    CurrentFood = null;
                     Debug.Log("Matching food delivered!");
                     Destroy(ingredientComboList.currentDishModel);
                 }
             }
             if (CurrentCustomer != null && !string.IsNullOrEmpty(CurrentDrink))
             {
-                if (CurrentCustomer.RemoveFood(CurrentDrink))
+                if (CurrentCustomer.RemoveDrink(CurrentDrink))
                 {
                     playerIngredients.ClearIngredients();
                     currencyReference.AddCurrency(1);
                     currencyReference.AddScore(2);
+                    CurrentDrink = null;
                     Debug.Log("Matching drink delivered!");
                     Destroy(ingredientComboList.currentDishModel);
                 }
             }
         }
     }
-
 }
