@@ -2015,7 +2015,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 770989070228998024, guid: 8761da884bacaf04dad4c09584556590, type: 3}
       propertyPath: m_TagString
-      value: BakeStation
+      value: SodaStation
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
