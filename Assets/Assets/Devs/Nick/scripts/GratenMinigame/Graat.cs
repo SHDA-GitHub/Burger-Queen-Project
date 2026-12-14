@@ -13,4 +13,11 @@ public class Graat : MonoBehaviour
     {
         
     }
+    private void OnTriggerEnter(Collider other)
+    {
+        if (other.gameObject.CompareTag("TrashCan"))
+        {
+            Destroy(gameObject);
+        }
+    }
 }
