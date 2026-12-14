@@ -1963,7 +1963,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 142086408231001394, guid: 8761da884bacaf04dad4c09584556590, type: 3}
       propertyPath: m_LocalScale.z
-      value: 0.57
+      value: 0.17
       objectReference: {fileID: 0}
     - target: {fileID: 142086408231001394, guid: 8761da884bacaf04dad4c09584556590, type: 3}
       propertyPath: m_LocalPosition.x
@@ -1975,7 +1975,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 142086408231001394, guid: 8761da884bacaf04dad4c09584556590, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 1.7
+      value: 0.85
       objectReference: {fileID: 0}
     - target: {fileID: 142086408231001394, guid: 8761da884bacaf04dad4c09584556590, type: 3}
       propertyPath: m_LocalRotation.w
@@ -2007,7 +2007,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 142086408231001394, guid: 8761da884bacaf04dad4c09584556590, type: 3}
       propertyPath: m_ConstrainProportionsScale
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 770989070228998024, guid: 8761da884bacaf04dad4c09584556590, type: 3}
       propertyPath: m_Name
@@ -2067,12 +2067,12 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SodaStation
   ingredientData:
-  - {fileID: 11400000, guid: 605db14bfd892e74ebf2efa4f7f4c99f, type: 2}
   - {fileID: 11400000, guid: 67276c5717dde9f49960f623ddf8b11e, type: 2}
   - {fileID: 11400000, guid: ab7b8ce5fab3d094689b274e97a05c82, type: 2}
+  - {fileID: 11400000, guid: 6503b522bab635644900fb8aaecc9d22, type: 2}
+  - {fileID: 11400000, guid: 605db14bfd892e74ebf2efa4f7f4c99f, type: 2}
   - {fileID: 11400000, guid: 90559432aaa4d5440802704ef1a24d51, type: 2}
   - {fileID: 11400000, guid: fec54ae3ef96ca744a9570728cd3b956, type: 2}
-  - {fileID: 11400000, guid: 6503b522bab635644900fb8aaecc9d22, type: 2}
   player: {fileID: 1547984770}
   playerIngredients: {fileID: 202434059}
   ingredientPanel: {fileID: 1833893887}

@@ -125,6 +125,7 @@ public class Player : MonoBehaviour
                     playerIngredients.ClearIngredients();
                     currencyReference.AddCurrency(1);
                     currencyReference.AddScore(2);
+                    CurrentFood = null;
                     Debug.Log("Matching food delivered!");
                     Destroy(ingredientComboList.currentDishModel);
                 }
@@ -136,6 +137,7 @@ public class Player : MonoBehaviour
                     playerIngredients.ClearIngredients();
                     currencyReference.AddCurrency(1);
                     currencyReference.AddScore(2);
+                    CurrentDrink = null;
                     Debug.Log("Matching drink delivered!");
                     Destroy(ingredientComboList.currentDishModel);
                 }
