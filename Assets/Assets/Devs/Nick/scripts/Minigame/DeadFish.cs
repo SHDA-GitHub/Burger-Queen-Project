@@ -1,5 +1,6 @@
 using System.Security.Cryptography;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class DeadFish: MonoBehaviour
 {
@@ -24,7 +25,13 @@ public class DeadFish: MonoBehaviour
         }
         if(MiniGameDone == true)
         {
-            Debug.Log("tadaa");
+            SceneManager.UnloadSceneAsync("ScaleMinigame");
+
+            Scene overworld = SceneManager.GetSceneByName("Main");
+            foreach (GameObject root in overworld.GetRootGameObjects())
+            {
+                root.SetActive(true);
+            }
         }
     }
 }

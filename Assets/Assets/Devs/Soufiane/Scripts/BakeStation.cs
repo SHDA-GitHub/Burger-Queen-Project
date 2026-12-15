@@ -81,6 +81,9 @@ public class BakeStation : MonoBehaviour
 
     public void CloseIngredientUI()
     {
-        ingredientPanel.SetActive(false);
+        foreach (Transform child in ingredientContainer)
+        {
+            Destroy(child.gameObject);
+        }
     }
 }
