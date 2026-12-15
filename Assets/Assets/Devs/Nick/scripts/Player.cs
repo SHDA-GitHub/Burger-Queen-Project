@@ -6,7 +6,7 @@ public class Player : MonoBehaviour
 {
     public bool CustomerInRange;
     private ThirdPersonMovement PlayerActions;
-    Customer CurrentCustomer;
+    public Customer CurrentCustomer;
     ReceiptUI ReceiptUI;
     public string ChosenFood;
     public string ChosenDrink;
@@ -55,6 +55,22 @@ public class Player : MonoBehaviour
         Debug.Log("Current food: " + CurrentFood);
     }
 
+    public void UpdateCurrentDrink()
+    {
+        if (playerIngredients == null || ingredientComboList == null)
+        {
+            CurrentDrink = null;
+            return;
+        }
+
+        CurrentDrink = ingredientComboList.GetMatchingDish(
+            playerIngredients.CurrentIngredients,
+            IsFried
+        );
+
+        Debug.Log("Current food: " + CurrentFood);
+    }
+
     public void SetCookingState(bool baked, bool fried)
     {
         IsBaked = baked;
@@ -80,6 +96,11 @@ public class Player : MonoBehaviour
             CustomerInRange = false;
             CurrentCustomer = null;
         }
+    }
+
+    public void DestroyFoodModel()
+    {
+        Destroy(ingredientComboList.currentDishModel);
     }
 
     public void GetReceipt(InputAction.CallbackContext context)
@@ -109,11 +130,23 @@ public class Player : MonoBehaviour
                     playerIngredients.ClearIngredients();
                     currencyReference.AddCurrency(1);
                     currencyReference.AddScore(2);
+                    CurrentFood = null;
                     Debug.Log("Matching food delivered!");
+                    Destroy(ingredientComboList.currentDishModel);
+                }
+            }
+            if (CurrentCustomer != null && !string.IsNullOrEmpty(CurrentDrink))
+            {
+                if (CurrentCustomer.RemoveDrink(CurrentDrink))
+                {
+                    playerIngredients.ClearIngredients();
+                    currencyReference.AddCurrency(1);
+                    currencyReference.AddScore(2);
+                    CurrentDrink = null;
+                    Debug.Log("Matching drink delivered!");
                     Destroy(ingredientComboList.currentDishModel);
                 }
             }
         }
     }
-
 }

@@ -10,6 +10,7 @@ public class PlayerInteraction : MonoBehaviour
     public PlayerIngredients playerIngredients;
 
     private BakeStation currentBakeStation;
+    private SodaStation currentSodaStation;
     private TrashCan currentTrashCan;
     private IngredientCheckStation currentIngredientChecker;
 
@@ -39,6 +40,10 @@ public class PlayerInteraction : MonoBehaviour
         {
             InteractWithBakeStation();
         }
+        if (currentSodaStation != null)
+        {
+            InteractWithSodaStation();
+        }
         else if (currentTrashCan != null)
         {
             InteractWithTrashCan();
@@ -54,6 +59,11 @@ public class PlayerInteraction : MonoBehaviour
         if (other.CompareTag("BakeStation"))
         {
             currentBakeStation = other.GetComponent<BakeStation>();
+        }
+
+        if (other.CompareTag("SodaStation"))
+        {
+            currentSodaStation = other.GetComponent<SodaStation>();
         }
 
         if (other.CompareTag("TrashCan"))
@@ -72,6 +82,11 @@ public class PlayerInteraction : MonoBehaviour
         if (other.CompareTag("BakeStation"))
         {
             currentBakeStation = null;
+        }
+
+        if (other.CompareTag("SodaStation"))
+        {
+            currentSodaStation = null;
         }
 
         if (other.CompareTag("TrashCan"))
@@ -93,6 +108,14 @@ public class PlayerInteraction : MonoBehaviour
         currentBakeStation.OpenIngredientUI();
     }
 
+    private void InteractWithSodaStation()
+    {
+        if (currentSodaStation == null)
+            return;
+
+        currentSodaStation.OpenDrinkUI();
+    }
+
     private void InteractWithTrashCan()
     {
         if (playerIngredients == null ||
@@ -108,7 +131,11 @@ public class PlayerInteraction : MonoBehaviour
 
         player.CurrentItem = null;
 
+        player.DestroyFoodModel();
+
         player.UpdateCurrentFood();
+
+        player.UpdateCurrentDrink();
 
         Debug.Log("ingredients trashed");
     }

@@ -11,7 +11,7 @@ public class Customer : MonoBehaviour
     [Header("stats and navmesh")]
     [SerializeField] Transform AgentDestination;
     [SerializeField] float RotationSpeed;
-    private bool CustomerHasSpot;
+    public bool CustomerHasSpot;
     public bool GaveReceipt;
     [Header("receipt stuff")]
     [SerializeField] public List<string> Foods;
@@ -83,6 +83,19 @@ public class Customer : MonoBehaviour
         {
             Chosenfood = null;
             CustomerReceipt.UpdateFood("Delivered!");
+
+            return true;
+        }
+
+        return false;
+    }
+
+    public bool RemoveDrink(string drinkName)
+    {
+        if (ChosenDrink == drinkName)
+        {
+            ChosenDrink = null;
+            CustomerReceipt.UpdateDrink("Delivered!");
 
             return true;
         }

@@ -1,5 +1,7 @@
+
 using TMPro;
 using UnityEngine;
+using UnityEngine.UI;
 
 public class ScoreScript : MonoBehaviour
 {
@@ -8,6 +10,12 @@ public class ScoreScript : MonoBehaviour
     [Header("Currency")]
     [SerializeField] private TextMeshProUGUI currencyText;
     [SerializeField] private TextMeshProUGUI scoreText;
+
+    [Header("Score Bar")]
+    [SerializeField] private Image scoreBarImage;
+    [SerializeField] private float ImageFill = 0f;
+    [SerializeField] private float fillPerPoint = 0.1f;
+
     public float currency;
     public float currencyIncrease;
     public float score = 0;
@@ -17,20 +25,33 @@ public class ScoreScript : MonoBehaviour
         currency = 0;
         currencyIncrease = 1;
         score = 0;
+
+        UpdateScoreBar();
     }
 
     public void AddCurrency(int currencyReward)
     {
         float gained = currencyReward * currencyIncrease;
-
         currency += gained;
     }
 
     public void AddScore(int scoreReward)
     {
-        float gained = scoreReward;
+        score += scoreReward;
 
-        score += gained;
+        ImageFill += scoreReward * fillPerPoint;
+
+        ImageFill = Mathf.Clamp01(ImageFill);
+
+        UpdateScoreBar();
+    }
+
+    private void UpdateScoreBar()
+    {
+        if (scoreBarImage != null)
+        {
+            scoreBarImage.fillAmount = ImageFill;
+        }
     }
 
     void Update()

@@ -1,7 +1,9 @@
 
-using UnityEngine;
 using System.Collections.Generic;
 using TMPro;
+using UnityEngine;
+using UnityEngine.SceneManagement;
+using UnityEngine.UIElements;
 
 public enum Bread
 {
@@ -57,6 +59,7 @@ public enum Extra
 [CreateAssetMenu(fileName = "New Ingredient Data", menuName = "Game/Ingredient Data")]
 public class IngredientData : ScriptableObject
 {
+
     [Header("UI")]
     public string ingredientName;
     public Sprite ingredientIcon;
@@ -74,22 +77,33 @@ public class IngredientData : ScriptableObject
 
         foreach (Bread ingredient in newIngredients.breads)
             if (!breads.Contains(ingredient))
+            {
                 breads.Add(ingredient);
+            }
+
 
         foreach (Fish ingredient in newIngredients.fish)
             if (!fish.Contains(ingredient))
+            {
                 fish.Add(ingredient);
+            }
 
         foreach (Sauce ingredient in newIngredients.sauces)
             if (!sauces.Contains(ingredient))
+            {
                 sauces.Add(ingredient);
+            }
 
         foreach (Drinks ingredient in newIngredients.drinks)
             if (!drinks.Contains(ingredient))
+            {
                 drinks.Add(ingredient);
+            }
 
         foreach (Extra ingredient in newIngredients.extras)
             if (!extras.Contains(ingredient))
+            {
                 extras.Add(ingredient);
+            }
     }
 }
