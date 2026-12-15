@@ -31,8 +31,15 @@ public class Customer : MonoBehaviour
 
     
     void Update()
-    {
+    {        
+        if (Chosenfood == "Delivered!" && ChosenDrink == "Delivered!")
+        {
+            Debug.Log("Customer served");
+            DestroyCustomer();
+        }   
+
         if(AgentDestination == null) { return; }
+
         if( Vector3.Distance(AgentDestination.position, agent.transform.position) <= 0.4f)
         {
             AgentDestination = null;
@@ -42,12 +49,6 @@ public class Customer : MonoBehaviour
         { 
             agent.SetDestination(AgentDestination.position);
         }
-        
-        if (Chosenfood == "Delivered!" && ChosenDrink == "Delivered!")
-        {
-            Debug.Log("Customer served");
-            DestroyCustomer();
-        }   
     }
     private void OnTriggerStay(Collider other)
     {
