@@ -27,7 +27,7 @@ Transform:
   m_GameObject: {fileID: 2433176882218448536}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.0272, y: 0.419, z: 0.363}
+  m_LocalPosition: {x: 0, y: 0.419, z: 0.363}
   m_LocalScale: {x: 0.7415622, y: 0.2543, z: 0.6979047}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -125,6 +125,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
+  - {fileID: 8260831340180373774}
   - {fileID: 3778125820554468372}
   - {fileID: 7577342289090169498}
   m_Father: {fileID: 0}
@@ -370,192 +371,323 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::IngredientComboList
   Combinations:
   - dishName: Wit Broodje Haring
+    dishPrefab: {fileID: 0}
     breads: 00000000i
     fish: 00000000i
     sauces: 
     drinks: 
     extras: 
-    checkBaked: 0
-    baked: 0
     checkFried: 0
     fried: 0
   - dishName: Bruin Broodje Haring
+    dishPrefab: {fileID: 0}
     breads: 01000000i
     fish: 00000000i
     sauces: 
     drinks: 
     extras: 
-    checkBaked: 0
-    baked: 0
     checkFried: 0
     fried: 0
   - dishName: Gluten-Vrij Broodje Haring
+    dishPrefab: {fileID: 0}
     breads: 02000000i
     fish: 00000000i
     sauces: 
     drinks: 
     extras: 
-    checkBaked: 0
-    baked: 0
     checkFried: 0
     fried: 0
   - dishName: Wit Broodje Zalm
+    dishPrefab: {fileID: 0}
     breads: 00000000i
     fish: 01000000i
     sauces: 
     drinks: 
     extras: 
-    checkBaked: 0
-    baked: 0
     checkFried: 0
     fried: 0
   - dishName: Bruin Broodje Zalm
+    dishPrefab: {fileID: 0}
     breads: 01000000i
     fish: 01000000i
     sauces: 
     drinks: 
     extras: 
-    checkBaked: 0
-    baked: 0
     checkFried: 0
     fried: 0
   - dishName: Gluten-Vrij Broodje Zalm
+    dishPrefab: {fileID: 0}
     breads: 02000000i
     fish: 01000000i
     sauces: 
     drinks: 
     extras: 
-    checkBaked: 0
-    baked: 0
     checkFried: 0
     fried: 0
   - dishName: Wit Broodje Paling
+    dishPrefab: {fileID: 0}
     breads: 00000000i
     fish: 02000000i
     sauces: 
     drinks: 
     extras: 
-    checkBaked: 0
-    baked: 0
     checkFried: 0
     fried: 0
   - dishName: Bruin Broodje Paling
+    dishPrefab: {fileID: 0}
     breads: 01000000i
     fish: 02000000i
     sauces: 
     drinks: 
     extras: 
-    checkBaked: 0
-    baked: 0
     checkFried: 0
     fried: 0
   - dishName: Gluten-Vrij Broodje Paling
+    dishPrefab: {fileID: 0}
     breads: 02000000i
     fish: 02000000i
     sauces: 
     drinks: 
     extras: 
-    checkBaked: 0
-    baked: 0
     checkFried: 0
     fried: 0
   - dishName: Wit Broodje Makreel
+    dishPrefab: {fileID: 0}
     breads: 00000000i
     fish: 03000000i
     sauces: 
     drinks: 
     extras: 
-    checkBaked: 0
-    baked: 0
     checkFried: 0
     fried: 0
   - dishName: Bruin Broodje Makreel
+    dishPrefab: {fileID: 0}
     breads: 01000000i
     fish: 03000000i
     sauces: 
     drinks: 
     extras: 
-    checkBaked: 0
-    baked: 0
     checkFried: 0
     fried: 0
   - dishName: Gluten-Vrij Broodje Makreel
+    dishPrefab: {fileID: 0}
     breads: 02000000i
     fish: 03000000i
     sauces: 
     drinks: 
     extras: 
-    checkBaked: 0
-    baked: 0
     checkFried: 0
     fried: 0
   - dishName: Wit Broodje Kibbeling
+    dishPrefab: {fileID: 0}
     breads: 00000000i
     fish: 0d000000i
     sauces: 
     drinks: 
     extras: 
-    checkBaked: 0
-    baked: 0
     checkFried: 0
     fried: 1
   - dishName: Bruin Broodje Kibbeling
+    dishPrefab: {fileID: 0}
     breads: 01000000i
     fish: 0d000000i
     sauces: 
     drinks: 
     extras: 
-    checkBaked: 0
-    baked: 0
     checkFried: 0
     fried: 1
   - dishName: Gluten-Vrij Broodje Kibbeling
+    dishPrefab: {fileID: 0}
     breads: 02000000i
     fish: 0d000000i
     sauces: 
     drinks: 
     extras: 
-    checkBaked: 0
-    baked: 0
     checkFried: 0
     fried: 1
   - dishName: Kibbeling
+    dishPrefab: {fileID: 5901105274285964983, guid: 5aed4565d8ff64247ac0eed02f09149a, type: 3}
     breads: 
     fish: 0d000000i
     sauces: 
     drinks: 
     extras: 
-    checkBaked: 0
-    baked: 0
     checkFried: 0
     fried: 1
   - dishName: Inktvisringen
+    dishPrefab: {fileID: 5901105274285964983, guid: 5aed4565d8ff64247ac0eed02f09149a, type: 3}
     breads: 
     fish: 04000000i
     sauces: 
     drinks: 
     extras: 
-    checkBaked: 0
-    baked: 0
     checkFried: 0
     fried: 1
   - dishName: Garnalen
+    dishPrefab: {fileID: 5901105274285964983, guid: 5aed4565d8ff64247ac0eed02f09149a, type: 3}
     breads: 
     fish: 06000000i
     sauces: 
     drinks: 
     extras: 
-    checkBaked: 0
-    baked: 1
     checkFried: 0
     fried: 0
   - dishName: Visfrietjes
+    dishPrefab: {fileID: 5901105274285964983, guid: 5aed4565d8ff64247ac0eed02f09149a, type: 3}
     breads: 
     fish: 0c000000i
     sauces: 
     drinks: 
     extras: 
-    checkBaked: 0
-    baked: 0
     checkFried: 0
     fried: 1
+  - dishName: Schol
+    dishPrefab: {fileID: 5901105274285964983, guid: 5aed4565d8ff64247ac0eed02f09149a, type: 3}
+    breads: 
+    fish: 09000000i
+    sauces: 
+    drinks: 
+    extras: 
+    checkFried: 0
+    fried: 1
+  - dishName: Mosselen
+    dishPrefab: {fileID: 5901105274285964983, guid: 5aed4565d8ff64247ac0eed02f09149a, type: 3}
+    breads: 
+    fish: 05000000i
+    sauces: 
+    drinks: 
+    extras: 
+    checkFried: 0
+    fried: 1
+  - dishName: Haring
+    dishPrefab: {fileID: 5901105274285964983, guid: 5aed4565d8ff64247ac0eed02f09149a, type: 3}
+    breads: 
+    fish: 00000000i
+    sauces: 
+    drinks: 
+    extras: 
+    checkFried: 0
+    fried: 1
+  - dishName: Witvis
+    dishPrefab: {fileID: 5901105274285964983, guid: 5aed4565d8ff64247ac0eed02f09149a, type: 3}
+    breads: 
+    fish: 07000000i
+    sauces: 
+    drinks: 
+    extras: 
+    checkFried: 0
+    fried: 1
+  - dishName: Dorade
+    dishPrefab: {fileID: 5901105274285964983, guid: 5aed4565d8ff64247ac0eed02f09149a, type: 3}
+    breads: 
+    fish: 0a000000i
+    sauces: 
+    drinks: 
+    extras: 
+    checkFried: 0
+    fried: 1
+  - dishName: Kabeljauw
+    dishPrefab: {fileID: 5901105274285964983, guid: 5aed4565d8ff64247ac0eed02f09149a, type: 3}
+    breads: 
+    fish: 08000000i
+    sauces: 
+    drinks: 
+    extras: 
+    checkFried: 0
+    fried: 1
+  - dishName: Zeebaars
+    dishPrefab: {fileID: 5901105274285964983, guid: 5aed4565d8ff64247ac0eed02f09149a, type: 3}
+    breads: 
+    fish: 0b000000i
+    sauces: 
+    drinks: 
+    extras: 
+    checkFried: 0
+    fried: 1
+  - dishName: Cola
+    dishPrefab: {fileID: 5901105274285964983, guid: 5aed4565d8ff64247ac0eed02f09149a, type: 3}
+    breads: 
+    fish: 
+    sauces: 
+    drinks: 00000000i
+    extras: 
+    checkFried: 0
+    fried: 0
+  - dishName: Fanta
+    dishPrefab: {fileID: 5901105274285964983, guid: 5aed4565d8ff64247ac0eed02f09149a, type: 3}
+    breads: 
+    fish: 
+    sauces: 
+    drinks: 01000000i
+    extras: 
+    checkFried: 0
+    fried: 0
+  - dishName: Sprite
+    dishPrefab: {fileID: 5901105274285964983, guid: 5aed4565d8ff64247ac0eed02f09149a, type: 3}
+    breads: 
+    fish: 
+    sauces: 
+    drinks: 02000000i
+    extras: 
+    checkFried: 0
+    fried: 0
+  - dishName: Ice Tea
+    dishPrefab: {fileID: 5901105274285964983, guid: 5aed4565d8ff64247ac0eed02f09149a, type: 3}
+    breads: 
+    fish: 
+    sauces: 
+    drinks: 03000000i
+    extras: 
+    checkFried: 0
+    fried: 0
+  - dishName: Cassis
+    dishPrefab: {fileID: 5901105274285964983, guid: 5aed4565d8ff64247ac0eed02f09149a, type: 3}
+    breads: 
+    fish: 
+    sauces: 
+    drinks: 04000000i
+    extras: 
+    checkFried: 0
+    fried: 0
+  - dishName: Spa Rood
+    dishPrefab: {fileID: 5901105274285964983, guid: 5aed4565d8ff64247ac0eed02f09149a, type: 3}
+    breads: 
+    fish: 
+    sauces: 
+    drinks: 05000000i
+    extras: 
+    checkFried: 0
+    fried: 0
+  spawnPosition: {fileID: 8260831340180373774}
+  currentDishModel: {fileID: 0}
+--- !u!1 &6883880225020068099
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8260831340180373774}
+  m_Layer: 0
+  m_Name: ModelPivot
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8260831340180373774
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6883880225020068099}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0.78}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 1
+  m_Children: []
+  m_Father: {fileID: 1038946574985497473}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
