@@ -365,7 +365,7 @@ Transform:
   m_GameObject: {fileID: 78388022}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 3.23, y: 0.84, z: 2.25}
+  m_LocalPosition: {x: 3.23, y: 0.84, z: 1.72}
   m_LocalScale: {x: 0.8, y: 0.5, z: 0.8}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -461,17 +461,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d3922f2646c1ac848ae7a08ca215a4a8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerIngredients
---- !u!114 &202434063 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
-  m_PrefabInstance: {fileID: 1547984768}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e4105819e85cce448bac58b4cf4f309a, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::IngredientComboList
 --- !u!1 &315271522
 GameObject:
   m_ObjectHideFlags: 0
@@ -2044,37 +2033,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CustomerSpot
   IsFree: 0
---- !u!1 &1184686265
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1184686266}
-  m_Layer: 0
-  m_Name: ModelPivot
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &1184686266
+--- !u!4 &1184686266 stripped
 Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
+  m_CorrespondingSourceObject: {fileID: 8260831340180373774, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
+  m_PrefabInstance: {fileID: 1547984768}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1184686265}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0.78}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 1
-  m_Children: []
-  m_Father: {fileID: 1720320507}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1278186889
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2493,18 +2456,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Player
       objectReference: {fileID: 0}
-    - target: {fileID: 4216626834650874059, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
-      propertyPath: RotateSpeed
-      value: 0.37
+    - target: {fileID: 3778125820554468372, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 7095771390634109103, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
-      propertyPath: playerIngredients
-      value: 
-      objectReference: {fileID: 202434059}
-    - target: {fileID: 7095771390634109103, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
-      propertyPath: ingredientComboList
-      value: 
-      objectReference: {fileID: 202434063}
     - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
       propertyPath: spawnPosition
       value: 
@@ -2540,10 +2495,6 @@ PrefabInstance:
     - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
       propertyPath: Combinations.Array.data[25].fried
       value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
-      propertyPath: Combinations.Array.data[26].fried
-      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
       propertyPath: Combinations.Array.data[19].dishName
@@ -2694,10 +2645,6 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
-      propertyPath: Combinations.Array.data[26].fish.Array.size
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
       propertyPath: Combinations.Array.data[26].drinks.Array.size
       value: 1
       objectReference: {fileID: 0}
@@ -2730,10 +2677,6 @@ PrefabInstance:
       value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
-      propertyPath: 'Combinations.Array.data[21].fish.Array.data[0]'
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
       propertyPath: 'Combinations.Array.data[22].fish.Array.data[0]'
       value: 7
       objectReference: {fileID: 0}
@@ -2747,10 +2690,6 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
       propertyPath: 'Combinations.Array.data[25].fish.Array.data[0]'
-      value: 11
-      objectReference: {fileID: 0}
-    - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
-      propertyPath: 'Combinations.Array.data[26].fish.Array.data[0]'
       value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
@@ -2775,10 +2714,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
-    m_AddedGameObjects:
-    - targetCorrespondingSourceObject: {fileID: 1038946574985497473, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
-      insertIndex: 0
-      addedObject: {fileID: 1184686266}
+    m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
 --- !u!114 &1547984770 stripped
@@ -3060,6 +2996,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 8cde13f3b7b760242af54724b642f5c7, type: 2}
   player: {fileID: 1547984770}
   playerIngredients: {fileID: 202434059}
+  minigameScene: ScaleMinigame
   ingredientPanel: {fileID: 1833893887}
   ingredientContainer: {fileID: 1833893892}
   ingredientUIPrefab: {fileID: 1781108929416001661, guid: 9377f7287f451364cbd8a8318b58a072, type: 3}
@@ -3113,11 +3050,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!4 &1720320507 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 1038946574985497473, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
-  m_PrefabInstance: {fileID: 1547984768}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1776391604
 GameObject:
   m_ObjectHideFlags: 0
