@@ -1,6 +1,6 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
-public class FishMinigame: MonoBehaviour
+public class ScaleFish: MonoBehaviour
 {
 
     public enum Knifes
@@ -17,9 +17,11 @@ public class FishMinigame: MonoBehaviour
     [SerializeField] private GameObject CutKnife;
     Vector3 raycastHit;
     [SerializeField] Transform KnifeSpawn;
+    public bool CanPickUp;
 
     void Start()
     {
+        CanPickUp = false;
         Input = new ThirdPersonMovement();
         Input.Player.Enable();
         Input.Player.Slice.performed += GetSliceKnife;
@@ -39,7 +41,7 @@ public class FishMinigame: MonoBehaviour
         switch (KnifeState)
         {
            case Knifes.ScaleKnife:
-                ScaleFish();
+                scaleFish();
                 break;
            case Knifes.CutKnife:
                 CutFish();
@@ -47,7 +49,7 @@ public class FishMinigame: MonoBehaviour
         }
     }
 
-    public void ScaleFish()
+    public void scaleFish()
     {
        
         if (Mouse.current != null)
@@ -83,18 +85,21 @@ public class FishMinigame: MonoBehaviour
     public void GetSliceKnife(InputAction.CallbackContext context)
     {
        Scaleknife.transform.position = KnifeSpawn.position;
+        CanPickUp = false;
        KnifeState = Knifes.CutKnife; return;
         
     }
     public void GetScaleKnife(InputAction.CallbackContext context)
     {
         CutKnife.transform.position = KnifeSpawn.position;
+        CanPickUp = false;
         KnifeState = Knifes.ScaleKnife; return;
     }
     public void GetNothing(InputAction.CallbackContext context)
     {
         Scaleknife.transform.position = KnifeSpawn.position;
         CutKnife.transform.position = KnifeSpawn.position;
+        CanPickUp = true;
         KnifeState = Knifes.Nothing; return;
     }
 }

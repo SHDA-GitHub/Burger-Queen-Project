@@ -3,23 +3,25 @@ using UnityEngine.InputSystem;
 
 public class Dragging : MonoBehaviour
 {
+    ScaleFish ScaleFish;
     ThirdPersonMovement Input;
     Vector3 MousePos;
     Vector3 RaycastHit;
     GameObject CurrentPart;
-
+    
     void Start()
     {
         Input = new ThirdPersonMovement();
         Input.Player.Enable();
         Input.Player.click.performed += GetFishPart;
         Input.Player.click.canceled += LoseFishPart;
+        ScaleFish = FindAnyObjectByType<ScaleFish>();
     }
 
     
     void Update()
     {
-        if (Mouse.current != null && CurrentPart != null)
+        if (Mouse.current != null && CurrentPart != null && ScaleFish.CanPickUp == true)
         {
             MousePos = Mouse.current.position.ReadValue();
             Ray ray = Camera.main.ScreenPointToRay(MousePos);
@@ -27,7 +29,7 @@ public class Dragging : MonoBehaviour
             {
                 RaycastHit = Hit.point;
             }
-            Vector3 FishPos = new Vector3(RaycastHit.x, transform.position.y, RaycastHit.z);
+            Vector3 FishPos = new Vector3(RaycastHit.x, CurrentPart.transform.position.y, RaycastHit.z);
             CurrentPart.transform.position = FishPos;
 
         }
@@ -43,6 +45,7 @@ public class Dragging : MonoBehaviour
                 if (Hit.collider.CompareTag("FishPart"))
                 {
                     CurrentPart = Hit.collider.gameObject;
+                    
                 }
 
             }
