@@ -19,12 +19,14 @@ public class CutFin : MonoBehaviour
     {
         if (other.gameObject.CompareTag("TrashCan"))
         {
+            Fish.HasFins = false;
             Destroy(gameObject);
+            
         }
         if (other.gameObject.CompareTag("CutKnife"))
         {
             gameObject.transform.parent = null;
-            Fish.HasFins = false;
+            
             rb.useGravity = true;
         }
     }

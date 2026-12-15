@@ -19,12 +19,13 @@ public class CutHead : MonoBehaviour
     {
         if (other.gameObject.CompareTag("TrashCan"))
         {
+            Fish.HasHead = false;
             Destroy(gameObject);
         }
         if (other.gameObject.CompareTag("CutKnife"))
         {
             gameObject.transform.parent = null;
-            Fish.HasHead = false;
+           
             rb.useGravity = true;
         }
     }
