@@ -105,7 +105,12 @@ public class PlayerInteraction : MonoBehaviour
         if (currentBakeStation == null)
             return;
 
-        currentBakeStation.OpenIngredientUI();
+        if (currentBakeStation.isActive)
+        {
+            currentBakeStation.CloseIngredientUI();
+        }
+        else
+            currentBakeStation.OpenIngredientUI();
     }
 
     private void InteractWithSodaStation()
@@ -113,7 +118,12 @@ public class PlayerInteraction : MonoBehaviour
         if (currentSodaStation == null)
             return;
 
-        currentSodaStation.OpenDrinkUI();
+        if (currentSodaStation.isActive)
+        {
+            currentSodaStation.CloseDrinkUI();   
+        }
+        else
+            currentSodaStation.OpenDrinkUI();
     }
 
     private void InteractWithTrashCan()

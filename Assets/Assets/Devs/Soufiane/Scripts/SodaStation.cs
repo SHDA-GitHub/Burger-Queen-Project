@@ -15,6 +15,7 @@ public class SodaStation : MonoBehaviour
     public Transform ingredientContainer;
     public GameObject ingredientUIPrefab;
 
+    public bool isActive = false;
 
     public void OpenDrinkUI()
     {
@@ -23,8 +24,7 @@ public class SodaStation : MonoBehaviour
             ingredientUIPrefab == null)
             return;
 
-        ingredientPanel.SetActive(true);
-
+        isActive = true;
         foreach (Transform child in ingredientContainer)
         {
             Destroy(child.gameObject);
@@ -65,11 +65,16 @@ public class SodaStation : MonoBehaviour
 
         Debug.Log("collected " + ingredient.name);
 
-        CloseIngredientUI();
+        CloseDrinkUI();
     }
 
-    public void CloseIngredientUI()
+    public void CloseDrinkUI()
     {
-        ingredientPanel.SetActive(false);
+        foreach (Transform child in ingredientContainer)
+        {
+            Destroy(child.gameObject);
+        }
+
+        isActive = false;
     }
 }

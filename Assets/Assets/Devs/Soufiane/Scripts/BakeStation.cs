@@ -19,6 +19,8 @@ public class BakeStation : MonoBehaviour
     public Transform ingredientContainer;
     public GameObject ingredientUIPrefab;
 
+    public bool isActive = false;
+
 
     public void OpenIngredientUI()
     {
@@ -27,8 +29,7 @@ public class BakeStation : MonoBehaviour
             ingredientUIPrefab == null)
             return;
 
-        ingredientPanel.SetActive(true);
-
+        isActive = true;
         foreach (Transform child in ingredientContainer)
         {
             Destroy(child.gameObject);
@@ -85,5 +86,7 @@ public class BakeStation : MonoBehaviour
         {
             Destroy(child.gameObject);
         }
+
+        isActive = false;
     }
 }
