@@ -11,7 +11,7 @@ public class Customer : MonoBehaviour
     [Header("stats and navmesh")]
     [SerializeField] Transform AgentDestination;
     [SerializeField] float RotationSpeed;
-    private bool CustomerHasSpot;
+    public bool CustomerHasSpot;
     public bool GaveReceipt;
     [Header("receipt stuff")]
     [SerializeField] public List<string> Foods;

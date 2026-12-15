@@ -6,7 +6,7 @@ public class Player : MonoBehaviour
 {
     public bool CustomerInRange;
     private ThirdPersonMovement PlayerActions;
-    Customer CurrentCustomer;
+    public Customer CurrentCustomer;
     ReceiptUI ReceiptUI;
     public string ChosenFood;
     public string ChosenDrink;
