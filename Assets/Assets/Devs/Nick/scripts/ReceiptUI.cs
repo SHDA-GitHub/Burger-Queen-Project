@@ -10,12 +10,14 @@ public class ReceiptUI : MonoBehaviour
     public Transform Canvas;
     public Transform Spawn;
     public Vector3 ReceiptSpawnPoint;
+    public Quaternion ReceiptSpawnRotation;
     int SpawnedReceiptsAmount;
     public ReceiptData LastCreatedReceipt;
 
     private void Start()
     {
         PlayerScript = FindAnyObjectByType<Player>();
+        ReceiptSpawnRotation = Quaternion.Euler(-40,1,1);
     }
 
     public void MakeReceipt()
@@ -28,9 +30,9 @@ public class ReceiptUI : MonoBehaviour
         Spawn = PlayerScript.CurrentCustomer.gameObject.GetComponentInChildren<RectTransform>();
         
         ReceiptSpawnPoint  = new Vector3(Spawn.position.x,Spawn.position.y,Spawn.position.z);
-        GameObject Spawned = Instantiate(receiptobject,ReceiptSpawnPoint,Quaternion.identity);
+        GameObject Spawned = Instantiate(receiptobject,ReceiptSpawnPoint,ReceiptSpawnRotation);
         Spawned.transform.SetParent(Spawn);
-        Spawned.transform.localScale = new Vector3(5f,5f,1);
+        Spawned.transform.localScale = new Vector3(10f,10f,1);
         SpawnedReceiptsAmount++;
 
         if (Spawned.TryGetComponent<ReceiptData>(out var Display))
