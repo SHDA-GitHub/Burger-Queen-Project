@@ -1,5 +1,6 @@
-using UnityEngine;
 using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class BakeStation : MonoBehaviour
 {
@@ -9,6 +10,9 @@ public class BakeStation : MonoBehaviour
     [Header("Player")]
     public Player player;
     public PlayerIngredients playerIngredients;
+
+    [Header("Scene")]
+    [SerializeField] private string minigameScene = "ScaleMinigame";
 
     [Header("UI References")]
     public GameObject ingredientPanel;
@@ -66,6 +70,13 @@ public class BakeStation : MonoBehaviour
         Debug.Log("collected " + ingredient.name);
 
         CloseIngredientUI();
+
+        Scene overworld = SceneManager.GetSceneByName("Main");
+        SceneManager.LoadScene(minigameScene, LoadSceneMode.Additive);
+        foreach (GameObject obj in overworld.GetRootGameObjects())
+        {
+            obj.SetActive(false);
+        }
     }
 
     public void CloseIngredientUI()
