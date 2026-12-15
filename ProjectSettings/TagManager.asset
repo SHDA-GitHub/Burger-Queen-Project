@@ -15,6 +15,7 @@ TagManager:
   - Graat
   - IngredientChecker
   - SodaStation
+  - Handle
   layers:
   - Default
   - TransparentFX
