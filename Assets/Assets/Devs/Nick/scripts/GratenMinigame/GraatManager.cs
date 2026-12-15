@@ -10,11 +10,13 @@ public class GraatManager : MonoBehaviour
     GameObject CurrentGraat;
     Graat CurrentGraatScript;
     bool GraatFollow;
+    Vector3 RaycastHit;
     void Start()
     {
         Input = new ThirdPersonMovement();
         Input.Player.Enable();
         Input.Player.click.performed += GetGraat;
+        Input.Player.click.canceled += LoseGraat;
         
     }
 
@@ -27,15 +29,17 @@ public class GraatManager : MonoBehaviour
             Ray ray = Camera.main.ScreenPointToRay(MousePos);
             if (Physics.Raycast(ray, out RaycastHit Hit))
             {
+                RaycastHit = Hit.point;
                 if (Hit.collider.CompareTag("Graat"))
                 {
                     CurrentGraat = Hit.collider.gameObject;
                     rb = CurrentGraat.GetComponent<Rigidbody>();
                     CurrentGraatScript = CurrentGraat.GetComponent<Graat>();
                 }
-                if(GraatFollow = true)
+                
+                if (GraatFollow == true)
                 {
-
+                    CurrentGraat.transform.position = RaycastHit;
                 }
             }
 
@@ -61,6 +65,9 @@ public class GraatManager : MonoBehaviour
     }
     public void LoseGraat(InputAction.CallbackContext context)
     {
+        CurrentGraatScript = null;
+        CurrentGraat = null;
+        rb = null;
         GraatFollow = false;
     }
 }
