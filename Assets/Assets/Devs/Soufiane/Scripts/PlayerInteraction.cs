@@ -131,6 +131,8 @@ public class PlayerInteraction : MonoBehaviour
 
         player.CurrentItem = null;
 
+        player.DestroyFoodModel();
+
         player.UpdateCurrentFood();
 
         player.UpdateCurrentDrink();

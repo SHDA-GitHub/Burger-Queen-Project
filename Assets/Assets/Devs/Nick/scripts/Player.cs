@@ -98,6 +98,11 @@ public class Player : MonoBehaviour
         }
     }
 
+    public void DestroyFoodModel()
+    {
+        Destroy(ingredientComboList.currentDishModel);
+    }
+
     public void GetReceipt(InputAction.CallbackContext context)
     {
         if (CustomerInRange == true && CurrentCustomer.GaveReceipt == false)
