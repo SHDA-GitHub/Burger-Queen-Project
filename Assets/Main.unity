@@ -2071,7 +2071,7 @@ Transform:
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0.78}
   m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
+  m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 1720320507}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -2600,7 +2600,71 @@ PrefabInstance:
     - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
       propertyPath: Combinations.Array.data[15].dishPrefab
       value: 
-      objectReference: {fileID: 1842495462764481598, guid: ee469389fb8716540992f16097f1bd4d, type: 3}
+      objectReference: {fileID: 5901105274285964983, guid: 5aed4565d8ff64247ac0eed02f09149a, type: 3}
+    - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
+      propertyPath: Combinations.Array.data[16].dishPrefab
+      value: 
+      objectReference: {fileID: 5901105274285964983, guid: 5aed4565d8ff64247ac0eed02f09149a, type: 3}
+    - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
+      propertyPath: Combinations.Array.data[17].dishPrefab
+      value: 
+      objectReference: {fileID: 5901105274285964983, guid: 5aed4565d8ff64247ac0eed02f09149a, type: 3}
+    - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
+      propertyPath: Combinations.Array.data[18].dishPrefab
+      value: 
+      objectReference: {fileID: 5901105274285964983, guid: 5aed4565d8ff64247ac0eed02f09149a, type: 3}
+    - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
+      propertyPath: Combinations.Array.data[19].dishPrefab
+      value: 
+      objectReference: {fileID: 5901105274285964983, guid: 5aed4565d8ff64247ac0eed02f09149a, type: 3}
+    - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
+      propertyPath: Combinations.Array.data[20].dishPrefab
+      value: 
+      objectReference: {fileID: 5901105274285964983, guid: 5aed4565d8ff64247ac0eed02f09149a, type: 3}
+    - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
+      propertyPath: Combinations.Array.data[21].dishPrefab
+      value: 
+      objectReference: {fileID: 5901105274285964983, guid: 5aed4565d8ff64247ac0eed02f09149a, type: 3}
+    - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
+      propertyPath: Combinations.Array.data[22].dishPrefab
+      value: 
+      objectReference: {fileID: 5901105274285964983, guid: 5aed4565d8ff64247ac0eed02f09149a, type: 3}
+    - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
+      propertyPath: Combinations.Array.data[23].dishPrefab
+      value: 
+      objectReference: {fileID: 5901105274285964983, guid: 5aed4565d8ff64247ac0eed02f09149a, type: 3}
+    - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
+      propertyPath: Combinations.Array.data[24].dishPrefab
+      value: 
+      objectReference: {fileID: 5901105274285964983, guid: 5aed4565d8ff64247ac0eed02f09149a, type: 3}
+    - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
+      propertyPath: Combinations.Array.data[25].dishPrefab
+      value: 
+      objectReference: {fileID: 5901105274285964983, guid: 5aed4565d8ff64247ac0eed02f09149a, type: 3}
+    - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
+      propertyPath: Combinations.Array.data[26].dishPrefab
+      value: 
+      objectReference: {fileID: 5901105274285964983, guid: 5aed4565d8ff64247ac0eed02f09149a, type: 3}
+    - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
+      propertyPath: Combinations.Array.data[27].dishPrefab
+      value: 
+      objectReference: {fileID: 5901105274285964983, guid: 5aed4565d8ff64247ac0eed02f09149a, type: 3}
+    - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
+      propertyPath: Combinations.Array.data[28].dishPrefab
+      value: 
+      objectReference: {fileID: 5901105274285964983, guid: 5aed4565d8ff64247ac0eed02f09149a, type: 3}
+    - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
+      propertyPath: Combinations.Array.data[29].dishPrefab
+      value: 
+      objectReference: {fileID: 5901105274285964983, guid: 5aed4565d8ff64247ac0eed02f09149a, type: 3}
+    - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
+      propertyPath: Combinations.Array.data[30].dishPrefab
+      value: 
+      objectReference: {fileID: 5901105274285964983, guid: 5aed4565d8ff64247ac0eed02f09149a, type: 3}
+    - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
+      propertyPath: Combinations.Array.data[31].dishPrefab
+      value: 
+      objectReference: {fileID: 5901105274285964983, guid: 5aed4565d8ff64247ac0eed02f09149a, type: 3}
     - target: {fileID: 8094530713282705077, guid: e1bd2f1c6c9192e478a926b0092cc2dd, type: 3}
       propertyPath: Combinations.Array.data[19].fish.Array.size
       value: 1

@@ -1,7 +1,8 @@
 
-using UnityEngine;
 using System.Collections.Generic;
 using TMPro;
+using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public enum Bread
 {
@@ -57,6 +58,9 @@ public enum Extra
 [CreateAssetMenu(fileName = "New Ingredient Data", menuName = "Game/Ingredient Data")]
 public class IngredientData : ScriptableObject
 {
+    [Header("Scene")]
+    [SerializeField] private string minigameScene = "ScaleMinigame";
+
     [Header("UI")]
     public string ingredientName;
     public Sprite ingredientIcon;
@@ -71,6 +75,14 @@ public class IngredientData : ScriptableObject
     {
         if (newIngredients == null)
             return;
+
+        Scene overworld = SceneManager.GetSceneByName("Overworld");
+        SceneManager.LoadScene(minigameScene, LoadSceneMode.Additive);
+        foreach (GameObject obj in overworld.GetRootGameObjects())
+        {
+            obj.SetActive(false);
+        }
+
 
         foreach (Bread ingredient in newIngredients.breads)
             if (!breads.Contains(ingredient))

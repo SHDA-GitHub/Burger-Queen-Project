@@ -11,5 +11,8 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Main.unity
     guid: 496ac039f3843744780f48c6b48c7752
+  - enabled: 1
+    path: Assets/Scenes/Devs/Nick/ScaleMinigame.unity
+    guid: 9da2057ff84ceae45ba6d93ff736edfc
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
