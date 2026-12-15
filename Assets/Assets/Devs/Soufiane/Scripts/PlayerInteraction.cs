@@ -123,9 +123,6 @@ public class PlayerInteraction : MonoBehaviour
             currentSodaStation.CloseDrinkUI();   
         }
         else
-        {
-           
-        }
             currentSodaStation.OpenDrinkUI();
     }
 
