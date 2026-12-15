@@ -117,7 +117,6 @@ public class Player : MonoBehaviour
                 ChosenFood = null;
                 ChosenDrink = null;
                 CurrentCustomer.GaveReceipt = true;
-                CurrentCustomer.DestroyCustomer();
 
             }
         }
@@ -131,6 +130,7 @@ public class Player : MonoBehaviour
                     currencyReference.AddCurrency(1);
                     currencyReference.AddScore(2);
                     CurrentFood = null;
+                    CurrentCustomer.Chosenfood = "Delivered!";
                     Debug.Log("Matching food delivered!");
                     Destroy(ingredientComboList.currentDishModel);
                 }
@@ -143,6 +143,7 @@ public class Player : MonoBehaviour
                     currencyReference.AddCurrency(1);
                     currencyReference.AddScore(2);
                     CurrentDrink = null;
+                    CurrentCustomer.ChosenDrink = "Delivered!";
                     Debug.Log("Matching drink delivered!");
                     Destroy(ingredientComboList.currentDishModel);
                 }

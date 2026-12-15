@@ -27,7 +27,6 @@ public class Customer : MonoBehaviour
         CustomerHasSpot = false;
         ChooseItems();
         GaveReceipt = false;
-        
     }
 
     
@@ -44,7 +43,11 @@ public class Customer : MonoBehaviour
             agent.SetDestination(AgentDestination.position);
         }
         
-           
+        if (Chosenfood == "Delivered!" && ChosenDrink == "Delivered!")
+        {
+            Debug.Log("Customer served");
+            DestroyCustomer();
+        }   
     }
     private void OnTriggerStay(Collider other)
     {
@@ -99,13 +102,7 @@ public class Customer : MonoBehaviour
 
     public void DestroyCustomer()
     {
-        /*
-        CustomerSpot.IsFree = true;
-        
         Destroy(gameObject);
-        */
-
-        
     }
                 
             
