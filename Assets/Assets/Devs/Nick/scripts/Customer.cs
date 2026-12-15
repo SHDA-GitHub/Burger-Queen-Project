@@ -33,7 +33,7 @@ public class Customer : MonoBehaviour
     
     void Update()
     {
-        
+        if(AgentDestination == null) { return; }
         if( Vector3.Distance(AgentDestination.position, agent.transform.position) <= 0.4f)
         {
             AgentDestination = null;
