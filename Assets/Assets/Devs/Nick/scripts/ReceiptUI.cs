@@ -30,7 +30,7 @@ public class ReceiptUI : MonoBehaviour
         ReceiptSpawnPoint  = new Vector3(Spawn.position.x,Spawn.position.y,Spawn.position.z);
         GameObject Spawned = Instantiate(receiptobject,ReceiptSpawnPoint,Quaternion.identity);
         Spawned.transform.SetParent(Spawn);
-        Spawned.transform.localScale = new Vector3(10f,10f,1);
+        Spawned.transform.localScale = new Vector3(5f,5f,1);
         SpawnedReceiptsAmount++;
 
         if (Spawned.TryGetComponent<ReceiptData>(out var Display))
