@@ -33,13 +33,7 @@ public class Customer : MonoBehaviour
     
     void Update()
     {
-        if (AgentDestination == null)
-        {
-           Vector3 Direction = Player.transform.position - gameObject.transform.position;
-            Quaternion Rotation = Quaternion.LookRotation(Direction);
-            transform.rotation = Quaternion.Lerp(transform.rotation, Rotation, RotationSpeed * Time.deltaTime);
-            return;
-        }
+        
         if( Vector3.Distance(AgentDestination.position, agent.transform.position) <= 0.4f)
         {
             AgentDestination = null;
