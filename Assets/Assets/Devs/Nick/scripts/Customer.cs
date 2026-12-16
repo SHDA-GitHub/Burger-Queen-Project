@@ -19,6 +19,8 @@ public class Customer : MonoBehaviour
     public string Chosenfood;
     public string ChosenDrink;
     public ReceiptData CustomerReceipt;
+    [Header("Customer reset")]
+    [SerializeField] private Transform SpawnPoint;
 
     void Start()
     {
@@ -35,7 +37,7 @@ public class Customer : MonoBehaviour
         if (Chosenfood == "Delivered!" && ChosenDrink == "Delivered!")
         {
             Debug.Log("Customer served");
-            DestroyCustomer();
+            ResetOrder();
         }   
 
         if(AgentDestination == null) { return; }
@@ -105,7 +107,40 @@ public class Customer : MonoBehaviour
     {
         Destroy(gameObject);
     }
-                
-            
+
+    public void ResetOrder()
+    {
+        if (CustomerReceipt != null)
+        {
+            Destroy(CustomerReceipt.gameObject);
+            CustomerReceipt = null;
+        }
+
+        if (CustomerSpot != null)
+        {
+            CustomerSpot.IsFree = true;
+            CustomerSpot = null;
+        }
+
+        CustomerHasSpot = false;
+
+        Chosenfood = null;
+        ChosenDrink = null;
+
+        ChooseItems();
+
+        GaveReceipt = false;
+
+        if (SpawnPoint != null)
+        {
+            agent.ResetPath();
+            agent.Warp(SpawnPoint.position);
+
+            transform.rotation = SpawnPoint.rotation;
+            agent.SetDestination(AgentDestination.position);
+
+            AgentDestination = null;
+        }
+    }
 }
 
